@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "description": "Protected manual archive layer. Merge priority: overrides.json > verified existing repo media > upstream synced metadata. Automated sync scripts never overwrite keys defined here.",
+  "updatedAt": "2026-12-04T00:00:00.000Z",
+  "overrides": {
+    "2023-03-07-1258": {
+      "id": "2023-03-07-1258",
+      "nugsReleaseId": "31782",
+      "timing": {
+        "source": "nugs_duration_sync",
+        "sourceLabel": "Nugs #31782",
+        "setOffsetsSeconds": {
+          "set1": 0,
+          "set2": 0,
+          "encore": 0
+        }
+      },
+      "updatedAt": "2026-12-04T00:00:00.000Z"
+    }
+  }
+}

@@ -1,4 +1,4 @@
-import { GroupedShow, Show, SimilarShowMatch } from '../types';
+import { GroupedShow, SetlistSet, Show, ShowEventType, ShowReview, SimilarShowMatch } from '../types';
 import { getNugsMetadataForDate } from '../data/nugsCatalog';
 import { getVideoInfo } from './video';
 
@@ -21,6 +21,13 @@ export interface YearSummary {
   youtubeCount: number;
   driveCount: number;
   setlistCount: number;
+  noVideoCount: number;
+}
+
+export interface CollectionYearCounts {
+  allYearsCount: number;
+  byYear: Record<number, number>;
+  unitLabel: string;
 }
 
 export interface ArchiveStats {
@@ -84,6 +91,81 @@ const KNOWN_RECAP_OR_PROMO_IDS = new Set([
 ]);
 
 /**
+ * Validate dynamic external URLs to ensure only safe http/https URLs are rendered in href/src.
+ */
+export function isSafeHttpUrl(raw?: string | null): boolean {
+  if (!raw || typeof raw !== 'string') return false;
+  try {
+    const parsed = new URL(raw.trim());
+    return parsed.protocol === 'https:' || parsed.protocol === 'http:';
+  } catch {
+    return false;
+  }
+}
+
+/**
+ * Resolve show ID from either legacy `#show-{id}` hash permalinks or `?show={id}` query params.
+ */
+export function parseShowIdFromLocation(search: string, hash: string): string | null {
+  try {
+    if (hash && hash.startsWith('#show-')) {
+      const fromHash = decodeURIComponent(hash.slice('#show-'.length)).trim();
+      if (fromHash) return fromHash;
+    }
+  } catch {
+    // Ignore malformed hash encoding
+  }
+  try {
+    const fromQuery = new URLSearchParams(search).get('show')?.trim();
+    if (fromQuery) return fromQuery;
+  } catch {
+    // Ignore malformed query string
+  }
+  return null;
+}
+
+/**
+ * Parse YYYY cleanly from a show date string, falling back to numeric show.year.
+ */
+export function parseShowYear(dateStr: string, fallbackYear?: number): number {
+  const match = String(dateStr || '').match(/^(\d{4})-/);
+  if (match) {
+    const y = Number(match[1]);
+    if (Number.isFinite(y) && y >= 2000 && y <= 2100) return y;
+  }
+  return typeof fallbackYear === 'number' && Number.isFinite(fallbackYear) ? fallbackYear : 0;
+}
+
+/**
+ * Infer a clean eventType badge from verified venue/notes strings when not explicitly specified.
+ */
+export function inferEventType(show: Pick<Show, 'venue' | 'notes' | 'eventType' | 'setlist'>): ShowEventType {
+  if (show.eventType) return show.eventType;
+  const text = `${show.venue} ${show.notes ?? ''}`.toLowerCase();
+  if (/\b(radio|npr|tiny desk|kexp|paste studio|siriusxm|wmot|bbc|session|audiotree|jam in the van|sugarshack)\b/i.test(text)) {
+    return 'radio_session';
+  }
+  if (/\b(festival|fest\b|bonnaroo|lollapalooza|telluride|merlefest|delfest|blue ox|hulaween|romp|lockn|newport folk|hardly strictly|railbird|bourbon & beyond|farm aid|outlaw music)\b/i.test(text)) {
+    return 'festival';
+  }
+  if (/\b(concert film|documentary|movie|livestream film)\b/i.test(text)) {
+    return 'concert_film';
+  }
+  if (/\b(partial|incomplete|set 1 only|set 2 only)\b/i.test(text)) {
+    return 'partial';
+  }
+  return 'full_show';
+}
+
+export const EVENT_TYPE_LABELS: Record<ShowEventType, string> = {
+  full_show: 'Full Show',
+  festival: 'Festival',
+  concert_film: 'Concert Film',
+  radio_session: 'Radio / Studio Session',
+  partial: 'Partial Recording',
+};
+
+/**
  * Globally identify recaps, clips, and promo/livestream-preview videos that should be hidden by default.
  */
 export function isRecapOrPromo(show: Show): boolean {
@@ -95,7 +177,9 @@ export function isRecapOrPromo(show: Show): boolean {
 }
 
 export function formatLocation(show: Show): string {
-  return [show.city, show.state].filter(Boolean).join(', ');
+  return [show.city, show.state, show.country && show.country !== 'USA' && show.country !== 'US' ? show.country : '']
+    .filter(Boolean)
+    .join(', ');
 }
 
 export function formatShowHeading(show: Show): string {
@@ -138,6 +222,82 @@ export function parseSetlist(setlist?: string): string[] {
 }
 
 /**
+ * Build structured SetlistSet[] from either explicit show.sets[] or flat show.setlist + trackSets/trackDurations.
+ */
+export function getStructuredSets(show: Show): SetlistSet[] {
+  if (show.sets && show.sets.length > 0) {
+    return show.sets;
+  }
+
+  const rawSongs = parseSetlist(show.setlist);
+  if (rawSongs.length === 0) return [];
+
+  const buckets = new Map<number, SetlistSet>();
+  const getSetName = (num: number): string => {
+    if (num === 4) return 'Encore';
+    if (num === 5) return 'Encore 2';
+    return `Set ${num}`;
+  };
+
+  const hasSetNumbers = Boolean(show.trackSets && show.trackSets.length > 0);
+
+  rawSongs.forEach((rawTitle, idx) => {
+    const segue = rawTitle.endsWith('>') || rawTitle.endsWith('->');
+    const cleanTitle = rawTitle.replace(/\s*-?>\s*$/, '').trim();
+    const setNum = hasSetNumbers ? show.trackSets![idx] || 1 : 1;
+    let bucket = buckets.get(setNum);
+    if (!bucket) {
+      bucket = {
+        name: hasSetNumbers ? getSetName(setNum) : 'Setlist',
+        setNumber: setNum,
+        songs: [],
+      };
+      buckets.set(setNum, bucket);
+    }
+
+    bucket.songs.push({
+      position: idx + 1,
+      title: cleanTitle,
+      segue,
+      durationSeconds: show.trackDurations?.[idx],
+    });
+  });
+
+  return Array.from(buckets.values()).sort((a, b) => a.setNumber - b.setNumber);
+}
+
+/**
+ * Flatten structured sets or raw setlist string into ordered song titles.
+ */
+export function getOrderedSongTitles(show: Show): string[] {
+  if (show.sets && show.sets.length > 0) {
+    return show.sets.flatMap((s) => s.songs.map((song) => song.title));
+  }
+  return parseSetlist(show.setlist);
+}
+
+/**
+ * Parse legacy `//` or `|` delimited reviews string into ShowReview[] when reviewsList isn't populated.
+ */
+export function getShowReviews(show: Show): ShowReview[] {
+  if (show.reviewsList && show.reviewsList.length > 0) {
+    return show.reviewsList;
+  }
+  if (!show.reviews || !show.reviews.trim()) return [];
+
+  const delimiter = show.reviews.includes(' // ') ? ' // ' : '|';
+  return show.reviews
+    .split(delimiter)
+    .map((chunk) => chunk.trim())
+    .filter(Boolean)
+    .map((text, idx) => ({
+      id: `${show.id}-rev-${idx}`,
+      text,
+      source: 'archive' as const,
+    }));
+}
+
+/**
  * Normalize a song title for reliable setlist overlap and multi-song filtering
  * (ignores punctuation, apostrophes, extra spaces, and case).
  */
@@ -159,7 +319,7 @@ export function isMeaningfulSong(song: string): boolean {
 }
 
 /**
- * Strip trailing "(Part N)" or "(Set N)" suffix from venue names to identify multi-part recordings
+ * Strip trailing "(Part N)" or "(Recap)" suffix from venue names to identify multi-part recordings
  * from the same performance.
  */
 export function getBaseVenueName(venue: string): string {
@@ -205,6 +365,18 @@ export function getSameShowParts(shows: Show[], target: Show): Show[] {
 }
 
 /**
+ * Resolve show poster URL using strict priority:
+ * customPosterUrl -> posterUrl -> nugsArtworkUrl
+ */
+export function getShowPosterUrl(show: Show): string | null {
+  const candidates = [show.customPosterUrl, show.posterUrl, show.nugsArtworkUrl];
+  for (const url of candidates) {
+    if (isSafeHttpUrl(url)) return url!.trim();
+  }
+  return null;
+}
+
+/**
  * Collapse split shows sharing the same date and base venue into unified GroupedShow cards,
  * globally filtering out recaps/promos by default and enriching with verified Nugs catalog metadata.
  */
@@ -234,33 +406,59 @@ export function groupShowsByPerformance(
       return partA - partB || a.id.localeCompare(b.id);
     });
 
-    const playableParts = sortedParts.filter((p) => getVideoInfo(p.videoUrl) !== null);
+    const playableParts = sortedParts.filter((p) => getVideoInfo(p.directStreamUrl || p.videoUrl) !== null);
     const canonical = playableParts[0] ?? sortedParts[0];
     const displayVenue = getBaseVenueName(canonical.venue);
+    const canonicalYear = parseShowYear(canonical.date, canonical.year);
 
     // Merge metadata from sibling parts so the unified card never loses setlist/notes/lineup
     const mergedSetlist =
       canonical.setlist || sortedParts.find((p) => p.setlist && p.setlist.trim())?.setlist;
+    const mergedSets =
+      canonical.sets || sortedParts.find((p) => p.sets && p.sets.length > 0)?.sets;
     const mergedNotes =
       canonical.notes || sortedParts.find((p) => p.notes && p.notes.trim())?.notes;
     const mergedBand =
       canonical.bandMembers || sortedParts.find((p) => p.bandMembers)?.bandMembers;
     const mergedReviews =
       canonical.reviews || sortedParts.find((p) => p.reviews)?.reviews;
+    const mergedReviewsList =
+      canonical.reviewsList || sortedParts.find((p) => p.reviewsList && p.reviewsList.length > 0)?.reviewsList;
+    const mergedTiming =
+      canonical.timing || sortedParts.find((p) => p.timing)?.timing;
+    const mergedAudio =
+      canonical.audioSources || sortedParts.find((p) => p.audioSources && p.audioSources.length > 0)?.audioSources;
+    const mergedBmfsdb =
+      canonical.bmfsdbUuid || sortedParts.find((p) => p.bmfsdbUuid)?.bmfsdbUuid;
 
     const nugs = getNugsMetadataForDate(canonical.date);
+    const resolvedNugsId = canonical.nugsReleaseId || canonical.nugsShowId || nugs?.nugsShowId;
 
-    const enrichedParts = sortedParts.map((part) => ({
-      ...part,
-      setlist: part.setlist || mergedSetlist,
-      notes: part.notes || mergedNotes,
-      bandMembers: part.bandMembers || mergedBand,
-      reviews: part.reviews || mergedReviews,
-      nugsShowId: part.nugsShowId || nugs?.nugsShowId,
-      nugsArtworkUrl: part.nugsArtworkUrl || nugs?.artworkUrl,
-      trackDurations: part.trackDurations || nugs?.trackDurations,
-      trackSets: part.trackSets || nugs?.trackSets,
-    }));
+    const enrichedParts = sortedParts.map((part) => {
+      const partNugsId = part.nugsReleaseId || part.nugsShowId || resolvedNugsId;
+      const partArtwork = part.customPosterUrl || part.posterUrl || part.nugsArtworkUrl || nugs?.artworkUrl;
+      return {
+        ...part,
+        year: parseShowYear(part.date, part.year || canonicalYear),
+        eventType: inferEventType(part),
+        setlist: part.setlist || mergedSetlist,
+        sets: part.sets || mergedSets,
+        notes: part.notes || mergedNotes,
+        bandMembers: part.bandMembers || mergedBand,
+        reviews: part.reviews || mergedReviews,
+        reviewsList: part.reviewsList || mergedReviewsList,
+        timing: part.timing || mergedTiming,
+        audioSources: part.audioSources || mergedAudio,
+        bmfsdbUuid: part.bmfsdbUuid || mergedBmfsdb,
+        relistenDateSlug: part.relistenDateSlug || part.date,
+        nugsReleaseId: partNugsId,
+        nugsShowId: partNugsId,
+        nugsArtworkUrl: part.nugsArtworkUrl || nugs?.artworkUrl,
+        posterUrl: part.posterUrl || partArtwork,
+        trackDurations: part.trackDurations || nugs?.trackDurations,
+        trackSets: part.trackSets || nugs?.trackSets,
+      };
+    });
 
     const primaryShow =
       enrichedParts.find((p) => p.id === canonical.id) ?? enrichedParts[0];
@@ -268,10 +466,24 @@ export function groupShowsByPerformance(
     let hasYouTube = false;
     let hasDrive = false;
     for (const part of playableParts) {
-      const info = getVideoInfo(part.videoUrl);
+      const info = getVideoInfo(part.directStreamUrl || part.videoUrl);
       if (info?.source === 'youtube') hasYouTube = true;
       if (info?.source === 'drive') hasDrive = true;
     }
+
+    const hasExplicitChapters = Boolean(
+      (primaryShow.trackDurations && primaryShow.trackDurations.length > 0) ||
+        (primaryShow.sets &&
+          primaryShow.sets.some((set) =>
+            set.songs.some(
+              (s) =>
+                (typeof s.durationSeconds === 'number' && s.durationSeconds > 0) ||
+                typeof s.videoTimestampSeconds === 'number'
+            )
+          )) ||
+        (primaryShow.timing?.explicitTimestamps &&
+          Object.keys(primaryShow.timing.explicitTimestamps).length > 0)
+    );
 
     groups.push({
       groupKey,
@@ -282,9 +494,7 @@ export function groupShowsByPerformance(
       hasPlayableVideo: playableParts.length > 0,
       hasYouTube,
       hasDrive,
-      hasChapters: Boolean(
-        primaryShow.trackDurations && primaryShow.trackDurations.length > 0
-      ),
+      hasChapters: hasExplicitChapters,
     });
   }
 
@@ -310,17 +520,21 @@ export function computeGroupedArchiveStats(
 
   for (const group of groups) {
     const show = group.primaryShow;
-    let summary = yearMap.get(show.year);
+    const year = parseShowYear(show.date, show.year);
+    if (!year) continue;
+
+    let summary = yearMap.get(year);
     if (!summary) {
       summary = {
-        year: show.year,
+        year,
         total: 0,
         videoCount: 0,
         youtubeCount: 0,
         driveCount: 0,
         setlistCount: 0,
+        noVideoCount: 0,
       };
-      yearMap.set(show.year, summary);
+      yearMap.set(year, summary);
     }
 
     summary.total += 1;
@@ -337,9 +551,13 @@ export function computeGroupedArchiveStats(
       }
     } else {
       noVideoCount += 1;
+      summary.noVideoCount += 1;
     }
 
-    if (show.setlist && show.setlist.trim().length > 0) {
+    const hasSetlist =
+      Boolean(show.setlist && show.setlist.trim().length > 0) ||
+      Boolean(show.sets && show.sets.some((s) => s.songs.length > 0));
+    if (hasSetlist) {
       setlistCount += 1;
       summary.setlistCount += 1;
     }
@@ -359,20 +577,114 @@ export function computeGroupedArchiveStats(
   };
 }
 
+/**
+ * Dynamically compute exact Tour Years counts for the currently active collection
+ * so "All Years" ALWAYS equals the exact sum of the per-year rows across every tab
+ * (Watchable, YouTube, Drive, With Setlist, Full Archive, Archive Only, Saved, Recent).
+ */
+export function computeCollectionYearCounts(
+  groups: GroupedShow[],
+  collection: CollectionFilter,
+  savedIds: Set<string>,
+  recentIds: string[]
+): CollectionYearCounts {
+  const byYear: Record<number, number> = {};
+  let allYearsCount = 0;
+
+  const unitLabelMap: Record<CollectionFilter, string> = {
+    video: 'watchable',
+    youtube: 'youtube',
+    drive: 'drive',
+    setlist: 'setlists',
+    all: 'all',
+    none: 'archive only',
+    saved: 'saved',
+    recent: 'recent',
+  };
+
+  if (collection === 'recent') {
+    const byShowId = new Map<string, GroupedShow>();
+    for (const g of groups) {
+      for (const p of g.parts) byShowId.set(p.id, g);
+    }
+    const seen = new Set<string>();
+    for (const id of recentIds) {
+      const g = byShowId.get(id);
+      if (!g || seen.has(g.groupKey)) continue;
+      seen.add(g.groupKey);
+      const y = parseShowYear(g.primaryShow.date, g.primaryShow.year);
+      if (!y) continue;
+      byYear[y] = (byYear[y] ?? 0) + 1;
+      allYearsCount += 1;
+    }
+    return { allYearsCount, byYear, unitLabel: unitLabelMap[collection] };
+  }
+
+  for (const group of groups) {
+    const show = group.primaryShow;
+    const hasSetlist =
+      Boolean(show.setlist && show.setlist.trim().length > 0) ||
+      Boolean(show.sets && show.sets.some((s) => s.songs.length > 0));
+
+    let included = false;
+    switch (collection) {
+      case 'video':
+        included = group.hasPlayableVideo;
+        break;
+      case 'youtube':
+        included = group.hasYouTube;
+        break;
+      case 'drive':
+        included = group.hasDrive;
+        break;
+      case 'setlist':
+        included = hasSetlist;
+        break;
+      case 'none':
+        included = !group.hasPlayableVideo;
+        break;
+      case 'saved':
+        included = group.parts.some((p) => savedIds.has(p.id));
+        break;
+      case 'all':
+      default:
+        included = true;
+        break;
+    }
+
+    if (!included) continue;
+    const y = parseShowYear(show.date, show.year);
+    if (!y) continue;
+    byYear[y] = (byYear[y] ?? 0) + 1;
+    allYearsCount += 1;
+  }
+
+  return {
+    allYearsCount,
+    byYear,
+    unitLabel: unitLabelMap[collection],
+  };
+}
+
 export function matchesSearchQuery(show: Show, rawQuery: string): boolean {
   const q = rawQuery.trim().toLowerCase();
   if (!q) return true;
 
   const tokens = q.split(/\s+/).filter(Boolean);
+  const songsText =
+    show.setlist ??
+    (show.sets ? show.sets.flatMap((s) => s.songs.map((song) => song.title)).join(' ') : '');
   const haystack = [
     show.artist,
     show.date,
-    String(show.year),
+    String(parseShowYear(show.date, show.year)),
     getBaseVenueName(show.venue),
     show.venue,
     show.city,
     show.state,
-    show.setlist ?? '',
+    show.country ?? '',
+    show.tour ?? '',
+    songsText,
     show.notes ?? '',
     show.bandMembers ?? '',
   ]
@@ -384,7 +696,7 @@ export function matchesSearchQuery(show: Show, rawQuery: string): boolean {
 
 export function matchesSelectedSongs(show: Show, selectedSongs?: string[]): boolean {
   if (!selectedSongs || selectedSongs.length === 0) return true;
-  const songs = parseSetlist(show.setlist);
+  const songs = getOrderedSongTitles(show);
   if (songs.length === 0) return false;
 
   const normalizedSet = new Set(songs.map(normalizeSongTitle));
@@ -392,7 +704,6 @@ export function matchesSelectedSongs(show: Show, selectedSongs?: string[]): bool
     const normWanted = normalizeSongTitle(wanted);
     if (!normWanted) return true;
     if (normalizedSet.has(normWanted)) return true;
-    // Allow partial substring match (e.g., "Heartbeat Of America")
     for (const candidate of normalizedSet) {
       if (candidate.includes(normWanted)) return true;
     }
@@ -430,7 +741,8 @@ export function filterAndSortGroupedShows(
       const g = byShowId.get(id);
       if (!g || seenGroups.has(g.groupKey)) continue;
       seenGroups.add(g.groupKey);
-      if (selectedYear !== 'All' && g.primaryShow.year !== selectedYear) continue;
+      const y = parseShowYear(g.primaryShow.date, g.primaryShow.year);
+      if (selectedYear !== 'All' && y !== selectedYear) continue;
       if (!matchesSearchQuery(g.primaryShow, searchQuery)) continue;
       if (!matchesSelectedSongs(g.primaryShow, selectedSongs)) continue;
       ordered.push(g);
@@ -440,9 +752,14 @@ export function filterAndSortGroupedShows(
 
   const filtered = groups.filter((group) => {
     const show = group.primaryShow;
-    if (selectedYear !== 'All' && show.year !== selectedYear) return false;
+    const y = parseShowYear(show.date, show.year);
+    if (selectedYear !== 'All' && y !== selectedYear) return false;
     if (!matchesSearchQuery(show, searchQuery)) return false;
     if (!matchesSelectedSongs(show, selectedSongs)) return false;
+
+    const hasSetlist =
+      Boolean(show.setlist && show.setlist.trim().length > 0) ||
+      Boolean(show.sets && show.sets.some((s) => s.songs.length > 0));
 
     switch (collection) {
       case 'video':
@@ -452,7 +769,7 @@ export function filterAndSortGroupedShows(
       case 'drive':
         return group.hasDrive;
       case 'setlist':
-        return Boolean(show.setlist && show.setlist.trim().length > 0);
+        return hasSetlist;
       case 'none':
         return !group.hasPlayableVideo;
       case 'saved':
@@ -508,7 +825,8 @@ export function countHiddenArchiveMatches(
   let count = 0;
   for (const group of groups) {
     if (group.hasPlayableVideo) continue;
-    if (selectedYear !== 'All' && group.primaryShow.year !== selectedYear) continue;
+    const y = parseShowYear(group.primaryShow.date, group.primaryShow.year);
+    if (selectedYear !== 'All' && y !== selectedYear) continue;
     if (!matchesSearchQuery(group.primaryShow, searchQuery)) continue;
     if (!matchesSelectedSongs(group.primaryShow, selectedSongs)) continue;
     count += 1;
@@ -523,7 +841,7 @@ export function buildSongIndex(groups: GroupedShow[]): SongIndexEntry[] {
   const map = new Map<string, SongIndexEntry>();
 
   for (const group of groups) {
-    const songs = parseSetlist(group.primaryShow.setlist);
+    const songs = getOrderedSongTitles(group.primaryShow);
     const seenInShow = new Set<string>();
     for (const rawSong of songs) {
       if (!isMeaningfulSong(rawSong)) continue;
@@ -563,7 +881,7 @@ export function findSimilarShows(
   targetShow: Show,
   limit = 16
 ): SimilarShowMatch[] {
-  const targetSongs = parseSetlist(targetShow.setlist).filter(isMeaningfulSong);
+  const targetSongs = getOrderedSongTitles(targetShow).filter(isMeaningfulSong);
   if (targetSongs.length === 0) return [];
 
   const targetKey = getPerformanceGroupKey(targetShow);
@@ -580,7 +898,7 @@ export function findSimilarShows(
     if (group.groupKey === targetKey) continue;
     if (!group.hasPlayableVideo) continue;
 
-    const candidateSongs = parseSetlist(group.primaryShow.setlist).filter(isMeaningfulSong);
+    const candidateSongs = getOrderedSongTitles(group.primaryShow).filter(isMeaningfulSong);
     if (candidateSongs.length === 0) continue;
 
     const candidateNorms = new Set(candidateSongs.map(normalizeSongTitle));
@@ -647,10 +965,16 @@ export function getUpNextGroups(
   };
 
   const targetDay = dateToEpochDay(selectedShow.date);
+  const targetYear = parseShowYear(selectedShow.date, selectedShow.year);
 
   // 1. Chronological tour neighbors from the same tour year (sorted by closest date proximity)
   const sameYearNeighbors = allGroups
-    .filter((g) => g.hasPlayableVideo && g.primaryShow.year === selectedShow.year && g.groupKey !== currentGroupKey)
+    .filter(
+      (g) =>
+        g.hasPlayableVideo &&
+        parseShowYear(g.primaryShow.date, g.primaryShow.year) === targetYear &&
+        g.groupKey !== currentGroupKey
+    )
     .sort((a, b) => {
       const distA = Math.abs(dateToEpochDay(a.primaryShow.date) - targetDay);
       const distB = Math.abs(dateToEpochDay(b.primaryShow.date) - targetDay);
@@ -734,4 +1058,72 @@ export function pickRandomPlayableShow(
     rng
   );
   return picked?.primaryShow ?? null;
+}
+
+/**
+ * Compute per-song archive stats (total performances, date of first & most recent performance)
+ * for the Setlist Stats / Gaps tab in the player.
+ */
+export function computeShowSongStats(
+  allGroups: GroupedShow[],
+  targetShow: Show
+): Array<{
+  title: string;
+  totalPerformances: number;
+  playablePerformances: number;
+  gapBeforeShow: number | null;
+  isDebut: boolean;
+}> {
+  const targetSongs = getOrderedSongTitles(targetShow);
+  if (targetSongs.length === 0) return [];
+
+  // Sort all performances chronologically once for exact gap calculation
+  const chronological = [...allGroups].sort((a, b) =>
+    a.primaryShow.date.localeCompare(b.primaryShow.date)
+  );
+  const targetKey = getPerformanceGroupKey(targetShow);
+  const targetIdx = chronological.findIndex((g) => g.groupKey === targetKey);
+
+  const songAppearances = new Map<
+    string,
+    { total: number; playable: number; priorIndices: number[] }
+  >();
+
+  chronological.forEach((group, idx) => {
+    const titles = getOrderedSongTitles(group.primaryShow);
+    const seen = new Set<string>();
+    for (const t of titles) {
+      const norm = normalizeSongTitle(t);
+      if (!norm || seen.has(norm)) continue;
+      seen.add(norm);
+      let entry = songAppearances.get(norm);
+      if (!entry) {
+        entry = { total: 0, playable: 0, priorIndices: [] };
+        songAppearances.set(norm, entry);
+      }
+      entry.total += 1;
+      if (group.hasPlayableVideo) entry.playable += 1;
+      if (targetIdx >= 0 && idx < targetIdx) {
+        entry.priorIndices.push(idx);
+      }
+    }
+  });
+
+  return targetSongs.map((title) => {
+    const norm = normalizeSongTitle(title);
+    const stat = songAppearances.get(norm);
+    const prior = stat?.priorIndices ?? [];
+    const lastPriorIdx = prior.length > 0 ? prior[prior.length - 1] : -1;
+    const gapBeforeShow =
+      targetIdx >= 0 && lastPriorIdx >= 0 ? targetIdx - lastPriorIdx - 1 : null;
+    const isDebut = targetIdx >= 0 && prior.length === 0 && (stat?.total ?? 0) > 0;
+
+    return {
+      title,
+      totalPerformances: stat?.total ?? 0,
+      playablePerformances: stat?.playable ?? 0,
+      gapBeforeShow,
+      isDebut,
+    };
+  });
 }

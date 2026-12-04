@@ -16,19 +16,29 @@ import {
   X,
 } from 'lucide-react';
 import { SHOWS } from './data/shows';
-import { CustomShowTiming, LayoutMode, Show } from './types';
+import { CustomShowTiming, LayoutMode, Show, ShowOverride } from './types';
 import {
   CollectionFilter,
   SortOrder,
   buildSongIndex,
+  computeCollectionYearCounts,
   computeGroupedArchiveStats,
   countHiddenArchiveMatches,
   filterAndSortGroupedShows,
   getPerformanceGroupKey,
   groupShowsByPerformance,
   isRecapOrPromo,
+  parseShowIdFromLocation,
   pickRandomPlayableGroup,
 } from './utils/shows';
+import {
+  applyOverridesToCatalog,
+  fetchShowsIndex,
+  indexEntriesToShows,
+  loadStagedOverrides,
+  persistStagedOverrides,
+} from './utils/dataLoader';
+import { IS_DEV_STUDIO_ENABLED } from './utils/env';
 import {
   detectCurrentBrowserProfile,
   hasAutostartFlag,
@@ -60,6 +70,8 @@ import { DeviceLander } from './components/DeviceLander';
 import { MultiSongFilter } from './components/MultiSongFilter';
 import { BigPictureView } from './components/BigPictureView';
 import { MobileNavBar } from './components/MobileNavBar';
+import { DevBuildBadge } from './components/DevBuildBadge';
+import { ArchiveStudioDrawer } from './components/ArchiveStudioDrawer';
 
 const PAGE_SIZE = 48;
 
@@ -80,7 +92,7 @@ const COLLECTION_META: Record<
   drive: {
     title: 'Google Drive Tapes',
     subtitle:
-      'Full-concert video captures paired with official show artwork, chapter sync, and setlist navigation.',
+      'Full-concert video captures streamed with Range seeking, official artwork, and setlist chapters.',
   },
   setlist: {
     title: 'Shows with Setlists',
@@ -93,8 +105,9 @@ const COLLECTION_META: Record<
       'Every documented full Billy Strings performance from 2012 through 2026 (recaps hidden).',
   },
   none: {
-    title: 'Archive Records (No Video)',
-    subtitle: 'Historical tour dates and setlist entries without linked video footage.',
+    title: 'Archive Records (Audio & Setlists)',
+    subtitle:
+      'Historical tour dates without video footage — stream Relisten / Archive.org taper audio inside any show.',
   },
   saved: {
     title: 'Saved Shows',
@@ -107,11 +120,42 @@ const COLLECTION_META: Record<
 };
 
 export default function App() {
+  // Hydrate from sharded public/data/shows-index.json if available, with instant bundled SHOWS fallback
+  const [shardedBaseShows, setShardedBaseShows] = useState<Show[] | null>(null);
+  const [shardedHiddenRecaps, setShardedHiddenRecaps] = useState<number | null>(null);
+
+  // Dev Studio staged overrides (only active when IS_DEV_STUDIO_ENABLED is true)
+  const [stagedOverrides, setStagedOverrides] = useState<Record<string, ShowOverride>>(() =>
+    IS_DEV_STUDIO_ENABLED ? loadStagedOverrides() : {}
+  );
+  const [studioOpen, setStudioOpen] = useState(false);
+  const [studioEditingShow, setStudioEditingShow] = useState<Show | null>(null);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetchShowsIndex().then((indexFile) => {
+      if (cancelled || !indexFile || indexFile.shows.length === 0) return;
+      setShardedBaseShows(indexEntriesToShows(indexFile.shows));
+      setShardedHiddenRecaps(indexFile.hiddenRecapCount);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  const catalogShows = useMemo(() => {
+    const base = shardedBaseShows ?? SHOWS;
+    return IS_DEV_STUDIO_ENABLED
+      ? applyOverridesToCatalog(base, stagedOverrides)
+      : base;
+  }, [shardedBaseShows, stagedOverrides]);
+
   // Globally collapse multi-part performances and filter out all recaps/promos
-  const allGroups = useMemo(() => groupShowsByPerformance(SHOWS, false), []);
+  const allGroups = useMemo(() => groupShowsByPerformance(catalogShows, false), [catalogShows]);
   const hiddenRecapCount = useMemo(
-    () => SHOWS.filter((s) => isRecapOrPromo(s)).length,
-    []
+    () =>
+      shardedHiddenRecaps ?? SHOWS.filter((s) => isRecapOrPromo(s)).length,
+    [shardedHiddenRecaps]
   );
   const stats = useMemo(
     () => computeGroupedArchiveStats(allGroups, hiddenRecapCount),
@@ -129,27 +173,31 @@ export default function App() {
     () => hasAutostartFlag(typeof window !== 'undefined' ? window.location.search : ''),
     []
   );
+  const initialDeepLinkShowId = useMemo(
+    () =>
+      typeof window !== 'undefined'
+        ? parseShowIdFromLocation(window.location.search, window.location.hash)
+        : null,
+    []
+  );
 
   const [savedMode, setSavedMode] = useState<LayoutMode | null>(() => loadLayoutMode());
   const [layoutMode, setLayoutMode] = useState<LayoutMode>(
     () => initialQueryMode ?? loadLayoutMode() ?? detectedMode
   );
   const [showLander, setShowLander] = useState<boolean>(
-    () => !initialQueryMode && !initialAutostart && loadLayoutMode() === null
+    () =>
+      !initialQueryMode &&
+      !initialAutostart &&
+      !initialDeepLinkShowId &&
+      loadLayoutMode() === null
   );
   const [modeMenuOpen, setModeMenuOpen] = useState(false);
 
   const [selectedShow, setSelectedShow] = useState<Show | null>(() => {
-    try {
-      const showParam = new URLSearchParams(window.location.search).get('show');
-      if (showParam) {
-        const direct = SHOWS.find((s) => s.id === showParam);
-        if (direct && !isRecapOrPromo(direct)) return direct;
-      }
-    } catch {
-      // Ignore URL parsing errors
-    }
-    return null;
+    if (!initialDeepLinkShowId) return null;
+    const direct = SHOWS.find((s) => s.id === initialDeepLinkShowId);
+    return direct && !isRecapOrPromo(direct) ? direct : null;
   });
 
   const [searchQuery, setSearchQuery] = useState('');
@@ -178,7 +226,35 @@ export default function App() {
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const savedIds = useMemo(() => new Set(savedIdList), [savedIdList]);
 
-  // Sync ?show= query param & record recently watched
+  // Keep selectedShow in sync if user stages an edit in Dev Studio
+  const resolvedSelectedShow = useMemo(() => {
+    if (!selectedShow) return null;
+    for (const g of allGroups) {
+      const part = g.parts.find((p) => p.id === selectedShow.id);
+      if (part) return part;
+    }
+    return selectedShow;
+  }, [selectedShow, allGroups]);
+
+  // Support legacy `#show-{id}` hash permalinks on hashchange
+  useEffect(() => {
+    const handleHashChange = () => {
+      const id = parseShowIdFromLocation(window.location.search, window.location.hash);
+      if (!id) return;
+      for (const g of allGroups) {
+        const part = g.parts.find((p) => p.id === id);
+        if (part) {
+          setSelectedShow(part);
+          setShowLander(false);
+          return;
+        }
+      }
+    };
+    window.addEventListener('hashchange', handleHashChange);
+    return () => window.removeEventListener('hashchange', handleHashChange);
+  }, [allGroups]);
+
+  // Sync URL permalink (`#show-{id}` preserved if entered via hash, otherwise `?show={id}`) & record recent
   useEffect(() => {
     if (selectedShow) {
       setRecentIdList((prev) => {
@@ -191,9 +267,16 @@ export default function App() {
     try {
       const url = new URL(window.location.href);
       if (selectedShow) {
-        url.searchParams.set('show', selectedShow.id);
+        if (url.hash.startsWith('#show-')) {
+          url.hash = `#show-${encodeURIComponent(selectedShow.id)}`;
+        } else {
+          url.searchParams.set('show', selectedShow.id);
+        }
       } else {
         url.searchParams.delete('show');
+        if (url.hash.startsWith('#show-')) {
+          url.hash = '';
+        }
       }
       window.history.replaceState({}, '', url.toString());
     } catch {
@@ -201,10 +284,10 @@ export default function App() {
     }
   }, [selectedShow?.id]);
 
-  // Press "/" outside inputs to focus search in desktop/mobile browse
+  // Press "/" outside inputs to focus search
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (selectedShow || showLander || layoutMode === 'tv') return;
+      if (selectedShow || showLander || studioOpen || layoutMode === 'tv') return;
       const target = e.target as HTMLElement | null;
       if (
         target &&
@@ -221,11 +304,17 @@ export default function App() {
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [selectedShow, showLander, layoutMode]);
+  }, [selectedShow, showLander, studioOpen, layoutMode]);
 
   useEffect(() => {
     setVisibleCount(PAGE_SIZE);
   }, [searchQuery, selectedSongs, selectedYear, collection, sortOrder]);
+
+  // Dynamically computed exact Tour Years counts for active collection (fixes 1,412 vs 557 mismatch!)
+  const collectionYearCounts = useMemo(
+    () => computeCollectionYearCounts(allGroups, collection, savedIds, recentIdList),
+    [allGroups, collection, savedIds, recentIdList]
+  );
 
   const filteredGroups = useMemo(
     () =>
@@ -301,10 +390,6 @@ export default function App() {
     );
   };
 
-  /**
-   * Secondary action from a song row inside PlayerModal:
-   * Filter the archive to all playable shows featuring that song.
-   */
   const handleFindSongPerformances = (song: string) => {
     setSelectedShow(null);
     setCollection('video');
@@ -339,6 +424,29 @@ export default function App() {
     persistAutoAdvanceParts(enabled);
   };
 
+  // Dev Studio staging handlers
+  const handleStageOverride = (override: ShowOverride) => {
+    if (!IS_DEV_STUDIO_ENABLED) return;
+    setStagedOverrides((prev) => {
+      const next = { ...prev, [override.id]: override };
+      return persistStagedOverrides(next);
+    });
+  };
+
+  const handleRemoveStagedOverride = (showId: string) => {
+    if (!IS_DEV_STUDIO_ENABLED) return;
+    setStagedOverrides((prev) => {
+      const next = { ...prev };
+      delete next[showId];
+      return persistStagedOverrides(next);
+    });
+  };
+
+  const handleResetAllStaged = () => {
+    if (!IS_DEV_STUDIO_ENABLED) return;
+    setStagedOverrides(persistStagedOverrides({}));
+  };
+
   const resetFilters = () => {
     setSelectedShow(null);
     setSelectedYear('All');
@@ -354,7 +462,6 @@ export default function App() {
 
   const yearNumbers = useMemo(() => stats.years.map((y) => y.year), [stats.years]);
 
-  // First-visit Adaptive Device Lander
   if (showLander) {
     return (
       <DeviceLander
@@ -379,7 +486,7 @@ export default function App() {
           years={yearNumbers}
           savedIds={savedIds}
           selectedSongs={selectedSongs}
-          playerOpen={Boolean(selectedShow)}
+          playerOpen={Boolean(resolvedSelectedShow)}
           onSelectCollection={setCollection}
           onSelectYear={setSelectedYear}
           onSelectShow={setSelectedShow}
@@ -512,10 +619,10 @@ export default function App() {
           </header>
 
           <div className="flex flex-1 min-w-0">
-            {/* Desktop Sidebar (hidden in explicit Mobile Mode) */}
             {!isMobileMode && (
               <Sidebar
                 stats={stats}
+                yearCounts={collectionYearCounts}
                 collection={collection}
                 selectedYear={selectedYear}
                 savedCount={savedIdList.length}
@@ -525,13 +632,11 @@ export default function App() {
               />
             )}
 
-            {/* Main Browse Workspace */}
             <main
               className={`flex-1 min-w-0 px-4 md:px-8 py-5 md:py-7 ${
                 isMobileMode ? 'pb-20' : ''
               }`}
             >
-              {/* Responsive Collection & Year Strip on smaller Desktop screens */}
               {!isMobileMode && (
                 <div className="lg:hidden space-y-2.5 mb-5">
                   <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pb-0.5">
@@ -542,6 +647,7 @@ export default function App() {
                         { id: 'drive', label: 'Drive' },
                         { id: 'setlist', label: 'Setlists' },
                         { id: 'all', label: 'All Archive' },
+                        { id: 'none', label: 'Archive Only' },
                         { id: 'saved', label: `Saved (${savedIdList.length})` },
                       ] as Array<{ id: CollectionFilter; label: string }>
                     ).map((item) => (
@@ -608,7 +714,6 @@ export default function App() {
                 </div>
               </div>
 
-              {/* Multi-Song Setlist Finder (inline on Desktop, also in Filter Sheet on Mobile) */}
               {!isMobileMode && (
                 <MultiSongFilter
                   songIndex={songIndex}
@@ -619,7 +724,6 @@ export default function App() {
                 />
               )}
 
-              {/* Active mobile song filter strip if songs selected */}
               {isMobileMode && selectedSongs.length > 0 && (
                 <div className="flex flex-wrap items-center gap-1.5 mb-4">
                   {selectedSongs.map((song) => (
@@ -636,7 +740,6 @@ export default function App() {
                 </div>
               )}
 
-              {/* Escape Hatch for Hidden Archive-Only Matches */}
               {hiddenArchiveMatches > 0 && (
                 <div className="mb-6 px-4 py-3 rounded-xl bg-[#141418] border border-white/[0.08] flex flex-wrap items-center justify-between gap-3 text-sm">
                   <span className="text-zinc-300">
@@ -656,7 +759,6 @@ export default function App() {
                 </div>
               )}
 
-              {/* Unified Show Grid */}
               {visibleGroups.length > 0 ? (
                 <>
                   <div
@@ -732,8 +834,7 @@ export default function App() {
             </main>
           </div>
 
-          {/* Mobile Mode Thumb-Friendly Bottom Nav & Sheets */}
-          {isMobileMode && !selectedShow && (
+          {isMobileMode && !resolvedSelectedShow && (
             <MobileNavBar
               stats={stats}
               collection={collection}
@@ -759,17 +860,18 @@ export default function App() {
       )}
 
       {/* Seamless Chapterized Concert Player */}
-      {selectedShow && (
+      {resolvedSelectedShow && (
         <PlayerModal
-          show={selectedShow}
+          show={resolvedSelectedShow}
           layoutMode={layoutMode}
           filteredGroups={filteredGroups}
           allGroups={allGroups}
-          isSaved={savedIds.has(selectedShow.id)}
-          syncOffset={syncOffsets[selectedShow.id] ?? 0}
-          customStreamUrl={customStreams[selectedShow.id]}
-          customTiming={customTimings[selectedShow.id]}
+          isSaved={savedIds.has(resolvedSelectedShow.id)}
+          syncOffset={syncOffsets[resolvedSelectedShow.id] ?? 0}
+          customStreamUrl={customStreams[resolvedSelectedShow.id]}
+          customTiming={customTimings[resolvedSelectedShow.id]}
           autoAdvanceParts={autoAdvanceParts}
+          devStudioEnabled={IS_DEV_STUDIO_ENABLED}
           onClose={() => setSelectedShow(null)}
           onSelectShow={setSelectedShow}
           onToggleSave={handleToggleSave}
@@ -778,6 +880,36 @@ export default function App() {
           onSaveCustomStream={handleSaveCustomStream}
           onSaveCustomTiming={handleSaveCustomTiming}
           onToggleAutoAdvance={handleToggleAutoAdvance}
+          onOpenDevStudio={
+            IS_DEV_STUDIO_ENABLED
+              ? (showToEdit) => {
+                  setStudioEditingShow(showToEdit);
+                  setStudioOpen(true);
+                }
+              : undefined
+          }
+          onStageOverride={IS_DEV_STUDIO_ENABLED ? handleStageOverride : undefined}
+        />
+      )}
+
+      {/* Non-production Dev Build Badge & Strictly Gated In-Site Archive Studio */}
+      <DevBuildBadge
+        stagedCount={Object.keys(stagedOverrides).length}
+        onOpenStudio={() => {
+          setStudioEditingShow(resolvedSelectedShow);
+          setStudioOpen(true);
+        }}
+      />
+
+      {IS_DEV_STUDIO_ENABLED && (
+        <ArchiveStudioDrawer
+          open={studioOpen}
+          editingShow={studioEditingShow}
+          stagedOverrides={stagedOverrides}
+          onClose={() => setStudioOpen(false)}
+          onStageOverride={handleStageOverride}
+          onRemoveStagedOverride={handleRemoveStagedOverride}
+          onResetAllStaged={handleResetAllStaged}
         />
       )}
     </div>

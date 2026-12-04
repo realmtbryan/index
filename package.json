@@ -9,7 +9,10 @@
     "build": "vite build",
     "preview": "vite preview",
     "clean": "rm -rf dist",
-    "lint": "tsc --noEmit"
+    "lint": "tsc --noEmit",
+    "migrate:shards": "tsx scripts/migrate-sharded.ts",
+    "sync:archive": "tsx scripts/sync/run.ts",
+    "sync:dry-run": "tsx scripts/sync/run.ts --dry-run --limit=10"
   },
   "dependencies": {
     "@google/genai": "^1.29.0",

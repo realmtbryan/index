@@ -8,10 +8,11 @@ import {
   PlayCircle,
   Youtube,
 } from 'lucide-react';
-import { ArchiveStats, CollectionFilter } from '../utils/shows';
+import { ArchiveStats, CollectionFilter, CollectionYearCounts } from '../utils/shows';
 
 interface SidebarProps {
   stats: ArchiveStats;
+  yearCounts: CollectionYearCounts;
   collection: CollectionFilter;
   selectedYear: number | 'All';
   savedCount: number;
@@ -22,6 +23,7 @@ interface SidebarProps {
 
 export function Sidebar({
   stats,
+  yearCounts,
   collection,
   selectedYear,
   savedCount,
@@ -52,9 +54,6 @@ export function Sidebar({
     { id: 'saved', label: 'Saved Shows', count: savedCount, icon: Bookmark },
     { id: 'recent', label: 'Recently Watched', count: recentCount, icon: Clock },
   ];
-
-  const showVideoCounts =
-    collection === 'video' || collection === 'youtube' || collection === 'drive';
 
   return (
     <aside
@@ -88,7 +87,7 @@ export function Sidebar({
                     <span className="truncate">{label}</span>
                   </span>
                   <span className="text-xs font-mono tabular-nums text-zinc-500 shrink-0">
-                    {count}
+                    {count.toLocaleString()}
                   </span>
                 </button>
               );
@@ -122,7 +121,7 @@ export function Sidebar({
                     <span className="truncate">{label}</span>
                   </span>
                   <span className="text-xs font-mono tabular-nums text-zinc-500 shrink-0">
-                    {count}
+                    {count.toLocaleString()}
                   </span>
                 </button>
               );
@@ -133,11 +132,9 @@ export function Sidebar({
         <div className="border-t border-white/[0.07] pt-5">
           <div className="px-3 mb-2 flex items-center justify-between">
             <h2 className="text-xs font-medium text-zinc-500">Tour Years</h2>
-            <span className="text-[11px] text-zinc-600">
-              {showVideoCounts ? 'shows' : 'all'}
-            </span>
+            <span className="text-[11px] text-zinc-500">{yearCounts.unitLabel}</span>
           </div>
-          <div className="space-y-0.5">
+          <div className="space-y-0.5" data-testid="tour-years-list">
             <button
               type="button"
               onClick={() => onSelectYear('All')}
@@ -148,38 +145,35 @@ export function Sidebar({
               }`}
             >
               <span>All Years</span>
-              <span className="text-xs font-mono tabular-nums text-zinc-500">
-                {showVideoCounts ? stats.videoCount : stats.total}
+              <span
+                data-testid="tour-years-all-count"
+                className="text-xs font-mono tabular-nums text-zinc-400"
+              >
+                {yearCounts.allYearsCount.toLocaleString()}
               </span>
             </button>
 
             {stats.years.map((y) => {
               const active = selectedYear === y.year;
-              const yearCount =
-                collection === 'youtube'
-                  ? y.youtubeCount
-                  : collection === 'drive'
-                  ? y.driveCount
-                  : collection === 'video'
-                  ? y.videoCount
-                  : collection === 'setlist'
-                  ? y.setlistCount
-                  : y.total;
+              const yearCount = yearCounts.byYear[y.year] ?? 0;
 
               return (
                 <button
                   key={y.year}
                   type="button"
                   onClick={() => onSelectYear(y.year)}
+                  data-testid={`tour-year-${y.year}`}
                   className={`w-full flex items-center justify-between px-3 py-1.5 rounded-lg text-sm transition-colors cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 ${
                     active
                       ? 'bg-white/[0.1] text-[#f4f4f0] font-semibold'
+                      : yearCount === 0
+                      ? 'text-zinc-600 hover:text-zinc-400 hover:bg-white/[0.03]'
                       : 'text-zinc-400 hover:text-zinc-100 hover:bg-white/[0.04]'
                   }`}
                 >
                   <span className="font-mono tabular-nums">{y.year}</span>
                   <span className="text-xs font-mono tabular-nums text-zinc-500">
-                    {yearCount}
+                    {yearCount.toLocaleString()}
                   </span>
                 </button>
               );

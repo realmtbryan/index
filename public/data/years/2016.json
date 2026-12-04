@@ -1,0 +1,5156 @@
+{
+  "version": 2,
+  "year": 2016,
+  "generatedAt": "2026-12-04T22:19:41.502Z",
+  "shows": {
+    "2016-01-09-344": {
+      "id": "2016-01-09-344",
+      "artist": "Billy Strings",
+      "date": "2016-01-09",
+      "venue": "The Intersection",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-01-09",
+      "groupKey": "2016-01-09::the intersection",
+      "displayVenue": "The Intersection",
+      "parts": [
+        {
+          "id": "2016-01-09-344",
+          "artist": "Billy Strings",
+          "date": "2016-01-09",
+          "venue": "The Intersection",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-01-09"
+        }
+      ]
+    },
+    "2016-01-15-345": {
+      "id": "2016-01-15-345",
+      "artist": "Billy Strings",
+      "date": "2016-01-15",
+      "venue": "East Lansing Hannah Community Center",
+      "city": "E. Lansing",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-01-15",
+      "groupKey": "2016-01-15::east lansing hannah community center",
+      "displayVenue": "East Lansing Hannah Community Center",
+      "parts": [
+        {
+          "id": "2016-01-15-345",
+          "artist": "Billy Strings",
+          "date": "2016-01-15",
+          "venue": "East Lansing Hannah Community Center",
+          "city": "E. Lansing",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-01-15"
+        }
+      ]
+    },
+    "2016-01-16-346": {
+      "id": "2016-01-16-346",
+      "artist": "Billy Strings",
+      "date": "2016-01-16",
+      "venue": "Kalamazoo State Theater",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-01-16",
+      "groupKey": "2016-01-16::kalamazoo state theater",
+      "displayVenue": "Kalamazoo State Theater",
+      "parts": [
+        {
+          "id": "2016-01-16-346",
+          "artist": "Billy Strings",
+          "date": "2016-01-16",
+          "venue": "Kalamazoo State Theater",
+          "city": "Kalamazoo",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-01-16"
+        }
+      ]
+    },
+    "2016-01-30-extra": {
+      "id": "2016-01-30-extra",
+      "artist": "The Denver Bluegrass Generals w/ Billy Strings",
+      "date": "2016-01-30",
+      "venue": "Denver Live Appearance",
+      "city": "Denver",
+      "state": "CO",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/A2P0TNuCOTU",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-01-30",
+      "groupKey": "2016-01-30::denver live appearance",
+      "displayVenue": "Denver Live Appearance",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "3-Part Performance",
+          "parts": [
+            {
+              "id": "2016-01-30-extra",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/A2P0TNuCOTU",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-01-30-extra-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/kgIrOcfYHMs",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-01-30-extra-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/rvnlalueHUA",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-01-30-extra",
+          "artist": "The Denver Bluegrass Generals w/ Billy Strings",
+          "date": "2016-01-30",
+          "venue": "Denver Live Appearance",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/A2P0TNuCOTU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-01-30"
+        },
+        {
+          "id": "2016-01-30-extra-part-1",
+          "artist": "The Denver Bluegrass Generals w/ Billy Strings",
+          "date": "2016-01-30",
+          "venue": "Denver Live Appearance (Part 2)",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/kgIrOcfYHMs",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-01-30"
+        },
+        {
+          "id": "2016-01-30-extra-part-2",
+          "artist": "The Denver Bluegrass Generals w/ Billy Strings",
+          "date": "2016-01-30",
+          "venue": "Denver Live Appearance (Part 3)",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/rvnlalueHUA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-01-30"
+        }
+      ]
+    },
+    "2016-02-10-347": {
+      "id": "2016-02-10-347",
+      "artist": "Billy Strings",
+      "date": "2016-02-10",
+      "venue": "Beachland Ballroom",
+      "city": "Cleveland",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-10",
+      "groupKey": "2016-02-10::beachland ballroom",
+      "displayVenue": "Beachland Ballroom",
+      "parts": [
+        {
+          "id": "2016-02-10-347",
+          "artist": "Billy Strings",
+          "date": "2016-02-10",
+          "venue": "Beachland Ballroom",
+          "city": "Cleveland",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-10"
+        }
+      ]
+    },
+    "2016-02-11-348": {
+      "id": "2016-02-11-348",
+      "artist": "Billy Strings",
+      "date": "2016-02-11",
+      "venue": "Woodlands Tavern",
+      "city": "Columbus",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-11",
+      "groupKey": "2016-02-11::woodlands tavern",
+      "displayVenue": "Woodlands Tavern",
+      "parts": [
+        {
+          "id": "2016-02-11-348",
+          "artist": "Billy Strings",
+          "date": "2016-02-11",
+          "venue": "Woodlands Tavern",
+          "city": "Columbus",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-11"
+        }
+      ]
+    },
+    "2016-02-12-349": {
+      "id": "2016-02-12-349",
+      "artist": "Billy Strings",
+      "date": "2016-02-12",
+      "venue": "Rex Theatre",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-12",
+      "groupKey": "2016-02-12::rex theatre",
+      "displayVenue": "Rex Theatre",
+      "parts": [
+        {
+          "id": "2016-02-12-349",
+          "artist": "Billy Strings",
+          "date": "2016-02-12",
+          "venue": "Rex Theatre",
+          "city": "Pittsburgh",
+          "state": "PA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-12"
+        }
+      ]
+    },
+    "2016-02-13-350": {
+      "id": "2016-02-13-350",
+      "artist": "Billy Strings",
+      "date": "2016-02-13",
+      "venue": "City Opera House",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-13",
+      "groupKey": "2016-02-13::city opera house",
+      "displayVenue": "City Opera House",
+      "parts": [
+        {
+          "id": "2016-02-13-350",
+          "artist": "Billy Strings",
+          "date": "2016-02-13",
+          "venue": "City Opera House",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-13"
+        }
+      ]
+    },
+    "2016-02-17-351": {
+      "id": "2016-02-17-351",
+      "artist": "Billy Strings",
+      "date": "2016-02-17",
+      "venue": "Bunk Bar",
+      "city": "Portland",
+      "state": "OR",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-17",
+      "groupKey": "2016-02-17::bunk bar",
+      "displayVenue": "Bunk Bar",
+      "parts": [
+        {
+          "id": "2016-02-17-351",
+          "artist": "Billy Strings",
+          "date": "2016-02-17",
+          "venue": "Bunk Bar",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-17"
+        }
+      ]
+    },
+    "2016-02-18-352": {
+      "id": "2016-02-18-352",
+      "artist": "Billy Strings",
+      "date": "2016-02-18",
+      "venue": "Hodi's Half Note",
+      "city": "Fort Collins",
+      "state": "CO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-18",
+      "groupKey": "2016-02-18::hodi's half note",
+      "displayVenue": "Hodi's Half Note",
+      "parts": [
+        {
+          "id": "2016-02-18-352",
+          "artist": "Billy Strings",
+          "date": "2016-02-18",
+          "venue": "Hodi's Half Note",
+          "city": "Fort Collins",
+          "state": "CO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-18"
+        }
+      ]
+    },
+    "2016-02-19-353": {
+      "id": "2016-02-19-353",
+      "artist": "Billy Strings",
+      "date": "2016-02-19",
+      "venue": "Larimer Lounge",
+      "city": "Denver",
+      "state": "CO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-19",
+      "groupKey": "2016-02-19::larimer lounge",
+      "displayVenue": "Larimer Lounge",
+      "parts": [
+        {
+          "id": "2016-02-19-353",
+          "artist": "Billy Strings",
+          "date": "2016-02-19",
+          "venue": "Larimer Lounge",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-19"
+        }
+      ]
+    },
+    "2016-02-20-354": {
+      "id": "2016-02-20-354",
+      "artist": "Billy Strings",
+      "date": "2016-02-20",
+      "venue": "Nottingham Park",
+      "city": "Avon",
+      "state": "CO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-20",
+      "groupKey": "2016-02-20::nottingham park",
+      "displayVenue": "Nottingham Park",
+      "parts": [
+        {
+          "id": "2016-02-20-354",
+          "artist": "Billy Strings",
+          "date": "2016-02-20",
+          "venue": "Nottingham Park",
+          "city": "Avon",
+          "state": "CO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-20"
+        }
+      ]
+    },
+    "2016-02-20-355": {
+      "id": "2016-02-20-355",
+      "artist": "Billy Strings",
+      "date": "2016-02-20",
+      "venue": "Loaded Joe's - late night set",
+      "city": "Avon",
+      "state": "CO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-20",
+      "groupKey": "2016-02-20::loaded joe's - late night set",
+      "displayVenue": "Loaded Joe's - late night set",
+      "parts": [
+        {
+          "id": "2016-02-20-355",
+          "artist": "Billy Strings",
+          "date": "2016-02-20",
+          "venue": "Loaded Joe's - late night set",
+          "city": "Avon",
+          "state": "CO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-20"
+        }
+      ]
+    },
+    "2016-02-21-extra": {
+      "id": "2016-02-21-extra",
+      "artist": "Billy Strings & Tyler Grant",
+      "date": "2016-02-21",
+      "venue": "WinterWonderGrass",
+      "city": "Avon",
+      "state": "CO",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/e1rUvekhMdk",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-21",
+      "groupKey": "2016-02-21::winterwondergrass",
+      "displayVenue": "WinterWonderGrass",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2016-02-21-extra",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/e1rUvekhMdk",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-02-21-extra-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/o2RCCLiKarc",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-02-21-extra",
+          "artist": "Billy Strings & Tyler Grant",
+          "date": "2016-02-21",
+          "venue": "WinterWonderGrass",
+          "city": "Avon",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/e1rUvekhMdk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-21"
+        },
+        {
+          "id": "2016-02-21-extra-part-1",
+          "artist": "Billy Strings & Tyler Grant",
+          "date": "2016-02-21",
+          "venue": "WinterWonderGrass (Part 2)",
+          "city": "Avon",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/o2RCCLiKarc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-21"
+        }
+      ]
+    },
+    "2016-02-22-extra": {
+      "id": "2016-02-22-extra",
+      "artist": "Billy Strings",
+      "date": "2016-02-22",
+      "venue": "Fox Theatre",
+      "city": "Boulder",
+      "state": "CO",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/qXSotulABN0",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-02-22",
+      "groupKey": "2016-02-22::fox theatre",
+      "displayVenue": "Fox Theatre",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/qXSotulABN0"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-02-22-extra",
+          "artist": "Billy Strings",
+          "date": "2016-02-22",
+          "venue": "Fox Theatre",
+          "city": "Boulder",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/qXSotulABN0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-02-22"
+        }
+      ]
+    },
+    "2016-03-10-356": {
+      "id": "2016-03-10-356",
+      "artist": "Billy Strings",
+      "date": "2016-03-10",
+      "venue": "Eli's BBQ",
+      "city": "Cincinnati",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-10",
+      "groupKey": "2016-03-10::eli's bbq",
+      "displayVenue": "Eli's BBQ",
+      "parts": [
+        {
+          "id": "2016-03-10-356",
+          "artist": "Billy Strings",
+          "date": "2016-03-10",
+          "venue": "Eli's BBQ",
+          "city": "Cincinnati",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-10"
+        }
+      ]
+    },
+    "2016-03-11-357": {
+      "id": "2016-03-11-357",
+      "artist": "Billy Strings",
+      "date": "2016-03-11",
+      "venue": "Happy Days Lodge",
+      "city": "Peninsula",
+      "state": "OH",
+      "year": 2016,
+      "videoUrl": "https://drive.google.com/file/d/1Xw9IjhfiNL8qNOeSPxaYi3SvXGIL4Q1l/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-11",
+      "groupKey": "2016-03-11::happy days lodge",
+      "displayVenue": "Happy Days Lodge",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "Full Show",
+          "url": "https://drive.google.com/file/d/1Xw9IjhfiNL8qNOeSPxaYi3SvXGIL4Q1l/preview"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-03-11-357",
+          "artist": "Billy Strings",
+          "date": "2016-03-11",
+          "venue": "Happy Days Lodge",
+          "city": "Peninsula",
+          "state": "OH",
+          "year": 2016,
+          "videoUrl": "https://drive.google.com/file/d/1Xw9IjhfiNL8qNOeSPxaYi3SvXGIL4Q1l/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-11"
+        }
+      ]
+    },
+    "2016-03-12-358": {
+      "id": "2016-03-12-358",
+      "artist": "Billy Strings",
+      "date": "2016-03-12",
+      "venue": "Founders Brewing Company",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/j13rSdItNUg",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-12",
+      "groupKey": "2016-03-12::founders brewing company",
+      "displayVenue": "Founders Brewing Company",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/j13rSdItNUg"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-03-12-358",
+          "artist": "Billy Strings",
+          "date": "2016-03-12",
+          "venue": "Founders Brewing Company",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/j13rSdItNUg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-12"
+        }
+      ]
+    },
+    "2016-03-15-359": {
+      "id": "2016-03-15-359",
+      "artist": "Billy Strings",
+      "date": "2016-03-15",
+      "venue": "12th & Porter",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-15",
+      "groupKey": "2016-03-15::12th & porter",
+      "displayVenue": "12th & Porter",
+      "parts": [
+        {
+          "id": "2016-03-15-359",
+          "artist": "Billy Strings",
+          "date": "2016-03-15",
+          "venue": "12th & Porter",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-15"
+        }
+      ]
+    },
+    "2016-03-17-360": {
+      "id": "2016-03-17-360",
+      "artist": "Billy Strings",
+      "date": "2016-03-17",
+      "venue": "The Vaudeville News",
+      "city": "Des Moines",
+      "state": "IA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-17",
+      "groupKey": "2016-03-17::the vaudeville news",
+      "displayVenue": "The Vaudeville News",
+      "parts": [
+        {
+          "id": "2016-03-17-360",
+          "artist": "Billy Strings",
+          "date": "2016-03-17",
+          "venue": "The Vaudeville News",
+          "city": "Des Moines",
+          "state": "IA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-17"
+        }
+      ]
+    },
+    "2016-03-18-361": {
+      "id": "2016-03-18-361",
+      "artist": "Billy Strings",
+      "date": "2016-03-18",
+      "venue": "Dakota Jazz Club & Restaurant",
+      "city": "Minneapolis",
+      "state": "MN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-18",
+      "groupKey": "2016-03-18::dakota jazz club & restaurant",
+      "displayVenue": "Dakota Jazz Club & Restaurant",
+      "parts": [
+        {
+          "id": "2016-03-18-361",
+          "artist": "Billy Strings",
+          "date": "2016-03-18",
+          "venue": "Dakota Jazz Club & Restaurant",
+          "city": "Minneapolis",
+          "state": "MN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-18"
+        }
+      ]
+    },
+    "2016-03-19-362": {
+      "id": "2016-03-19-362",
+      "artist": "Billy Strings",
+      "date": "2016-03-19",
+      "venue": "The Source Public House",
+      "city": "Menasha",
+      "state": "WI",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/-Yim4EYT3mY",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-19",
+      "groupKey": "2016-03-19::the source public house",
+      "displayVenue": "The Source Public House",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "3-Part Performance",
+          "parts": [
+            {
+              "id": "2016-03-19-362",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/-Yim4EYT3mY",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-03-19-362-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/JgAIHRaXXNg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-03-19-362-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/eot8R9HNtHY",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-03-19-362",
+          "artist": "Billy Strings",
+          "date": "2016-03-19",
+          "venue": "The Source Public House",
+          "city": "Menasha",
+          "state": "WI",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/-Yim4EYT3mY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-19"
+        },
+        {
+          "id": "2016-03-19-362-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-03-19",
+          "venue": "The Source Public House (Part 2)",
+          "city": "Menasha",
+          "state": "WI",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/JgAIHRaXXNg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-19"
+        },
+        {
+          "id": "2016-03-19-362-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-03-19",
+          "venue": "The Source Public House (Part 3)",
+          "city": "Menasha",
+          "state": "WI",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/eot8R9HNtHY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-19"
+        }
+      ]
+    },
+    "2016-03-20-363": {
+      "id": "2016-03-20-363",
+      "artist": "Billy Strings",
+      "date": "2016-03-20",
+      "venue": "City Winery",
+      "city": "Chicago",
+      "state": "IL",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-03-20",
+      "groupKey": "2016-03-20::city winery",
+      "displayVenue": "City Winery",
+      "parts": [
+        {
+          "id": "2016-03-20-363",
+          "artist": "Billy Strings",
+          "date": "2016-03-20",
+          "venue": "City Winery",
+          "city": "Chicago",
+          "state": "IL",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-03-20"
+        }
+      ]
+    },
+    "2016-04-01-364": {
+      "id": "2016-04-01-364",
+      "artist": "Billy Strings",
+      "date": "2016-04-01",
+      "venue": "The Grey Eagle",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-01",
+      "groupKey": "2016-04-01::the grey eagle",
+      "displayVenue": "The Grey Eagle",
+      "parts": [
+        {
+          "id": "2016-04-01-364",
+          "artist": "Billy Strings",
+          "date": "2016-04-01",
+          "venue": "The Grey Eagle",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-01"
+        }
+      ]
+    },
+    "2016-04-02-365": {
+      "id": "2016-04-02-365",
+      "artist": "Billy Strings",
+      "date": "2016-04-02",
+      "venue": "Jack Rabbit's",
+      "city": "Jacksonville",
+      "state": "FL",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-02",
+      "groupKey": "2016-04-02::jack rabbit's",
+      "displayVenue": "Jack Rabbit's",
+      "parts": [
+        {
+          "id": "2016-04-02-365",
+          "artist": "Billy Strings",
+          "date": "2016-04-02",
+          "venue": "Jack Rabbit's",
+          "city": "Jacksonville",
+          "state": "FL",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-02"
+        }
+      ]
+    },
+    "2016-04-03-366": {
+      "id": "2016-04-03-366",
+      "artist": "Billy Strings",
+      "date": "2016-04-03",
+      "venue": "Safety Harbor Waterfront Park",
+      "city": "Safety Harbor",
+      "state": "FL",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-03",
+      "groupKey": "2016-04-03::safety harbor waterfront park",
+      "displayVenue": "Safety Harbor Waterfront Park",
+      "parts": [
+        {
+          "id": "2016-04-03-366",
+          "artist": "Billy Strings",
+          "date": "2016-04-03",
+          "venue": "Safety Harbor Waterfront Park",
+          "city": "Safety Harbor",
+          "state": "FL",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-03"
+        }
+      ]
+    },
+    "2016-04-06-367": {
+      "id": "2016-04-06-367",
+      "artist": "Billy Strings",
+      "date": "2016-04-06",
+      "venue": "Mortimer's Cafe and Pub",
+      "city": "Charlotte",
+      "state": "NC",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/6Oz9r0BmVlY",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-06",
+      "groupKey": "2016-04-06::mortimer's cafe and pub",
+      "displayVenue": "Mortimer's Cafe and Pub",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2016-04-06-367",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/6Oz9r0BmVlY",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-04-06-367-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/nNwSXe7MSQA",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-04-06-367",
+          "artist": "Billy Strings",
+          "date": "2016-04-06",
+          "venue": "Mortimer's Cafe and Pub",
+          "city": "Charlotte",
+          "state": "NC",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/6Oz9r0BmVlY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-06"
+        },
+        {
+          "id": "2016-04-06-367-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-04-06",
+          "venue": "Mortimer's Cafe and Pub (Part 2)",
+          "city": "Charlotte",
+          "state": "NC",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/nNwSXe7MSQA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-06"
+        }
+      ]
+    },
+    "2016-04-07-368": {
+      "id": "2016-04-07-368",
+      "artist": "Billy Strings",
+      "date": "2016-04-07",
+      "venue": "Sugar Creek Brewing Company",
+      "city": "Charlotte",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-07",
+      "groupKey": "2016-04-07::sugar creek brewing company",
+      "displayVenue": "Sugar Creek Brewing Company",
+      "parts": [
+        {
+          "id": "2016-04-07-368",
+          "artist": "Billy Strings",
+          "date": "2016-04-07",
+          "venue": "Sugar Creek Brewing Company",
+          "city": "Charlotte",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-07"
+        }
+      ]
+    },
+    "2016-04-08-369": {
+      "id": "2016-04-08-369",
+      "artist": "Billy Strings",
+      "date": "2016-04-08",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-08",
+      "groupKey": "2016-04-08::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2016-04-08-369",
+          "artist": "Billy Strings",
+          "date": "2016-04-08",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-08"
+        }
+      ]
+    },
+    "2016-04-09-370": {
+      "id": "2016-04-09-370",
+      "artist": "Billy Strings",
+      "date": "2016-04-09",
+      "venue": "The Down Home Eclectic Music Room",
+      "city": "Johnson City",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-09",
+      "groupKey": "2016-04-09::the down home eclectic music room",
+      "displayVenue": "The Down Home Eclectic Music Room",
+      "parts": [
+        {
+          "id": "2016-04-09-370",
+          "artist": "Billy Strings",
+          "date": "2016-04-09",
+          "venue": "The Down Home Eclectic Music Room",
+          "city": "Johnson City",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-09"
+        }
+      ]
+    },
+    "2016-04-14-371": {
+      "id": "2016-04-14-371",
+      "artist": "Billy Strings",
+      "date": "2016-04-14",
+      "venue": "Hodi's Half Note",
+      "city": "Fort Collins",
+      "state": "CO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-14",
+      "groupKey": "2016-04-14::hodi's half note",
+      "displayVenue": "Hodi's Half Note",
+      "parts": [
+        {
+          "id": "2016-04-14-371",
+          "artist": "Billy Strings",
+          "date": "2016-04-14",
+          "venue": "Hodi's Half Note",
+          "city": "Fort Collins",
+          "state": "CO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-14"
+        }
+      ]
+    },
+    "2016-04-15-372": {
+      "id": "2016-04-15-372",
+      "artist": "Billy Strings",
+      "date": "2016-04-15",
+      "venue": "Wildflower Pavillion",
+      "city": "Lyons",
+      "state": "CO",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/p8UTto-EIPk",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-15",
+      "groupKey": "2016-04-15::wildflower pavillion",
+      "displayVenue": "Wildflower Pavillion",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/p8UTto-EIPk"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-04-15-372",
+          "artist": "Billy Strings",
+          "date": "2016-04-15",
+          "venue": "Wildflower Pavillion",
+          "city": "Lyons",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/p8UTto-EIPk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-15"
+        }
+      ]
+    },
+    "2016-04-16-373": {
+      "id": "2016-04-16-373",
+      "artist": "Billy Strings",
+      "date": "2016-04-16",
+      "venue": "Larimer Lounge",
+      "city": "Denver",
+      "state": "CO",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/icHXlLndyVo",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-16",
+      "groupKey": "2016-04-16::larimer lounge",
+      "displayVenue": "Larimer Lounge",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "3-Part Performance",
+          "parts": [
+            {
+              "id": "2016-04-16-373",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/icHXlLndyVo",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-04-16-373-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/6GWV924CEHA",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-04-16-373-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/H4bB88uv9II",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-04-16-373",
+          "artist": "Billy Strings",
+          "date": "2016-04-16",
+          "venue": "Larimer Lounge",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/icHXlLndyVo",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-16"
+        },
+        {
+          "id": "2016-04-16-373-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-04-16",
+          "venue": "Larimer Lounge (Part 2)",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/6GWV924CEHA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-16"
+        },
+        {
+          "id": "2016-04-16-373-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-04-16",
+          "venue": "Larimer Lounge (Part 3)",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/H4bB88uv9II",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-16"
+        }
+      ]
+    },
+    "2016-04-17-374": {
+      "id": "2016-04-17-374",
+      "artist": "Billy Strings",
+      "date": "2016-04-17",
+      "venue": "Larimer Lounge",
+      "city": "Denver",
+      "state": "CO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-17",
+      "groupKey": "2016-04-17::larimer lounge",
+      "displayVenue": "Larimer Lounge",
+      "parts": [
+        {
+          "id": "2016-04-17-374",
+          "artist": "Billy Strings",
+          "date": "2016-04-17",
+          "venue": "Larimer Lounge",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-17"
+        }
+      ]
+    },
+    "2016-04-20-375": {
+      "id": "2016-04-20-375",
+      "artist": "Billy Strings",
+      "date": "2016-04-20",
+      "venue": "Boulder Run Bar & Grille",
+      "city": "Greencastle",
+      "state": "IN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-20",
+      "groupKey": "2016-04-20::boulder run bar & grille",
+      "displayVenue": "Boulder Run Bar & Grille",
+      "parts": [
+        {
+          "id": "2016-04-20-375",
+          "artist": "Billy Strings",
+          "date": "2016-04-20",
+          "venue": "Boulder Run Bar & Grille",
+          "city": "Greencastle",
+          "state": "IN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-20"
+        }
+      ]
+    },
+    "2016-04-21-376": {
+      "id": "2016-04-21-376",
+      "artist": "Billy Strings",
+      "date": "2016-04-21",
+      "venue": "Jerry's Pub & Restaurant",
+      "city": "Brooklyn",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-21",
+      "groupKey": "2016-04-21::jerry's pub & restaurant",
+      "displayVenue": "Jerry's Pub & Restaurant",
+      "parts": [
+        {
+          "id": "2016-04-21-376",
+          "artist": "Billy Strings",
+          "date": "2016-04-21",
+          "venue": "Jerry's Pub & Restaurant",
+          "city": "Brooklyn",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-21"
+        }
+      ]
+    },
+    "2016-04-22-377": {
+      "id": "2016-04-22-377",
+      "artist": "Billy Strings",
+      "date": "2016-04-22",
+      "venue": "Park Theatre",
+      "city": "Holland",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-22",
+      "groupKey": "2016-04-22::park theatre",
+      "displayVenue": "Park Theatre",
+      "parts": [
+        {
+          "id": "2016-04-22-377",
+          "artist": "Billy Strings",
+          "date": "2016-04-22",
+          "venue": "Park Theatre",
+          "city": "Holland",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-22"
+        }
+      ]
+    },
+    "2016-04-23-378": {
+      "id": "2016-04-23-378",
+      "artist": "Billy Strings",
+      "date": "2016-04-23",
+      "venue": "Small's",
+      "city": "Hamtramck",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-23",
+      "groupKey": "2016-04-23::small's",
+      "displayVenue": "Small's",
+      "parts": [
+        {
+          "id": "2016-04-23-378",
+          "artist": "Billy Strings",
+          "date": "2016-04-23",
+          "venue": "Small's",
+          "city": "Hamtramck",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-23"
+        }
+      ]
+    },
+    "2016-04-27-379": {
+      "id": "2016-04-27-379",
+      "artist": "Billy Strings",
+      "date": "2016-04-27",
+      "venue": "Wolf Hills Brewing",
+      "city": "Abingdon",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-27",
+      "groupKey": "2016-04-27::wolf hills brewing",
+      "displayVenue": "Wolf Hills Brewing",
+      "parts": [
+        {
+          "id": "2016-04-27-379",
+          "artist": "Billy Strings",
+          "date": "2016-04-27",
+          "venue": "Wolf Hills Brewing",
+          "city": "Abingdon",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-27"
+        }
+      ]
+    },
+    "2016-04-29-380": {
+      "id": "2016-04-29-380",
+      "artist": "Billy Strings",
+      "date": "2016-04-29",
+      "venue": "Wilkes Community College",
+      "city": "Wilksboro",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-29",
+      "groupKey": "2016-04-29::wilkes community college",
+      "displayVenue": "Wilkes Community College",
+      "parts": [
+        {
+          "id": "2016-04-29-380",
+          "artist": "Billy Strings",
+          "date": "2016-04-29",
+          "venue": "Wilkes Community College",
+          "city": "Wilksboro",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-29"
+        }
+      ]
+    },
+    "2016-04-30-381": {
+      "id": "2016-04-30-381",
+      "artist": "Billy Strings",
+      "date": "2016-04-30",
+      "venue": "Wilkes Community College",
+      "city": "Wilksboro",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-04-30",
+      "groupKey": "2016-04-30::wilkes community college",
+      "displayVenue": "Wilkes Community College",
+      "parts": [
+        {
+          "id": "2016-04-30-381",
+          "artist": "Billy Strings",
+          "date": "2016-04-30",
+          "venue": "Wilkes Community College",
+          "city": "Wilksboro",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-04-30"
+        }
+      ]
+    },
+    "2016-05-04-382": {
+      "id": "2016-05-04-382",
+      "artist": "Billy Strings",
+      "date": "2016-05-04",
+      "venue": "The Factory at Franklin",
+      "city": "Franklin",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-04",
+      "groupKey": "2016-05-04::the factory at franklin",
+      "displayVenue": "The Factory at Franklin",
+      "parts": [
+        {
+          "id": "2016-05-04-382",
+          "artist": "Billy Strings",
+          "date": "2016-05-04",
+          "venue": "The Factory at Franklin",
+          "city": "Franklin",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-04"
+        }
+      ]
+    },
+    "2016-05-07-383": {
+      "id": "2016-05-07-383",
+      "artist": "Billy Strings",
+      "date": "2016-05-07",
+      "venue": "Lure Seafood and Grille",
+      "city": "Owensboro",
+      "state": "KY",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-07",
+      "groupKey": "2016-05-07::lure seafood and grille",
+      "displayVenue": "Lure Seafood and Grille",
+      "parts": [
+        {
+          "id": "2016-05-07-383",
+          "artist": "Billy Strings",
+          "date": "2016-05-07",
+          "venue": "Lure Seafood and Grille",
+          "city": "Owensboro",
+          "state": "KY",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-07"
+        }
+      ]
+    },
+    "2016-05-20-384": {
+      "id": "2016-05-20-384",
+      "artist": "Billy Strings",
+      "date": "2016-05-20",
+      "venue": "Riverdog Retreat",
+      "city": "Wakeman",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-20",
+      "groupKey": "2016-05-20::riverdog retreat",
+      "displayVenue": "Riverdog Retreat",
+      "parts": [
+        {
+          "id": "2016-05-20-384",
+          "artist": "Billy Strings",
+          "date": "2016-05-20",
+          "venue": "Riverdog Retreat",
+          "city": "Wakeman",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-20"
+        }
+      ]
+    },
+    "2016-05-21-385": {
+      "id": "2016-05-21-385",
+      "artist": "Billy Strings",
+      "date": "2016-05-21",
+      "venue": "Bicentennial Park - Main Stage",
+      "city": "RiverRoots Music and Folk Arts Festival",
+      "state": "Madison",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-21",
+      "groupKey": "2016-05-21::bicentennial park - main stage",
+      "displayVenue": "Bicentennial Park - Main Stage",
+      "parts": [
+        {
+          "id": "2016-05-21-385",
+          "artist": "Billy Strings",
+          "date": "2016-05-21",
+          "venue": "Bicentennial Park - Main Stage",
+          "city": "RiverRoots Music and Folk Arts Festival",
+          "state": "Madison",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-21"
+        }
+      ]
+    },
+    "2016-05-21-386": {
+      "id": "2016-05-21-386",
+      "artist": "Billy Strings",
+      "date": "2016-05-21",
+      "venue": "Bicentennial Park - Jam Tent",
+      "city": "RiverRoots Music and Folk Arts Festival",
+      "state": "Madison",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-21",
+      "groupKey": "2016-05-21::bicentennial park - jam tent",
+      "displayVenue": "Bicentennial Park - Jam Tent",
+      "parts": [
+        {
+          "id": "2016-05-21-386",
+          "artist": "Billy Strings",
+          "date": "2016-05-21",
+          "venue": "Bicentennial Park - Jam Tent",
+          "city": "RiverRoots Music and Folk Arts Festival",
+          "state": "Madison",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-21"
+        }
+      ]
+    },
+    "2016-05-27-387": {
+      "id": "2016-05-27-387",
+      "artist": "Billy Strings",
+      "date": "2016-05-27",
+      "venue": "The 35th Star",
+      "city": "Fayetteville",
+      "state": "WV",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-27",
+      "groupKey": "2016-05-27::the 35th star",
+      "displayVenue": "The 35th Star",
+      "parts": [
+        {
+          "id": "2016-05-27-387",
+          "artist": "Billy Strings",
+          "date": "2016-05-27",
+          "venue": "The 35th Star",
+          "city": "Fayetteville",
+          "state": "WV",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-27"
+        }
+      ]
+    },
+    "2016-05-28-388": {
+      "id": "2016-05-28-388",
+      "artist": "Billy Strings",
+      "date": "2016-05-28",
+      "venue": "Pop's Farm",
+      "city": "Rooster Walk Music & Arts Festival",
+      "state": "Axton",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-28",
+      "groupKey": "2016-05-28::pop's farm",
+      "displayVenue": "Pop's Farm",
+      "parts": [
+        {
+          "id": "2016-05-28-388",
+          "artist": "Billy Strings",
+          "date": "2016-05-28",
+          "venue": "Pop's Farm",
+          "city": "Rooster Walk Music & Arts Festival",
+          "state": "Axton",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-28"
+        }
+      ]
+    },
+    "2016-05-29-389": {
+      "id": "2016-05-29-389",
+      "artist": "Billy Strings",
+      "date": "2016-05-29",
+      "venue": "Pop's Farm",
+      "city": "Rooster Walk Music & Arts Festival",
+      "state": "Axton",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-05-29",
+      "groupKey": "2016-05-29::pop's farm",
+      "displayVenue": "Pop's Farm",
+      "parts": [
+        {
+          "id": "2016-05-29-389",
+          "artist": "Billy Strings",
+          "date": "2016-05-29",
+          "venue": "Pop's Farm",
+          "city": "Rooster Walk Music & Arts Festival",
+          "state": "Axton",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-05-29"
+        }
+      ]
+    },
+    "2016-06-03-390": {
+      "id": "2016-06-03-390",
+      "artist": "Billy Strings",
+      "date": "2016-06-03",
+      "venue": "Bill Monroe Memorial Music Park - Hartford Stage",
+      "city": "John Hartford Memorial Festival",
+      "state": "Bean Blossom Township",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/EHKEuKB3zBw",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-03",
+      "groupKey": "2016-06-03::bill monroe memorial music park - hartford stage",
+      "displayVenue": "Bill Monroe Memorial Music Park - Hartford Stage",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/EHKEuKB3zBw"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-06-03-390",
+          "artist": "Billy Strings",
+          "date": "2016-06-03",
+          "venue": "Bill Monroe Memorial Music Park - Hartford Stage",
+          "city": "John Hartford Memorial Festival",
+          "state": "Bean Blossom Township",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/EHKEuKB3zBw",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-03"
+        }
+      ]
+    },
+    "2016-06-04-391": {
+      "id": "2016-06-04-391",
+      "artist": "Billy Strings",
+      "date": "2016-06-04",
+      "venue": "Bill Monroe Memorial Music Park - Hippy Hill Stage",
+      "city": "John Hartford Memorial Festival",
+      "state": "Bean Blossom Township",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-04",
+      "groupKey": "2016-06-04::bill monroe memorial music park - hippy hill stage",
+      "displayVenue": "Bill Monroe Memorial Music Park - Hippy Hill Stage",
+      "parts": [
+        {
+          "id": "2016-06-04-391",
+          "artist": "Billy Strings",
+          "date": "2016-06-04",
+          "venue": "Bill Monroe Memorial Music Park - Hippy Hill Stage",
+          "city": "John Hartford Memorial Festival",
+          "state": "Bean Blossom Township",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-04"
+        }
+      ]
+    },
+    "2016-06-10-extra": {
+      "id": "2016-06-10-extra",
+      "artist": "Cabinet feat. Billy Strings",
+      "date": "2016-06-10",
+      "venue": "Barley's Taproom",
+      "city": "Knoxville",
+      "state": "TN",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/Lg1JMNmArlA",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-10",
+      "groupKey": "2016-06-10::barley's taproom",
+      "displayVenue": "Barley's Taproom",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2016-06-10-extra",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/Lg1JMNmArlA",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-10-extra-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/mK9Kr31rULw",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-06-10-extra",
+          "artist": "Cabinet feat. Billy Strings",
+          "date": "2016-06-10",
+          "venue": "Barley's Taproom",
+          "city": "Knoxville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/Lg1JMNmArlA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-10"
+        },
+        {
+          "id": "2016-06-10-extra-part-1",
+          "artist": "Cabinet feat. Billy Strings",
+          "date": "2016-06-10",
+          "venue": "Barley's Taproom (Part 2)",
+          "city": "Knoxville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/mK9Kr31rULw",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-10"
+        }
+      ]
+    },
+    "2016-06-15-392": {
+      "id": "2016-06-15-392",
+      "artist": "Billy Strings",
+      "date": "2016-06-15",
+      "venue": "Charleston Pour House",
+      "city": "Charleston",
+      "state": "SC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-15",
+      "groupKey": "2016-06-15::charleston pour house",
+      "displayVenue": "Charleston Pour House",
+      "parts": [
+        {
+          "id": "2016-06-15-392",
+          "artist": "Billy Strings",
+          "date": "2016-06-15",
+          "venue": "Charleston Pour House",
+          "city": "Charleston",
+          "state": "SC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-15"
+        }
+      ]
+    },
+    "2016-06-16-393": {
+      "id": "2016-06-16-393",
+      "artist": "Billy Strings",
+      "date": "2016-06-16",
+      "venue": "American Tobacco Campus",
+      "city": "Durham",
+      "state": "NK",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-16",
+      "groupKey": "2016-06-16::american tobacco campus",
+      "displayVenue": "American Tobacco Campus",
+      "parts": [
+        {
+          "id": "2016-06-16-393",
+          "artist": "Billy Strings",
+          "date": "2016-06-16",
+          "venue": "American Tobacco Campus",
+          "city": "Durham",
+          "state": "NK",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-16"
+        }
+      ]
+    },
+    "2016-06-17-394": {
+      "id": "2016-06-17-394",
+      "artist": "Billy Strings",
+      "date": "2016-06-17",
+      "venue": "RJ Rockers Brewing Company",
+      "city": "Spartansburg",
+      "state": "SC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-17",
+      "groupKey": "2016-06-17::rj rockers brewing company",
+      "displayVenue": "RJ Rockers Brewing Company",
+      "parts": [
+        {
+          "id": "2016-06-17-394",
+          "artist": "Billy Strings",
+          "date": "2016-06-17",
+          "venue": "RJ Rockers Brewing Company",
+          "city": "Spartansburg",
+          "state": "SC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-17"
+        }
+      ]
+    },
+    "2016-06-18-395": {
+      "id": "2016-06-18-395",
+      "artist": "Billy Strings",
+      "date": "2016-06-18",
+      "venue": "Barley's Taproom",
+      "city": "Knoxville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-18",
+      "groupKey": "2016-06-18::barley's taproom",
+      "displayVenue": "Barley's Taproom",
+      "parts": [
+        {
+          "id": "2016-06-18-395",
+          "artist": "Billy Strings",
+          "date": "2016-06-18",
+          "venue": "Barley's Taproom",
+          "city": "Knoxville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-18"
+        }
+      ]
+    },
+    "2016-06-19-396": {
+      "id": "2016-06-19-396",
+      "artist": "Billy Strings",
+      "date": "2016-06-19",
+      "venue": "The Grey Eagle",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-19",
+      "groupKey": "2016-06-19::the grey eagle",
+      "displayVenue": "The Grey Eagle",
+      "parts": [
+        {
+          "id": "2016-06-19-396",
+          "artist": "Billy Strings",
+          "date": "2016-06-19",
+          "venue": "The Grey Eagle",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-19"
+        }
+      ]
+    },
+    "2016-06-23-397": {
+      "id": "2016-06-23-397",
+      "artist": "Billy Strings",
+      "date": "2016-06-23",
+      "venue": "Washington Park",
+      "city": "Cincinnati",
+      "state": "OH",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/OXK_ES8hoCs",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-23",
+      "groupKey": "2016-06-23::washington park",
+      "displayVenue": "Washington Park",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/OXK_ES8hoCs"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-06-23-397",
+          "artist": "Billy Strings",
+          "date": "2016-06-23",
+          "venue": "Washington Park",
+          "city": "Cincinnati",
+          "state": "OH",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/OXK_ES8hoCs",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-23"
+        }
+      ]
+    },
+    "2016-06-25-398": {
+      "id": "2016-06-25-398",
+      "artist": "Billy Strings",
+      "date": "2016-06-25",
+      "venue": "Yellow Creek Park - Pioneer Stage (late night)",
+      "city": "Romp Festival",
+      "state": "Owensboro",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/0TY9gyvp75M",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-25",
+      "groupKey": "2016-06-25::yellow creek park - pioneer stage (late night)",
+      "displayVenue": "Yellow Creek Park - Pioneer Stage (late night)",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "8-Part Performance",
+          "parts": [
+            {
+              "id": "2016-06-25-398",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/0TY9gyvp75M",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/Bhvh6G__WfU",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/IQ7PMSsbyY8",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/J2dzyo5sm-0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/NVODjofyosg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/SmTc2KVcaWM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-6",
+              "label": "Part 7",
+              "url": "https://www.youtube.com/embed/ZFQc3Ic4VJY",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-06-25-398-part-7",
+              "label": "Part 8",
+              "url": "https://www.youtube.com/embed/kc4SO-SJfc0",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-06-25-398",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/0TY9gyvp75M",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 2)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/Bhvh6G__WfU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 3)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/IQ7PMSsbyY8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-3",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 4)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/J2dzyo5sm-0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-4",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 5)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/NVODjofyosg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-5",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 6)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/SmTc2KVcaWM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-6",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 7)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/ZFQc3Ic4VJY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        },
+        {
+          "id": "2016-06-25-398-part-7",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Pioneer Stage (late night) (Part 8)",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/kc4SO-SJfc0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        }
+      ]
+    },
+    "2016-06-25-399": {
+      "id": "2016-06-25-399",
+      "artist": "Billy Strings",
+      "date": "2016-06-25",
+      "venue": "Yellow Creek Park - Main Stage",
+      "city": "Romp Festival",
+      "state": "Owensboro",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-06-25",
+      "groupKey": "2016-06-25::yellow creek park - main stage",
+      "displayVenue": "Yellow Creek Park - Main Stage",
+      "parts": [
+        {
+          "id": "2016-06-25-399",
+          "artist": "Billy Strings",
+          "date": "2016-06-25",
+          "venue": "Yellow Creek Park - Main Stage",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-06-25"
+        }
+      ]
+    },
+    "2016-07-02-400": {
+      "id": "2016-07-02-400",
+      "artist": "Billy Strings",
+      "date": "2016-07-02",
+      "venue": "Plumas-Sierra County Fairgrounds",
+      "city": "High Sierra Music Festival",
+      "state": "Quincy",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-02",
+      "groupKey": "2016-07-02::plumas-sierra county fairgrounds",
+      "displayVenue": "Plumas-Sierra County Fairgrounds",
+      "parts": [
+        {
+          "id": "2016-07-02-400",
+          "artist": "Billy Strings",
+          "date": "2016-07-02",
+          "venue": "Plumas-Sierra County Fairgrounds",
+          "city": "High Sierra Music Festival",
+          "state": "Quincy",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-02"
+        },
+        {
+          "id": "2016-07-02-401",
+          "artist": "Billy Strings",
+          "date": "2016-07-02",
+          "venue": "Plumas-Sierra County Fairgrounds",
+          "city": "High Sierra Music Festival",
+          "state": "Quincy",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-02"
+        }
+      ]
+    },
+    "2016-07-03-402": {
+      "id": "2016-07-03-402",
+      "artist": "Billy Strings",
+      "date": "2016-07-03",
+      "venue": "Plumas-Sierra County Fairgrounds - Vaudeville Tent",
+      "city": "High Sierra Music Festival",
+      "state": "Quincy",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-03",
+      "groupKey": "2016-07-03::plumas-sierra county fairgrounds - vaudeville tent",
+      "displayVenue": "Plumas-Sierra County Fairgrounds - Vaudeville Tent",
+      "parts": [
+        {
+          "id": "2016-07-03-402",
+          "artist": "Billy Strings",
+          "date": "2016-07-03",
+          "venue": "Plumas-Sierra County Fairgrounds - Vaudeville Tent",
+          "city": "High Sierra Music Festival",
+          "state": "Quincy",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-03"
+        }
+      ]
+    },
+    "2016-07-07-403": {
+      "id": "2016-07-07-403",
+      "artist": "Billy Strings",
+      "date": "2016-07-07",
+      "venue": "Adado Riverfront Park",
+      "city": "Lansing",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-07",
+      "groupKey": "2016-07-07::adado riverfront park",
+      "displayVenue": "Adado Riverfront Park",
+      "parts": [
+        {
+          "id": "2016-07-07-403",
+          "artist": "Billy Strings",
+          "date": "2016-07-07",
+          "venue": "Adado Riverfront Park",
+          "city": "Lansing",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-07"
+        }
+      ]
+    },
+    "2016-07-09-404": {
+      "id": "2016-07-09-404",
+      "artist": "Billy Strings",
+      "date": "2016-07-09",
+      "venue": "Breidert Green Park - Early Set",
+      "city": "Frankfort Bluegrass Festival",
+      "state": "Frankfort",
+      "year": 2016,
+      "videoUrl": "https://drive.google.com/file/d/1tY1vREGyOXkg7_ReJ26krbc5ND3UKy1G/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-09",
+      "groupKey": "2016-07-09::breidert green park - early set",
+      "displayVenue": "Breidert Green Park - Early Set",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "Full Show",
+          "url": "https://drive.google.com/file/d/1tY1vREGyOXkg7_ReJ26krbc5ND3UKy1G/preview"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-07-09-404",
+          "artist": "Billy Strings",
+          "date": "2016-07-09",
+          "venue": "Breidert Green Park - Early Set",
+          "city": "Frankfort Bluegrass Festival",
+          "state": "Frankfort",
+          "year": 2016,
+          "videoUrl": "https://drive.google.com/file/d/1tY1vREGyOXkg7_ReJ26krbc5ND3UKy1G/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-09"
+        }
+      ]
+    },
+    "2016-07-09-405": {
+      "id": "2016-07-09-405",
+      "artist": "Billy Strings",
+      "date": "2016-07-09",
+      "venue": "Breidert Green Park - Late Set",
+      "city": "Frankfort Bluegrass Festival",
+      "state": "Frankfort",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-09",
+      "groupKey": "2016-07-09::breidert green park - late set",
+      "displayVenue": "Breidert Green Park - Late Set",
+      "parts": [
+        {
+          "id": "2016-07-09-405",
+          "artist": "Billy Strings",
+          "date": "2016-07-09",
+          "venue": "Breidert Green Park - Late Set",
+          "city": "Frankfort Bluegrass Festival",
+          "state": "Frankfort",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-09"
+        }
+      ]
+    },
+    "2016-07-10-406": {
+      "id": "2016-07-10-406",
+      "artist": "Billy Strings",
+      "date": "2016-07-10",
+      "venue": "Dakota Jazz Club & Restaurant",
+      "city": "Minneapolis",
+      "state": "MN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-10",
+      "groupKey": "2016-07-10::dakota jazz club & restaurant",
+      "displayVenue": "Dakota Jazz Club & Restaurant",
+      "parts": [
+        {
+          "id": "2016-07-10-406",
+          "artist": "Billy Strings",
+          "date": "2016-07-10",
+          "venue": "Dakota Jazz Club & Restaurant",
+          "city": "Minneapolis",
+          "state": "MN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-10"
+        }
+      ]
+    },
+    "2016-07-13-407": {
+      "id": "2016-07-13-407",
+      "artist": "Billy Strings",
+      "date": "2016-07-13",
+      "venue": "Live From The Divide",
+      "city": "Bozeman",
+      "state": "MT",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-13",
+      "groupKey": "2016-07-13::live from the divide",
+      "displayVenue": "Live From The Divide",
+      "parts": [
+        {
+          "id": "2016-07-13-407",
+          "artist": "Billy Strings",
+          "date": "2016-07-13",
+          "venue": "Live From The Divide",
+          "city": "Bozeman",
+          "state": "MT",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-13"
+        }
+      ]
+    },
+    "2016-07-14-408": {
+      "id": "2016-07-14-408",
+      "artist": "Billy Strings",
+      "date": "2016-07-14",
+      "venue": "The Big Dipper",
+      "city": "Spokane",
+      "state": "WA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-14",
+      "groupKey": "2016-07-14::the big dipper",
+      "displayVenue": "The Big Dipper",
+      "parts": [
+        {
+          "id": "2016-07-14-408",
+          "artist": "Billy Strings",
+          "date": "2016-07-14",
+          "venue": "The Big Dipper",
+          "city": "Spokane",
+          "state": "WA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-14"
+        }
+      ]
+    },
+    "2016-07-15-409": {
+      "id": "2016-07-15-409",
+      "artist": "Billy Strings",
+      "date": "2016-07-15",
+      "venue": "Sunset Tavern",
+      "city": "Seattle",
+      "state": "WA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-15",
+      "groupKey": "2016-07-15::sunset tavern",
+      "displayVenue": "Sunset Tavern",
+      "parts": [
+        {
+          "id": "2016-07-15-409",
+          "artist": "Billy Strings",
+          "date": "2016-07-15",
+          "venue": "Sunset Tavern",
+          "city": "Seattle",
+          "state": "WA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-15"
+        }
+      ]
+    },
+    "2016-07-16-410": {
+      "id": "2016-07-16-410",
+      "artist": "Billy Strings",
+      "date": "2016-07-16",
+      "venue": "Horning's Hideout",
+      "city": "North Plains",
+      "state": "OR",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-16",
+      "groupKey": "2016-07-16::horning's hideout",
+      "displayVenue": "Horning's Hideout",
+      "parts": [
+        {
+          "id": "2016-07-16-410",
+          "artist": "Billy Strings",
+          "date": "2016-07-16",
+          "venue": "Horning's Hideout",
+          "city": "North Plains",
+          "state": "OR",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-16"
+        }
+      ]
+    },
+    "2016-07-17-411": {
+      "id": "2016-07-17-411",
+      "artist": "Billy Strings",
+      "date": "2016-07-17",
+      "venue": "Horning's Hideout",
+      "city": "North Plains",
+      "state": "OR",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-17",
+      "groupKey": "2016-07-17::horning's hideout",
+      "displayVenue": "Horning's Hideout",
+      "parts": [
+        {
+          "id": "2016-07-17-411",
+          "artist": "Billy Strings",
+          "date": "2016-07-17",
+          "venue": "Horning's Hideout",
+          "city": "North Plains",
+          "state": "OR",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-17"
+        }
+      ]
+    },
+    "2016-07-20-412": {
+      "id": "2016-07-20-412",
+      "artist": "Billy Strings",
+      "date": "2016-07-20",
+      "venue": "Hotel Utah Saloon",
+      "city": "San Francisco",
+      "state": "CA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-20",
+      "groupKey": "2016-07-20::hotel utah saloon",
+      "displayVenue": "Hotel Utah Saloon",
+      "parts": [
+        {
+          "id": "2016-07-20-412",
+          "artist": "Billy Strings",
+          "date": "2016-07-20",
+          "venue": "Hotel Utah Saloon",
+          "city": "San Francisco",
+          "state": "CA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-20"
+        }
+      ]
+    },
+    "2016-07-21-413": {
+      "id": "2016-07-21-413",
+      "artist": "Billy Strings",
+      "date": "2016-07-21",
+      "venue": "SOhO Restaurant and Music Club",
+      "city": "Santa Barbara",
+      "state": "CA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-21",
+      "groupKey": "2016-07-21::soho restaurant and music club",
+      "displayVenue": "SOhO Restaurant and Music Club",
+      "parts": [
+        {
+          "id": "2016-07-21-413",
+          "artist": "Billy Strings",
+          "date": "2016-07-21",
+          "venue": "SOhO Restaurant and Music Club",
+          "city": "Santa Barbara",
+          "state": "CA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-21"
+        }
+      ]
+    },
+    "2016-07-22-414": {
+      "id": "2016-07-22-414",
+      "artist": "Billy Strings",
+      "date": "2016-07-22",
+      "venue": "Pasadena Pavillion for the Performing Arts",
+      "city": "Pasadena",
+      "state": "CA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-22",
+      "groupKey": "2016-07-22::pasadena pavillion for the performing arts",
+      "displayVenue": "Pasadena Pavillion for the Performing Arts",
+      "parts": [
+        {
+          "id": "2016-07-22-414",
+          "artist": "Billy Strings",
+          "date": "2016-07-22",
+          "venue": "Pasadena Pavillion for the Performing Arts",
+          "city": "Pasadena",
+          "state": "CA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-22"
+        }
+      ]
+    },
+    "2016-07-23-415": {
+      "id": "2016-07-23-415",
+      "artist": "Billy Strings",
+      "date": "2016-07-23",
+      "venue": "Pilgrim United Church",
+      "city": "Carlsbad",
+      "state": "CA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-23",
+      "groupKey": "2016-07-23::pilgrim united church",
+      "displayVenue": "Pilgrim United Church",
+      "parts": [
+        {
+          "id": "2016-07-23-415",
+          "artist": "Billy Strings",
+          "date": "2016-07-23",
+          "venue": "Pilgrim United Church",
+          "city": "Carlsbad",
+          "state": "CA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-23"
+        }
+      ]
+    },
+    "2016-07-24-416": {
+      "id": "2016-07-24-416",
+      "artist": "Billy Strings",
+      "date": "2016-07-24",
+      "venue": "Musical Instrument Museum",
+      "city": "Phoenix",
+      "state": "AZ",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-24",
+      "groupKey": "2016-07-24::musical instrument museum",
+      "displayVenue": "Musical Instrument Museum",
+      "parts": [
+        {
+          "id": "2016-07-24-416",
+          "artist": "Billy Strings",
+          "date": "2016-07-24",
+          "venue": "Musical Instrument Museum",
+          "city": "Phoenix",
+          "state": "AZ",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-24"
+        }
+      ]
+    },
+    "2016-07-28-417": {
+      "id": "2016-07-28-417",
+      "artist": "Billy Strings",
+      "date": "2016-07-28",
+      "venue": "The Bootleg at Atomic Cowboy",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-28",
+      "groupKey": "2016-07-28::the bootleg at atomic cowboy",
+      "displayVenue": "The Bootleg at Atomic Cowboy",
+      "parts": [
+        {
+          "id": "2016-07-28-417",
+          "artist": "Billy Strings",
+          "date": "2016-07-28",
+          "venue": "The Bootleg at Atomic Cowboy",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-28"
+        }
+      ]
+    },
+    "2016-07-29-418": {
+      "id": "2016-07-29-418",
+      "artist": "Billy Strings",
+      "date": "2016-07-29",
+      "venue": "The Livery",
+      "city": "Benton Harbor",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-29",
+      "groupKey": "2016-07-29::the livery",
+      "displayVenue": "The Livery",
+      "parts": [
+        {
+          "id": "2016-07-29-418",
+          "artist": "Billy Strings",
+          "date": "2016-07-29",
+          "venue": "The Livery",
+          "city": "Benton Harbor",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-29"
+        }
+      ]
+    },
+    "2016-07-30-419": {
+      "id": "2016-07-30-419",
+      "artist": "Billy Strings",
+      "date": "2016-07-30",
+      "venue": "Old Dog Tavern",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-07-30",
+      "groupKey": "2016-07-30::old dog tavern",
+      "displayVenue": "Old Dog Tavern",
+      "parts": [
+        {
+          "id": "2016-07-30-419",
+          "artist": "Billy Strings",
+          "date": "2016-07-30",
+          "venue": "Old Dog Tavern",
+          "city": "Kalamazoo",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-07-30"
+        }
+      ]
+    },
+    "2016-08-05-extra": {
+      "id": "2016-08-05-extra",
+      "artist": "Billy Strings",
+      "date": "2016-08-05",
+      "venue": "Sault Ste. Marie Concert",
+      "city": "Sault Ste. Marie",
+      "state": "MI",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/Y2enKbZ5j8Q",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-08-05",
+      "groupKey": "2016-08-05::sault ste. marie concert",
+      "displayVenue": "Sault Ste. Marie Concert",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/Y2enKbZ5j8Q"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-08-05-extra",
+          "artist": "Billy Strings",
+          "date": "2016-08-05",
+          "venue": "Sault Ste. Marie Concert",
+          "city": "Sault Ste. Marie",
+          "state": "MI",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/Y2enKbZ5j8Q",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-08-05"
+        }
+      ]
+    },
+    "2016-08-13-420": {
+      "id": "2016-08-13-420",
+      "artist": "Billy Strings",
+      "date": "2016-08-13",
+      "venue": "Maiden Alley Cinema",
+      "city": "Paducah",
+      "state": "KY",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-08-13",
+      "groupKey": "2016-08-13::maiden alley cinema",
+      "displayVenue": "Maiden Alley Cinema",
+      "parts": [
+        {
+          "id": "2016-08-13-420",
+          "artist": "Billy Strings",
+          "date": "2016-08-13",
+          "venue": "Maiden Alley Cinema",
+          "city": "Paducah",
+          "state": "KY",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-08-13"
+        }
+      ]
+    },
+    "2016-08-19-421": {
+      "id": "2016-08-19-421",
+      "artist": "Billy Strings",
+      "date": "2016-08-19",
+      "venue": "Hoxeyville Festival Grounds",
+      "city": "Hoxeyville Music Festival",
+      "state": "Wellston",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/KDVauS5siB4",
+      "sourceType": "youtube",
+      "eventType": "festival",
+      "relistenDateSlug": "2016-08-19",
+      "groupKey": "2016-08-19::hoxeyville festival grounds",
+      "displayVenue": "Hoxeyville Festival Grounds",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "5-Part Performance",
+          "parts": [
+            {
+              "id": "2016-08-19-421",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/KDVauS5siB4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-08-19-421-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/4FEYssTb1O0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-08-19-421-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/m62yOC2frKo",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-08-19-421-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/6jQruYqmzhg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-08-19-421-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/mRqcQmOja2w",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-08-19-421",
+          "artist": "Billy Strings",
+          "date": "2016-08-19",
+          "venue": "Hoxeyville Festival Grounds",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/KDVauS5siB4",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2016-08-19"
+        },
+        {
+          "id": "2016-08-19-421-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-08-19",
+          "venue": "Hoxeyville Festival Grounds (Part 2)",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/4FEYssTb1O0",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2016-08-19"
+        },
+        {
+          "id": "2016-08-19-421-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-08-19",
+          "venue": "Hoxeyville Festival Grounds (Part 3)",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/m62yOC2frKo",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2016-08-19"
+        },
+        {
+          "id": "2016-08-19-421-part-3",
+          "artist": "Billy Strings",
+          "date": "2016-08-19",
+          "venue": "Hoxeyville Festival Grounds (Part 4)",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/6jQruYqmzhg",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2016-08-19"
+        },
+        {
+          "id": "2016-08-19-421-part-4",
+          "artist": "Billy Strings",
+          "date": "2016-08-19",
+          "venue": "Hoxeyville Festival Grounds (Part 5)",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/mRqcQmOja2w",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2016-08-19"
+        }
+      ]
+    },
+    "2016-08-21-422": {
+      "id": "2016-08-21-422",
+      "artist": "Billy Strings",
+      "date": "2016-08-21",
+      "venue": "Hoxeyville Festival Grounds",
+      "city": "Hoxeyville Music Festival",
+      "state": "Wellston",
+      "year": 2016,
+      "eventType": "festival",
+      "relistenDateSlug": "2016-08-21",
+      "groupKey": "2016-08-21::hoxeyville festival grounds",
+      "displayVenue": "Hoxeyville Festival Grounds",
+      "parts": [
+        {
+          "id": "2016-08-21-422",
+          "artist": "Billy Strings",
+          "date": "2016-08-21",
+          "venue": "Hoxeyville Festival Grounds",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2016,
+          "eventType": "festival",
+          "relistenDateSlug": "2016-08-21"
+        }
+      ]
+    },
+    "2016-08-27-423": {
+      "id": "2016-08-27-423",
+      "artist": "Billy Strings",
+      "date": "2016-08-27",
+      "venue": "Auto City Outdoor Event Center & Speedway",
+      "city": "Clio",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-08-27",
+      "groupKey": "2016-08-27::auto city outdoor event center & speedway",
+      "displayVenue": "Auto City Outdoor Event Center & Speedway",
+      "parts": [
+        {
+          "id": "2016-08-27-423",
+          "artist": "Billy Strings",
+          "date": "2016-08-27",
+          "venue": "Auto City Outdoor Event Center & Speedway",
+          "city": "Clio",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-08-27"
+        }
+      ]
+    },
+    "2016-09-03-424": {
+      "id": "2016-09-03-424",
+      "artist": "Billy Strings",
+      "date": "2016-09-03",
+      "venue": "Skyline Ranch Resorts - Ranch Stage",
+      "city": "Front Royal",
+      "state": "VA",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/2iHZupcFpdY",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-03",
+      "groupKey": "2016-09-03::skyline ranch resorts - ranch stage",
+      "displayVenue": "Skyline Ranch Resorts - Ranch Stage",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/2iHZupcFpdY"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-09-03-424",
+          "artist": "Billy Strings",
+          "date": "2016-09-03",
+          "venue": "Skyline Ranch Resorts - Ranch Stage",
+          "city": "Front Royal",
+          "state": "VA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/2iHZupcFpdY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-03"
+        }
+      ]
+    },
+    "2016-09-03-425": {
+      "id": "2016-09-03-425",
+      "artist": "Billy Strings",
+      "date": "2016-09-03",
+      "venue": "Skyline Ranch Resorts - Saloon Stage",
+      "city": "Front Royal",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-03",
+      "groupKey": "2016-09-03::skyline ranch resorts - saloon stage",
+      "displayVenue": "Skyline Ranch Resorts - Saloon Stage",
+      "parts": [
+        {
+          "id": "2016-09-03-425",
+          "artist": "Billy Strings",
+          "date": "2016-09-03",
+          "venue": "Skyline Ranch Resorts - Saloon Stage",
+          "city": "Front Royal",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-03"
+        }
+      ]
+    },
+    "2016-09-04-426": {
+      "id": "2016-09-04-426",
+      "artist": "Billy Strings",
+      "date": "2016-09-04",
+      "venue": "Skyline Ranch Resorts - Workshop",
+      "city": "Front Royal",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-04",
+      "groupKey": "2016-09-04::skyline ranch resorts - workshop",
+      "displayVenue": "Skyline Ranch Resorts - Workshop",
+      "parts": [
+        {
+          "id": "2016-09-04-426",
+          "artist": "Billy Strings",
+          "date": "2016-09-04",
+          "venue": "Skyline Ranch Resorts - Workshop",
+          "city": "Front Royal",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-04"
+        }
+      ]
+    },
+    "2016-09-04-427": {
+      "id": "2016-09-04-427",
+      "artist": "Billy Strings",
+      "date": "2016-09-04",
+      "venue": "Skyline Ranch Resorts - Main Stage",
+      "city": "Front Royal",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-04",
+      "groupKey": "2016-09-04::skyline ranch resorts - main stage",
+      "displayVenue": "Skyline Ranch Resorts - Main Stage",
+      "parts": [
+        {
+          "id": "2016-09-04-427",
+          "artist": "Billy Strings",
+          "date": "2016-09-04",
+          "venue": "Skyline Ranch Resorts - Main Stage",
+          "city": "Front Royal",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-04"
+        }
+      ]
+    },
+    "2016-09-07-428": {
+      "id": "2016-09-07-428",
+      "artist": "Billy Strings",
+      "date": "2016-09-07",
+      "venue": "The Down Home Eclectic Music Room",
+      "city": "Johnson City",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-07",
+      "groupKey": "2016-09-07::the down home eclectic music room",
+      "displayVenue": "The Down Home Eclectic Music Room",
+      "parts": [
+        {
+          "id": "2016-09-07-428",
+          "artist": "Billy Strings",
+          "date": "2016-09-07",
+          "venue": "The Down Home Eclectic Music Room",
+          "city": "Johnson City",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-07"
+        }
+      ]
+    },
+    "2016-09-08-429": {
+      "id": "2016-09-08-429",
+      "artist": "Billy Strings",
+      "date": "2016-09-08",
+      "venue": "Cat's Cradle",
+      "city": "Carrboro",
+      "state": "NC",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/egm2GieDtWE",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-08",
+      "groupKey": "2016-09-08::cat's cradle",
+      "displayVenue": "Cat's Cradle",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2016-09-08-429",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/egm2GieDtWE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-09-08-429-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/jnTrJj4AJj0",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-09-08-429",
+          "artist": "Billy Strings",
+          "date": "2016-09-08",
+          "venue": "Cat's Cradle",
+          "city": "Carrboro",
+          "state": "NC",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/egm2GieDtWE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-08"
+        },
+        {
+          "id": "2016-09-08-429-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-09-08",
+          "venue": "Cat's Cradle (Part 2)",
+          "city": "Carrboro",
+          "state": "NC",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/jnTrJj4AJj0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-08"
+        }
+      ]
+    },
+    "2016-09-09-430": {
+      "id": "2016-09-09-430",
+      "artist": "Billy Strings",
+      "date": "2016-09-09",
+      "venue": "The Listening Room at Irish Bread Pub",
+      "city": "Covington",
+      "state": "GA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-09",
+      "groupKey": "2016-09-09::the listening room at irish bread pub",
+      "displayVenue": "The Listening Room at Irish Bread Pub",
+      "parts": [
+        {
+          "id": "2016-09-09-430",
+          "artist": "Billy Strings",
+          "date": "2016-09-09",
+          "venue": "The Listening Room at Irish Bread Pub",
+          "city": "Covington",
+          "state": "GA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-09"
+        }
+      ]
+    },
+    "2016-09-10-431": {
+      "id": "2016-09-10-431",
+      "artist": "Billy Strings",
+      "date": "2016-09-10",
+      "venue": "U.S. National Whitewater Center",
+      "city": "Charlotte",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-10",
+      "groupKey": "2016-09-10::u.s. national whitewater center",
+      "displayVenue": "U.S. National Whitewater Center",
+      "parts": [
+        {
+          "id": "2016-09-10-431",
+          "artist": "Billy Strings",
+          "date": "2016-09-10",
+          "venue": "U.S. National Whitewater Center",
+          "city": "Charlotte",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-10"
+        }
+      ]
+    },
+    "2016-09-15-432": {
+      "id": "2016-09-15-432",
+      "artist": "Billy Strings",
+      "date": "2016-09-15",
+      "venue": "Diamond Pub Concert Hall",
+      "city": "Louisville",
+      "state": "KY",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-15",
+      "groupKey": "2016-09-15::diamond pub concert hall",
+      "displayVenue": "Diamond Pub Concert Hall",
+      "parts": [
+        {
+          "id": "2016-09-15-432",
+          "artist": "Billy Strings",
+          "date": "2016-09-15",
+          "venue": "Diamond Pub Concert Hall",
+          "city": "Louisville",
+          "state": "KY",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-15"
+        }
+      ]
+    },
+    "2016-09-16-433": {
+      "id": "2016-09-16-433",
+      "artist": "Billy Strings",
+      "date": "2016-09-16",
+      "venue": "Park Street Saloon",
+      "city": "Columbus",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-16",
+      "groupKey": "2016-09-16::park street saloon",
+      "displayVenue": "Park Street Saloon",
+      "parts": [
+        {
+          "id": "2016-09-16-433",
+          "artist": "Billy Strings",
+          "date": "2016-09-16",
+          "venue": "Park Street Saloon",
+          "city": "Columbus",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-16"
+        }
+      ]
+    },
+    "2016-09-17-434": {
+      "id": "2016-09-17-434",
+      "artist": "Billy Strings",
+      "date": "2016-09-17",
+      "venue": "The Cat in the Cream Coffeehouse",
+      "city": "Oberlin",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-17",
+      "groupKey": "2016-09-17::the cat in the cream coffeehouse",
+      "displayVenue": "The Cat in the Cream Coffeehouse",
+      "parts": [
+        {
+          "id": "2016-09-17-434",
+          "artist": "Billy Strings",
+          "date": "2016-09-17",
+          "venue": "The Cat in the Cream Coffeehouse",
+          "city": "Oberlin",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-17"
+        }
+      ]
+    },
+    "2016-09-19-435": {
+      "id": "2016-09-19-435",
+      "artist": "Billy Strings",
+      "date": "2016-09-19",
+      "venue": "",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-19",
+      "groupKey": "2016-09-19::",
+      "displayVenue": "",
+      "parts": [
+        {
+          "id": "2016-09-19-435",
+          "artist": "Billy Strings",
+          "date": "2016-09-19",
+          "venue": "",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-19"
+        }
+      ]
+    },
+    "2016-09-20-436": {
+      "id": "2016-09-20-436",
+      "artist": "Billy Strings",
+      "date": "2016-09-20",
+      "venue": "The Basement",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-20",
+      "groupKey": "2016-09-20::the basement",
+      "displayVenue": "The Basement",
+      "parts": [
+        {
+          "id": "2016-09-20-436",
+          "artist": "Billy Strings",
+          "date": "2016-09-20",
+          "venue": "The Basement",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-20"
+        }
+      ]
+    },
+    "2016-09-23-437": {
+      "id": "2016-09-23-437",
+      "artist": "Billy Strings",
+      "date": "2016-09-23",
+      "venue": "The Warehouse at Mt. Victor",
+      "city": "Bowling Green",
+      "state": "KY",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-23",
+      "groupKey": "2016-09-23::the warehouse at mt. victor",
+      "displayVenue": "The Warehouse at Mt. Victor",
+      "parts": [
+        {
+          "id": "2016-09-23-437",
+          "artist": "Billy Strings",
+          "date": "2016-09-23",
+          "venue": "The Warehouse at Mt. Victor",
+          "city": "Bowling Green",
+          "state": "KY",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-23"
+        }
+      ]
+    },
+    "2016-09-24-438": {
+      "id": "2016-09-24-438",
+      "artist": "Billy Strings",
+      "date": "2016-09-24",
+      "venue": "Morgan's Riverside Campground",
+      "city": "Morrow",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-24",
+      "groupKey": "2016-09-24::morgan's riverside campground",
+      "displayVenue": "Morgan's Riverside Campground",
+      "parts": [
+        {
+          "id": "2016-09-24-438",
+          "artist": "Billy Strings",
+          "date": "2016-09-24",
+          "venue": "Morgan's Riverside Campground",
+          "city": "Morrow",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-24"
+        }
+      ]
+    },
+    "2016-09-25-439": {
+      "id": "2016-09-25-439",
+      "artist": "Billy Strings",
+      "date": "2016-09-25",
+      "venue": "Little Fish Brewing Company",
+      "city": "Athens",
+      "state": "OH",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-25",
+      "groupKey": "2016-09-25::little fish brewing company",
+      "displayVenue": "Little Fish Brewing Company",
+      "parts": [
+        {
+          "id": "2016-09-25-439",
+          "artist": "Billy Strings",
+          "date": "2016-09-25",
+          "venue": "Little Fish Brewing Company",
+          "city": "Athens",
+          "state": "OH",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-25"
+        }
+      ]
+    },
+    "2016-09-30-440": {
+      "id": "2016-09-30-440",
+      "artist": "Billy Strings",
+      "date": "2016-09-30",
+      "venue": "Capital Ale House",
+      "city": "Richmond",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-09-30",
+      "groupKey": "2016-09-30::capital ale house",
+      "displayVenue": "Capital Ale House",
+      "parts": [
+        {
+          "id": "2016-09-30-440",
+          "artist": "Billy Strings",
+          "date": "2016-09-30",
+          "venue": "Capital Ale House",
+          "city": "Richmond",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-09-30"
+        }
+      ]
+    },
+    "2016-10-01-441": {
+      "id": "2016-10-01-441",
+      "artist": "Billy Strings",
+      "date": "2016-10-01",
+      "venue": "City Plaza",
+      "city": "Raleigh",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-01",
+      "groupKey": "2016-10-01::city plaza",
+      "displayVenue": "City Plaza",
+      "parts": [
+        {
+          "id": "2016-10-01-441",
+          "artist": "Billy Strings",
+          "date": "2016-10-01",
+          "venue": "City Plaza",
+          "city": "Raleigh",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-01"
+        }
+      ]
+    },
+    "2016-10-06-442": {
+      "id": "2016-10-06-442",
+      "artist": "Billy Strings",
+      "date": "2016-10-06",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-06",
+      "groupKey": "2016-10-06::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2016-10-06-442",
+          "artist": "Billy Strings",
+          "date": "2016-10-06",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-06"
+        }
+      ]
+    },
+    "2016-10-07-443": {
+      "id": "2016-10-07-443",
+      "artist": "Billy Strings",
+      "date": "2016-10-07",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-07",
+      "groupKey": "2016-10-07::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2016-10-07-443",
+          "artist": "Billy Strings",
+          "date": "2016-10-07",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-07"
+        }
+      ]
+    },
+    "2016-10-08-444": {
+      "id": "2016-10-08-444",
+      "artist": "Billy Strings",
+      "date": "2016-10-08",
+      "venue": "The Bywater",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-08",
+      "groupKey": "2016-10-08::the bywater",
+      "displayVenue": "The Bywater",
+      "parts": [
+        {
+          "id": "2016-10-08-444",
+          "artist": "Billy Strings",
+          "date": "2016-10-08",
+          "venue": "The Bywater",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-08"
+        }
+      ]
+    },
+    "2016-10-09-445": {
+      "id": "2016-10-09-445",
+      "artist": "Billy Strings",
+      "date": "2016-10-09",
+      "venue": "Legends",
+      "city": "Boone",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-09",
+      "groupKey": "2016-10-09::legends",
+      "displayVenue": "Legends",
+      "parts": [
+        {
+          "id": "2016-10-09-445",
+          "artist": "Billy Strings",
+          "date": "2016-10-09",
+          "venue": "Legends",
+          "city": "Boone",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-09"
+        }
+      ]
+    },
+    "2016-10-10-446": {
+      "id": "2016-10-10-446",
+      "artist": "Billy Strings",
+      "date": "2016-10-10",
+      "venue": "Georgia Theatre",
+      "city": "Athens",
+      "state": "GA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-10",
+      "groupKey": "2016-10-10::georgia theatre",
+      "displayVenue": "Georgia Theatre",
+      "parts": [
+        {
+          "id": "2016-10-10-446",
+          "artist": "Billy Strings",
+          "date": "2016-10-10",
+          "venue": "Georgia Theatre",
+          "city": "Athens",
+          "state": "GA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-10"
+        }
+      ]
+    },
+    "2016-10-12-447": {
+      "id": "2016-10-12-447",
+      "artist": "Billy Strings",
+      "date": "2016-10-12",
+      "venue": "Shaftman Performance Hall - Jefferson Center",
+      "city": "Roanoke",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-12",
+      "groupKey": "2016-10-12::shaftman performance hall - jefferson center",
+      "displayVenue": "Shaftman Performance Hall - Jefferson Center",
+      "parts": [
+        {
+          "id": "2016-10-12-447",
+          "artist": "Billy Strings",
+          "date": "2016-10-12",
+          "venue": "Shaftman Performance Hall - Jefferson Center",
+          "city": "Roanoke",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-12"
+        },
+        {
+          "id": "2016-10-12-448",
+          "artist": "Yonder Mountain String Band",
+          "date": "2016-10-12",
+          "venue": "Shaftman Performance Hall - Jefferson Center",
+          "city": "Roanoke",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-12"
+        }
+      ]
+    },
+    "2016-10-13-449": {
+      "id": "2016-10-13-449",
+      "artist": "Billy Strings",
+      "date": "2016-10-13",
+      "venue": "Mainstage Morgantown",
+      "city": "Morgantown",
+      "state": "WV",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-13",
+      "groupKey": "2016-10-13::mainstage morgantown",
+      "displayVenue": "Mainstage Morgantown",
+      "parts": [
+        {
+          "id": "2016-10-13-449",
+          "artist": "Billy Strings",
+          "date": "2016-10-13",
+          "venue": "Mainstage Morgantown",
+          "city": "Morgantown",
+          "state": "WV",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-13"
+        }
+      ]
+    },
+    "2016-10-14-450": {
+      "id": "2016-10-14-450",
+      "artist": "Billy Strings",
+      "date": "2016-10-14",
+      "venue": "Jefferson Theater",
+      "city": "Charlottesville",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-14",
+      "groupKey": "2016-10-14::jefferson theater",
+      "displayVenue": "Jefferson Theater",
+      "parts": [
+        {
+          "id": "2016-10-14-450",
+          "artist": "Billy Strings",
+          "date": "2016-10-14",
+          "venue": "Jefferson Theater",
+          "city": "Charlottesville",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-14"
+        }
+      ]
+    },
+    "2016-10-15-451": {
+      "id": "2016-10-15-451",
+      "artist": "Billy Strings",
+      "date": "2016-10-15",
+      "venue": "9:30 Club",
+      "city": "Washington",
+      "state": "DC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-15",
+      "groupKey": "2016-10-15::9:30 club",
+      "displayVenue": "9:30 Club",
+      "parts": [
+        {
+          "id": "2016-10-15-451",
+          "artist": "Billy Strings",
+          "date": "2016-10-15",
+          "venue": "9:30 Club",
+          "city": "Washington",
+          "state": "DC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-15"
+        }
+      ]
+    },
+    "2016-10-16-452": {
+      "id": "2016-10-16-452",
+      "artist": "Billy Strings",
+      "date": "2016-10-16",
+      "venue": "The Ardmore Music Hall",
+      "city": "Ardmore",
+      "state": "PA",
+      "year": 2016,
+      "videoUrl": "https://drive.google.com/file/d/1whqwNRzC-fyTeWfdwjKaiNwrJZNGqMgJ/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-16",
+      "groupKey": "2016-10-16::the ardmore music hall",
+      "displayVenue": "The Ardmore Music Hall",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "6-Part Performance",
+          "parts": [
+            {
+              "id": "2016-10-16-452",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1whqwNRzC-fyTeWfdwjKaiNwrJZNGqMgJ/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2016-10-16-452-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/T0IDfr1w9aM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-10-16-452-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/eyXLrDWp1yM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-10-16-452-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/gFLRhi5lMDA",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-10-16-452-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/mATMT50exog",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-10-16-452-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/xvQoq8lxTsk",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-10-16-452",
+          "artist": "Billy Strings",
+          "date": "2016-10-16",
+          "venue": "The Ardmore Music Hall",
+          "city": "Ardmore",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://drive.google.com/file/d/1whqwNRzC-fyTeWfdwjKaiNwrJZNGqMgJ/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-16"
+        },
+        {
+          "id": "2016-10-16-452-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-10-16",
+          "venue": "The Ardmore Music Hall (Part 2)",
+          "city": "Ardmore",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/T0IDfr1w9aM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-16"
+        },
+        {
+          "id": "2016-10-16-452-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-10-16",
+          "venue": "The Ardmore Music Hall (Part 3)",
+          "city": "Ardmore",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/eyXLrDWp1yM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-16"
+        },
+        {
+          "id": "2016-10-16-452-part-3",
+          "artist": "Billy Strings",
+          "date": "2016-10-16",
+          "venue": "The Ardmore Music Hall (Part 4)",
+          "city": "Ardmore",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/gFLRhi5lMDA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-16"
+        },
+        {
+          "id": "2016-10-16-452-part-4",
+          "artist": "Billy Strings",
+          "date": "2016-10-16",
+          "venue": "The Ardmore Music Hall (Part 5)",
+          "city": "Ardmore",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/mATMT50exog",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-16"
+        },
+        {
+          "id": "2016-10-16-452-part-5",
+          "artist": "Billy Strings",
+          "date": "2016-10-16",
+          "venue": "The Ardmore Music Hall (Part 6)",
+          "city": "Ardmore",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/xvQoq8lxTsk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-16"
+        }
+      ]
+    },
+    "2016-10-22-453": {
+      "id": "2016-10-22-453",
+      "artist": "Billy Strings",
+      "date": "2016-10-22",
+      "venue": "Downtown Asheville",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2016,
+      "videoUrl": "https://drive.google.com/file/d/1SZgPUbcXhIzKIKcOLHbyyNCQ-ctsKiuF/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-22",
+      "groupKey": "2016-10-22::downtown asheville",
+      "displayVenue": "Downtown Asheville",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2016-10-22-453",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1SZgPUbcXhIzKIKcOLHbyyNCQ-ctsKiuF/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2016-10-22-453-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/wHioe38UJB4",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-10-22-453",
+          "artist": "Billy Strings",
+          "date": "2016-10-22",
+          "venue": "Downtown Asheville",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2016,
+          "videoUrl": "https://drive.google.com/file/d/1SZgPUbcXhIzKIKcOLHbyyNCQ-ctsKiuF/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-22"
+        },
+        {
+          "id": "2016-10-22-453-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-10-22",
+          "venue": "Downtown Asheville (Part 2)",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/wHioe38UJB4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-22"
+        }
+      ]
+    },
+    "2016-10-27-454": {
+      "id": "2016-10-27-454",
+      "artist": "Billy Strings",
+      "date": "2016-10-27",
+      "venue": "The Sinclair",
+      "city": "Cambridge",
+      "state": "MA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-27",
+      "groupKey": "2016-10-27::the sinclair",
+      "displayVenue": "The Sinclair",
+      "parts": [
+        {
+          "id": "2016-10-27-454",
+          "artist": "Billy Strings",
+          "date": "2016-10-27",
+          "venue": "The Sinclair",
+          "city": "Cambridge",
+          "state": "MA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-27"
+        }
+      ]
+    },
+    "2016-10-28-455": {
+      "id": "2016-10-28-455",
+      "artist": "Billy Strings",
+      "date": "2016-10-28",
+      "venue": "Marble Valley Regional Correctional Facility",
+      "city": "Rutland",
+      "state": "VT",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-28",
+      "groupKey": "2016-10-28::marble valley regional correctional facility",
+      "displayVenue": "Marble Valley Regional Correctional Facility",
+      "parts": [
+        {
+          "id": "2016-10-28-455",
+          "artist": "Billy Strings",
+          "date": "2016-10-28",
+          "venue": "Marble Valley Regional Correctional Facility",
+          "city": "Rutland",
+          "state": "VT",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-28"
+        }
+      ]
+    },
+    "2016-10-28-456": {
+      "id": "2016-10-28-456",
+      "artist": "Billy Strings",
+      "date": "2016-10-28",
+      "venue": "Higher Ground",
+      "city": "S. Burlington",
+      "state": "VT",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-28",
+      "groupKey": "2016-10-28::higher ground",
+      "displayVenue": "Higher Ground",
+      "parts": [
+        {
+          "id": "2016-10-28-456",
+          "artist": "Billy Strings",
+          "date": "2016-10-28",
+          "venue": "Higher Ground",
+          "city": "S. Burlington",
+          "state": "VT",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-28"
+        }
+      ]
+    },
+    "2016-10-29-457": {
+      "id": "2016-10-29-457",
+      "artist": "Billy Strings",
+      "date": "2016-10-29",
+      "venue": "Sherman Theater",
+      "city": "Stroudsburg",
+      "state": "PA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-29",
+      "groupKey": "2016-10-29::sherman theater",
+      "displayVenue": "Sherman Theater",
+      "parts": [
+        {
+          "id": "2016-10-29-457",
+          "artist": "Billy Strings",
+          "date": "2016-10-29",
+          "venue": "Sherman Theater",
+          "city": "Stroudsburg",
+          "state": "PA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-29"
+        }
+      ]
+    },
+    "2016-10-30-458": {
+      "id": "2016-10-30-458",
+      "artist": "Billy Strings",
+      "date": "2016-10-30",
+      "venue": "Elk Creek Cafe & Ale Works",
+      "city": "Millheim",
+      "state": "PA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-30",
+      "groupKey": "2016-10-30::elk creek cafe & ale works",
+      "displayVenue": "Elk Creek Cafe & Ale Works",
+      "parts": [
+        {
+          "id": "2016-10-30-458",
+          "artist": "Billy Strings",
+          "date": "2016-10-30",
+          "venue": "Elk Creek Cafe & Ale Works",
+          "city": "Millheim",
+          "state": "PA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-30"
+        }
+      ]
+    },
+    "2016-10-31-459": {
+      "id": "2016-10-31-459",
+      "artist": "Billy Strings",
+      "date": "2016-10-31",
+      "venue": "Brooklyn Bowl",
+      "city": "Brooklyn",
+      "state": "NY",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-10-31",
+      "groupKey": "2016-10-31::brooklyn bowl",
+      "displayVenue": "Brooklyn Bowl",
+      "parts": [
+        {
+          "id": "2016-10-31-459",
+          "artist": "Billy Strings",
+          "date": "2016-10-31",
+          "venue": "Brooklyn Bowl",
+          "city": "Brooklyn",
+          "state": "NY",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-10-31"
+        }
+      ]
+    },
+    "2016-11-06-460": {
+      "id": "2016-11-06-460",
+      "artist": "Billy Strings",
+      "date": "2016-11-06",
+      "venue": "Tsunami Books",
+      "city": "Eugene",
+      "state": "OR",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-11-06",
+      "groupKey": "2016-11-06::tsunami books",
+      "displayVenue": "Tsunami Books",
+      "parts": [
+        {
+          "id": "2016-11-06-460",
+          "artist": "Billy Strings",
+          "date": "2016-11-06",
+          "venue": "Tsunami Books",
+          "city": "Eugene",
+          "state": "OR",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-11-06"
+        }
+      ]
+    },
+    "2016-11-17-461": {
+      "id": "2016-11-17-461",
+      "artist": "Billy Strings",
+      "date": "2016-11-17",
+      "venue": "Capitol Arts Center",
+      "city": "Bowling Green",
+      "state": "KY",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-11-17",
+      "groupKey": "2016-11-17::capitol arts center",
+      "displayVenue": "Capitol Arts Center",
+      "parts": [
+        {
+          "id": "2016-11-17-461",
+          "artist": "Billy Strings",
+          "date": "2016-11-17",
+          "venue": "Capitol Arts Center",
+          "city": "Bowling Green",
+          "state": "KY",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-11-17"
+        }
+      ]
+    },
+    "2016-11-25-462": {
+      "id": "2016-11-25-462",
+      "artist": "Billy Strings",
+      "date": "2016-11-25",
+      "venue": "Park Theatre",
+      "city": "Holland",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-11-25",
+      "groupKey": "2016-11-25::park theatre",
+      "displayVenue": "Park Theatre",
+      "parts": [
+        {
+          "id": "2016-11-25-462",
+          "artist": "Billy Strings",
+          "date": "2016-11-25",
+          "venue": "Park Theatre",
+          "city": "Holland",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-11-25"
+        }
+      ]
+    },
+    "2016-11-26-463": {
+      "id": "2016-11-26-463",
+      "artist": "Billy Strings",
+      "date": "2016-11-26",
+      "venue": "Founders Brewing Company",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-11-26",
+      "groupKey": "2016-11-26::founders brewing company",
+      "displayVenue": "Founders Brewing Company",
+      "parts": [
+        {
+          "id": "2016-11-26-463",
+          "artist": "Billy Strings",
+          "date": "2016-11-26",
+          "venue": "Founders Brewing Company",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-11-26"
+        }
+      ]
+    },
+    "2016-11-27-464": {
+      "id": "2016-11-27-464",
+      "artist": "Billy Strings",
+      "date": "2016-11-27",
+      "venue": "The Ark",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-11-27",
+      "groupKey": "2016-11-27::the ark",
+      "displayVenue": "The Ark",
+      "parts": [
+        {
+          "id": "2016-11-27-464",
+          "artist": "Billy Strings",
+          "date": "2016-11-27",
+          "venue": "The Ark",
+          "city": "Ann Arbor",
+          "state": "MI",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-11-27"
+        }
+      ]
+    },
+    "2016-12-01-465": {
+      "id": "2016-12-01-465",
+      "artist": "Billy Strings",
+      "date": "2016-12-01",
+      "venue": "The Grove at Upcountry Provisions",
+      "city": "Travelers Rest",
+      "state": "SC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-01",
+      "groupKey": "2016-12-01::the grove at upcountry provisions",
+      "displayVenue": "The Grove at Upcountry Provisions",
+      "parts": [
+        {
+          "id": "2016-12-01-465",
+          "artist": "Billy Strings",
+          "date": "2016-12-01",
+          "venue": "The Grove at Upcountry Provisions",
+          "city": "Travelers Rest",
+          "state": "SC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-01"
+        }
+      ]
+    },
+    "2016-12-02-466": {
+      "id": "2016-12-02-466",
+      "artist": "Billy Strings",
+      "date": "2016-12-02",
+      "venue": "The Grey Eagle",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-02",
+      "groupKey": "2016-12-02::the grey eagle",
+      "displayVenue": "The Grey Eagle",
+      "parts": [
+        {
+          "id": "2016-12-02-466",
+          "artist": "Billy Strings",
+          "date": "2016-12-02",
+          "venue": "The Grey Eagle",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-02"
+        }
+      ]
+    },
+    "2016-12-03-467": {
+      "id": "2016-12-03-467",
+      "artist": "Billy Strings",
+      "date": "2016-12-03",
+      "venue": "The Down Home Eclectic Music Room",
+      "city": "Johnson City",
+      "state": "TN",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/Y9JWyjkIQrc",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-03",
+      "groupKey": "2016-12-03::the down home eclectic music room",
+      "displayVenue": "The Down Home Eclectic Music Room",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/Y9JWyjkIQrc"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-12-03-467",
+          "artist": "Billy Strings",
+          "date": "2016-12-03",
+          "venue": "The Down Home Eclectic Music Room",
+          "city": "Johnson City",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/Y9JWyjkIQrc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-03"
+        }
+      ]
+    },
+    "2016-12-07-468": {
+      "id": "2016-12-07-468",
+      "artist": "Billy Strings",
+      "date": "2016-12-07",
+      "venue": "The 5 Spot",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-07",
+      "groupKey": "2016-12-07::the 5 spot",
+      "displayVenue": "The 5 Spot",
+      "parts": [
+        {
+          "id": "2016-12-07-468",
+          "artist": "Billy Strings",
+          "date": "2016-12-07",
+          "venue": "The 5 Spot",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-07"
+        }
+      ]
+    },
+    "2016-12-08-469": {
+      "id": "2016-12-08-469",
+      "artist": "Billy Strings",
+      "date": "2016-12-08",
+      "venue": "Barley's Taproom",
+      "city": "Knoxville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-08",
+      "groupKey": "2016-12-08::barley's taproom",
+      "displayVenue": "Barley's Taproom",
+      "parts": [
+        {
+          "id": "2016-12-08-469",
+          "artist": "Billy Strings",
+          "date": "2016-12-08",
+          "venue": "Barley's Taproom",
+          "city": "Knoxville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-08"
+        }
+      ]
+    },
+    "2016-12-09-470": {
+      "id": "2016-12-09-470",
+      "artist": "Billy Strings",
+      "date": "2016-12-09",
+      "venue": "The Crimson Moon",
+      "city": "Dahloneg",
+      "state": "GA",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/axa9eYEPf-g",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-09",
+      "groupKey": "2016-12-09::the crimson moon",
+      "displayVenue": "The Crimson Moon",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/axa9eYEPf-g"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-12-09-470",
+          "artist": "Billy Strings",
+          "date": "2016-12-09",
+          "venue": "The Crimson Moon",
+          "city": "Dahloneg",
+          "state": "GA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/axa9eYEPf-g",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-09"
+        }
+      ]
+    },
+    "2016-12-10-471": {
+      "id": "2016-12-10-471",
+      "artist": "Billy Strings",
+      "date": "2016-12-10",
+      "venue": "The Rabbit Hole",
+      "city": "Charlotte",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-10",
+      "groupKey": "2016-12-10::the rabbit hole",
+      "displayVenue": "The Rabbit Hole",
+      "parts": [
+        {
+          "id": "2016-12-10-471",
+          "artist": "Billy Strings",
+          "date": "2016-12-10",
+          "venue": "The Rabbit Hole",
+          "city": "Charlotte",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-10"
+        }
+      ]
+    },
+    "2016-12-11-472": {
+      "id": "2016-12-11-472",
+      "artist": "Billy Strings",
+      "date": "2016-12-11",
+      "venue": "Muddy Creek Music Hall",
+      "city": "Winston-Salem",
+      "state": "NC",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-11",
+      "groupKey": "2016-12-11::muddy creek music hall",
+      "displayVenue": "Muddy Creek Music Hall",
+      "parts": [
+        {
+          "id": "2016-12-11-472",
+          "artist": "Billy Strings",
+          "date": "2016-12-11",
+          "venue": "Muddy Creek Music Hall",
+          "city": "Winston-Salem",
+          "state": "NC",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-11"
+        }
+      ]
+    },
+    "2016-12-14-473": {
+      "id": "2016-12-14-473",
+      "artist": "Billy Strings",
+      "date": "2016-12-14",
+      "venue": "The 5 Spot",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-14",
+      "groupKey": "2016-12-14::the 5 spot",
+      "displayVenue": "The 5 Spot",
+      "parts": [
+        {
+          "id": "2016-12-14-473",
+          "artist": "Billy Strings",
+          "date": "2016-12-14",
+          "venue": "The 5 Spot",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-14"
+        }
+      ]
+    },
+    "2016-12-21-474": {
+      "id": "2016-12-21-474",
+      "artist": "Billy Strings",
+      "date": "2016-12-21",
+      "venue": "The 5 Spot",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/5AEIb6dvaQ8",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-21",
+      "groupKey": "2016-12-21::the 5 spot",
+      "displayVenue": "The 5 Spot",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "14-Part Performance",
+          "parts": [
+            {
+              "id": "2016-12-21-474",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/5AEIb6dvaQ8",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/9-mFMWic_jU",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/As_FovJFmZg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/BZ7Tj_DvCxA",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/JIU0Kr0SKoE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/QznJQHUP94g",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-6",
+              "label": "Part 7",
+              "url": "https://www.youtube.com/embed/U05y2l7uU6E",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-7",
+              "label": "Part 8",
+              "url": "https://www.youtube.com/embed/VvpmPocXNO0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-8",
+              "label": "Part 9",
+              "url": "https://www.youtube.com/embed/Wh1AO5EQiJ0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-9",
+              "label": "Part 10",
+              "url": "https://www.youtube.com/embed/_qDuCcNEXv8",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-10",
+              "label": "Part 11",
+              "url": "https://www.youtube.com/embed/iJVzzxqyX78",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-11",
+              "label": "Part 12",
+              "url": "https://www.youtube.com/embed/iMT-v3HvthI",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-12",
+              "label": "Part 13",
+              "url": "https://www.youtube.com/embed/nViD8qi57hk",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-21-474-part-13",
+              "label": "Part 14",
+              "url": "https://www.youtube.com/embed/zTffs3NsR5o",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-12-21-474",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/5AEIb6dvaQ8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 2)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/9-mFMWic_jU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 3)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/As_FovJFmZg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-3",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 4)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/BZ7Tj_DvCxA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-4",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 5)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/JIU0Kr0SKoE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-5",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 6)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/QznJQHUP94g",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-6",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 7)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/U05y2l7uU6E",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-7",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 8)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/VvpmPocXNO0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-8",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 9)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/Wh1AO5EQiJ0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-9",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 10)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/_qDuCcNEXv8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-10",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 11)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/iJVzzxqyX78",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-11",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 12)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/iMT-v3HvthI",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-12",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 13)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/nViD8qi57hk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        },
+        {
+          "id": "2016-12-21-474-part-13",
+          "artist": "Billy Strings",
+          "date": "2016-12-21",
+          "venue": "The 5 Spot (Part 14)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/zTffs3NsR5o",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-21"
+        }
+      ]
+    },
+    "2016-12-22-475": {
+      "id": "2016-12-22-475",
+      "artist": "Billy Strings",
+      "date": "2016-12-22",
+      "venue": "Barley's Taproom",
+      "city": "Knoxville",
+      "state": "TN",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-22",
+      "groupKey": "2016-12-22::barley's taproom",
+      "displayVenue": "Barley's Taproom",
+      "parts": [
+        {
+          "id": "2016-12-22-475",
+          "artist": "Billy Strings",
+          "date": "2016-12-22",
+          "venue": "Barley's Taproom",
+          "city": "Knoxville",
+          "state": "TN",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-22"
+        }
+      ]
+    },
+    "2016-12-28-476": {
+      "id": "2016-12-28-476",
+      "artist": "Billy Strings",
+      "date": "2016-12-28",
+      "venue": "The 5 Spot",
+      "city": "Nashville",
+      "state": "TN",
+      "year": 2016,
+      "videoUrl": "https://www.youtube.com/embed/8CCSg0IiRHQ",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-28",
+      "groupKey": "2016-12-28::the 5 spot",
+      "displayVenue": "The 5 Spot",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "20-Part Performance",
+          "parts": [
+            {
+              "id": "2016-12-28-476",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/8CCSg0IiRHQ",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/8xyNVt_Gr0A",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/AhvOJJPJwd0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/ElLc4E928bU",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/IyQENFvvGUc",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/JNV0H8TLJYo",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-6",
+              "label": "Part 7",
+              "url": "https://www.youtube.com/embed/LSW6XZTXebk",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-7",
+              "label": "Part 8",
+              "url": "https://www.youtube.com/embed/RXsfGCNWu5Y",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-8",
+              "label": "Part 9",
+              "url": "https://www.youtube.com/embed/UXhA159s1Kg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-9",
+              "label": "Part 10",
+              "url": "https://www.youtube.com/embed/XVesuGnzdQ8",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-10",
+              "label": "Part 11",
+              "url": "https://www.youtube.com/embed/_BsS5FJtNbA",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-11",
+              "label": "Part 12",
+              "url": "https://www.youtube.com/embed/eaZwC5SswFA",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-12",
+              "label": "Part 13",
+              "url": "https://www.youtube.com/embed/eh-OHWUt2h8",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-13",
+              "label": "Part 14",
+              "url": "https://www.youtube.com/embed/g88Tp9XzJvM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-14",
+              "label": "Part 15",
+              "url": "https://www.youtube.com/embed/i2XICXsQmZc",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-15",
+              "label": "Part 16",
+              "url": "https://www.youtube.com/embed/kpBu2dvBsRk",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-16",
+              "label": "Part 17",
+              "url": "https://www.youtube.com/embed/qegxFh6WPkY",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-17",
+              "label": "Part 18",
+              "url": "https://www.youtube.com/embed/sZYOa3yd2Qk",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-18",
+              "label": "Part 19",
+              "url": "https://www.youtube.com/embed/vJjcy68mVWM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2016-12-28-476-part-19",
+              "label": "Part 20",
+              "url": "https://www.youtube.com/embed/yctpGa557WI",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-12-28-476",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/8CCSg0IiRHQ",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 2)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/8xyNVt_Gr0A",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-2",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 3)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/AhvOJJPJwd0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-3",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 4)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/ElLc4E928bU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-4",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 5)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/IyQENFvvGUc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-5",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 6)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/JNV0H8TLJYo",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-6",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 7)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/LSW6XZTXebk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-7",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 8)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/RXsfGCNWu5Y",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-8",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 9)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/UXhA159s1Kg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-9",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 10)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/XVesuGnzdQ8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-10",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 11)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/_BsS5FJtNbA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-11",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 12)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/eaZwC5SswFA",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-12",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 13)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/eh-OHWUt2h8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-13",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 14)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/g88Tp9XzJvM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-14",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 15)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/i2XICXsQmZc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-15",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 16)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/kpBu2dvBsRk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-16",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 17)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/qegxFh6WPkY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-17",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 18)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/sZYOa3yd2Qk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-18",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 19)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/vJjcy68mVWM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        },
+        {
+          "id": "2016-12-28-476-part-19",
+          "artist": "Billy Strings",
+          "date": "2016-12-28",
+          "venue": "The 5 Spot (Part 20)",
+          "city": "Nashville",
+          "state": "TN",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/yctpGa557WI",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-28"
+        }
+      ]
+    },
+    "2016-12-29-477": {
+      "id": "2016-12-29-477",
+      "artist": "Billy Strings",
+      "date": "2016-12-29",
+      "venue": "Rex Theater",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "year": 2016,
+      "videoUrl": "https://drive.google.com/file/d/1_Hv7P1Zxg_bDhhFgzuPuLmNuxQ5pwAz5/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-29",
+      "groupKey": "2016-12-29::rex theater",
+      "displayVenue": "Rex Theater",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2016-12-29-477",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1_Hv7P1Zxg_bDhhFgzuPuLmNuxQ5pwAz5/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2016-12-29-477-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/W2sZKbV4pCU",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2016-12-29-477",
+          "artist": "Billy Strings",
+          "date": "2016-12-29",
+          "venue": "Rex Theater",
+          "city": "Pittsburgh",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://drive.google.com/file/d/1_Hv7P1Zxg_bDhhFgzuPuLmNuxQ5pwAz5/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-29"
+        },
+        {
+          "id": "2016-12-29-477-part-1",
+          "artist": "Billy Strings",
+          "date": "2016-12-29",
+          "venue": "Rex Theater (Part 2)",
+          "city": "Pittsburgh",
+          "state": "PA",
+          "year": 2016,
+          "videoUrl": "https://www.youtube.com/embed/W2sZKbV4pCU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-29"
+        }
+      ]
+    },
+    "2016-12-30-478": {
+      "id": "2016-12-30-478",
+      "artist": "Billy Strings",
+      "date": "2016-12-30",
+      "venue": "Rex Theater",
+      "city": "Pittsburgh",
+      "state": "PA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-30",
+      "groupKey": "2016-12-30::rex theater",
+      "displayVenue": "Rex Theater",
+      "parts": [
+        {
+          "id": "2016-12-30-478",
+          "artist": "Billy Strings",
+          "date": "2016-12-30",
+          "venue": "Rex Theater",
+          "city": "Pittsburgh",
+          "state": "PA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-30"
+        }
+      ]
+    },
+    "2016-12-31-479": {
+      "id": "2016-12-31-479",
+      "artist": "Billy Strings",
+      "date": "2016-12-31",
+      "venue": "The National",
+      "city": "Richmond",
+      "state": "VA",
+      "year": 2016,
+      "eventType": "full_show",
+      "relistenDateSlug": "2016-12-31",
+      "groupKey": "2016-12-31::the national",
+      "displayVenue": "The National",
+      "parts": [
+        {
+          "id": "2016-12-31-479",
+          "artist": "Billy Strings",
+          "date": "2016-12-31",
+          "venue": "The National",
+          "city": "Richmond",
+          "state": "VA",
+          "year": 2016,
+          "eventType": "full_show",
+          "relistenDateSlug": "2016-12-31"
+        }
+      ]
+    }
+  }
+}

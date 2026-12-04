@@ -777,12 +777,9 @@ export function getNugsMetadataForDate(date: string): NugsShowMetadata | undefin
   return NUGS_CATALOG_BY_DATE[date];
 }
 
-export function getNugsReleaseUrl(nugsShowId?: string, date?: string): string {
-  if (nugsShowId) {
-    return "https://play.nugs.net/release/" + encodeURIComponent(nugsShowId);
+export function getNugsReleaseUrl(nugsShowId?: string | null): string | null {
+  if (nugsShowId && String(nugsShowId).trim()) {
+    return "https://play.nugs.net/release/" + encodeURIComponent(String(nugsShowId).trim());
   }
-  if (date) {
-    return "https://play.nugs.net/search?q=" + encodeURIComponent("Billy Strings " + date);
-  }
-  return "https://play.nugs.net/browse/artist/1125";
+  return null;
 }

@@ -1,0 +1,4561 @@
+{
+  "version": 2,
+  "year": 2015,
+  "generatedAt": "2026-12-04T22:19:41.502Z",
+  "shows": {
+    "2015-01-08-197": {
+      "id": "2015-01-08-197",
+      "artist": "Billy Strings",
+      "date": "2015-01-08",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-08",
+      "groupKey": "2015-01-08::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-01-08-197",
+          "artist": "Billy Strings",
+          "date": "2015-01-08",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-08"
+        }
+      ]
+    },
+    "2015-01-09-198": {
+      "id": "2015-01-09-198",
+      "artist": "Billy Strings",
+      "date": "2015-01-09",
+      "venue": "Trinity House Theatre",
+      "city": "Livonia",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-09",
+      "groupKey": "2015-01-09::trinity house theatre",
+      "displayVenue": "Trinity House Theatre",
+      "parts": [
+        {
+          "id": "2015-01-09-198",
+          "artist": "Billy Strings",
+          "date": "2015-01-09",
+          "venue": "Trinity House Theatre",
+          "city": "Livonia",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-09"
+        }
+      ]
+    },
+    "2015-01-10-199": {
+      "id": "2015-01-10-199",
+      "artist": "Billy Strings",
+      "date": "2015-01-10",
+      "venue": "The Intersection",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-10",
+      "groupKey": "2015-01-10::the intersection",
+      "displayVenue": "The Intersection",
+      "parts": [
+        {
+          "id": "2015-01-10-199",
+          "artist": "Billy Strings",
+          "date": "2015-01-10",
+          "venue": "The Intersection",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-10"
+        }
+      ]
+    },
+    "2015-01-16-200": {
+      "id": "2015-01-16-200",
+      "artist": "Billy Strings",
+      "date": "2015-01-16",
+      "venue": "Hotel Winneshiek",
+      "city": "Decorah",
+      "state": "IA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-16",
+      "groupKey": "2015-01-16::hotel winneshiek",
+      "displayVenue": "Hotel Winneshiek",
+      "parts": [
+        {
+          "id": "2015-01-16-200",
+          "artist": "Billy Strings",
+          "date": "2015-01-16",
+          "venue": "Hotel Winneshiek",
+          "city": "Decorah",
+          "state": "IA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-16"
+        }
+      ]
+    },
+    "2015-01-17-201": {
+      "id": "2015-01-17-201",
+      "artist": "Billy Strings",
+      "date": "2015-01-17",
+      "venue": "River's Edge Gallery",
+      "city": "Muscatine",
+      "state": "IA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-17",
+      "groupKey": "2015-01-17::river's edge gallery",
+      "displayVenue": "River's Edge Gallery",
+      "parts": [
+        {
+          "id": "2015-01-17-201",
+          "artist": "Billy Strings",
+          "date": "2015-01-17",
+          "venue": "River's Edge Gallery",
+          "city": "Muscatine",
+          "state": "IA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-17"
+        }
+      ]
+    },
+    "2015-01-18-202": {
+      "id": "2015-01-18-202",
+      "artist": "Billy Strings",
+      "date": "2015-01-18",
+      "venue": "Community Church",
+      "city": "Lake Bluff",
+      "state": "IL",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-18",
+      "groupKey": "2015-01-18::community church",
+      "displayVenue": "Community Church",
+      "parts": [
+        {
+          "id": "2015-01-18-202",
+          "artist": "Billy Strings",
+          "date": "2015-01-18",
+          "venue": "Community Church",
+          "city": "Lake Bluff",
+          "state": "IL",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-18"
+        }
+      ]
+    },
+    "2015-01-19-203": {
+      "id": "2015-01-19-203",
+      "artist": "Billy Strings",
+      "date": "2015-01-19",
+      "venue": "Dakota Jazz Club",
+      "city": "Minneapolis",
+      "state": "MN",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-19",
+      "groupKey": "2015-01-19::dakota jazz club",
+      "displayVenue": "Dakota Jazz Club",
+      "parts": [
+        {
+          "id": "2015-01-19-203",
+          "artist": "Billy Strings",
+          "date": "2015-01-19",
+          "venue": "Dakota Jazz Club",
+          "city": "Minneapolis",
+          "state": "MN",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-19"
+        }
+      ]
+    },
+    "2015-01-21-204": {
+      "id": "2015-01-21-204",
+      "artist": "Billy Strings",
+      "date": "2015-01-21",
+      "venue": "City Winery",
+      "city": "Chicago",
+      "state": "IL",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-21",
+      "groupKey": "2015-01-21::city winery",
+      "displayVenue": "City Winery",
+      "parts": [
+        {
+          "id": "2015-01-21-204",
+          "artist": "Billy Strings",
+          "date": "2015-01-21",
+          "venue": "City Winery",
+          "city": "Chicago",
+          "state": "IL",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-21"
+        }
+      ]
+    },
+    "2015-01-22-205": {
+      "id": "2015-01-22-205",
+      "artist": "Billy Strings",
+      "date": "2015-01-22",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-22",
+      "groupKey": "2015-01-22::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-01-22-205",
+          "artist": "Billy Strings",
+          "date": "2015-01-22",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-22"
+        }
+      ]
+    },
+    "2015-01-29-206": {
+      "id": "2015-01-29-206",
+      "artist": "Billy Strings",
+      "date": "2015-01-29",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-29",
+      "groupKey": "2015-01-29::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-01-29-206",
+          "artist": "Billy Strings",
+          "date": "2015-01-29",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-29"
+        }
+      ]
+    },
+    "2015-01-31-207": {
+      "id": "2015-01-31-207",
+      "artist": "Billy Strings",
+      "date": "2015-01-31",
+      "venue": "Happy Days Lodge",
+      "city": "Penninsula",
+      "state": "OH",
+      "year": 2015,
+      "videoUrl": "https://drive.google.com/file/d/1fBScc4bgmXo0OrpUqcg6pi6A2qGsnbWh/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-01-31",
+      "groupKey": "2015-01-31::happy days lodge",
+      "displayVenue": "Happy Days Lodge",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "Full Show",
+          "url": "https://drive.google.com/file/d/1fBScc4bgmXo0OrpUqcg6pi6A2qGsnbWh/preview"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-01-31-207",
+          "artist": "Billy Strings",
+          "date": "2015-01-31",
+          "venue": "Happy Days Lodge",
+          "city": "Penninsula",
+          "state": "OH",
+          "year": 2015,
+          "videoUrl": "https://drive.google.com/file/d/1fBScc4bgmXo0OrpUqcg6pi6A2qGsnbWh/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-01-31"
+        }
+      ]
+    },
+    "2015-02-05-208": {
+      "id": "2015-02-05-208",
+      "artist": "Billy Strings",
+      "date": "2015-02-05",
+      "venue": "Whiskey Jacks at Big Sky Resort",
+      "city": "Gallatin Gateway",
+      "state": "MT",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-05",
+      "groupKey": "2015-02-05::whiskey jacks at big sky resort",
+      "displayVenue": "Whiskey Jacks at Big Sky Resort",
+      "parts": [
+        {
+          "id": "2015-02-05-208",
+          "artist": "Billy Strings",
+          "date": "2015-02-05",
+          "venue": "Whiskey Jacks at Big Sky Resort",
+          "city": "Gallatin Gateway",
+          "state": "MT",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-05"
+        }
+      ]
+    },
+    "2015-02-06-209": {
+      "id": "2015-02-06-209",
+      "artist": "Billy Strings",
+      "date": "2015-02-06",
+      "venue": "Carabiner Lounge",
+      "city": "Big Sky",
+      "state": "MT",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-06",
+      "groupKey": "2015-02-06::carabiner lounge",
+      "displayVenue": "Carabiner Lounge",
+      "parts": [
+        {
+          "id": "2015-02-06-209",
+          "artist": "Billy Strings",
+          "date": "2015-02-06",
+          "venue": "Carabiner Lounge",
+          "city": "Big Sky",
+          "state": "MT",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-06"
+        }
+      ]
+    },
+    "2015-02-07-210": {
+      "id": "2015-02-07-210",
+      "artist": "Billy Strings",
+      "date": "2015-02-07",
+      "venue": "Carabiner Lounge",
+      "city": "Big Sky",
+      "state": "MT",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-07",
+      "groupKey": "2015-02-07::carabiner lounge",
+      "displayVenue": "Carabiner Lounge",
+      "parts": [
+        {
+          "id": "2015-02-07-210",
+          "artist": "Billy Strings",
+          "date": "2015-02-07",
+          "venue": "Carabiner Lounge",
+          "city": "Big Sky",
+          "state": "MT",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-07"
+        }
+      ]
+    },
+    "2015-02-12-211": {
+      "id": "2015-02-12-211",
+      "artist": "Billy Strings",
+      "date": "2015-02-12",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-12",
+      "groupKey": "2015-02-12::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-02-12-211",
+          "artist": "Billy Strings",
+          "date": "2015-02-12",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-12"
+        }
+      ]
+    },
+    "2015-02-13-212": {
+      "id": "2015-02-13-212",
+      "artist": "Billy Strings",
+      "date": "2015-02-13",
+      "venue": "The Intersection",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-13",
+      "groupKey": "2015-02-13::the intersection",
+      "displayVenue": "The Intersection",
+      "parts": [
+        {
+          "id": "2015-02-13-212",
+          "artist": "Billy Strings",
+          "date": "2015-02-13",
+          "venue": "The Intersection",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-13"
+        }
+      ]
+    },
+    "2015-02-14-213": {
+      "id": "2015-02-14-213",
+      "artist": "Billy Strings",
+      "date": "2015-02-14",
+      "venue": "The Workshop Brewing Company",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-14",
+      "groupKey": "2015-02-14::the workshop brewing company",
+      "displayVenue": "The Workshop Brewing Company",
+      "parts": [
+        {
+          "id": "2015-02-14-213",
+          "artist": "Billy Strings",
+          "date": "2015-02-14",
+          "venue": "The Workshop Brewing Company",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-14"
+        }
+      ]
+    },
+    "2015-02-15-214": {
+      "id": "2015-02-15-214",
+      "artist": "Billy Strings",
+      "date": "2015-02-15",
+      "venue": "The Leelandau Community Cultural Center",
+      "city": "Leland",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-15",
+      "groupKey": "2015-02-15::the leelandau community cultural center",
+      "displayVenue": "The Leelandau Community Cultural Center",
+      "parts": [
+        {
+          "id": "2015-02-15-214",
+          "artist": "Billy Strings",
+          "date": "2015-02-15",
+          "venue": "The Leelandau Community Cultural Center",
+          "city": "Leland",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-15"
+        }
+      ]
+    },
+    "2015-02-19-215": {
+      "id": "2015-02-19-215",
+      "artist": "Billy Strings",
+      "date": "2015-02-19",
+      "venue": "Sheraton Kansas City Hotel",
+      "city": "Kansas City",
+      "state": "MO",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-19",
+      "groupKey": "2015-02-19::sheraton kansas city hotel",
+      "displayVenue": "Sheraton Kansas City Hotel",
+      "parts": [
+        {
+          "id": "2015-02-19-215",
+          "artist": "Billy Strings",
+          "date": "2015-02-19",
+          "venue": "Sheraton Kansas City Hotel",
+          "city": "Kansas City",
+          "state": "MO",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-19"
+        }
+      ]
+    },
+    "2015-02-19-216": {
+      "id": "2015-02-19-216",
+      "artist": "Billy Strings",
+      "date": "2015-02-19",
+      "venue": "The Westin Kansas City Hotel",
+      "city": "Kansas City",
+      "state": "MO",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-19",
+      "groupKey": "2015-02-19::the westin kansas city hotel",
+      "displayVenue": "The Westin Kansas City Hotel",
+      "parts": [
+        {
+          "id": "2015-02-19-216",
+          "artist": "Billy Strings",
+          "date": "2015-02-19",
+          "venue": "The Westin Kansas City Hotel",
+          "city": "Kansas City",
+          "state": "MO",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-19"
+        }
+      ]
+    },
+    "2015-02-25-217": {
+      "id": "2015-02-25-217",
+      "artist": "Billy Strings",
+      "date": "2015-02-25",
+      "venue": "Nectar Lounge",
+      "city": "Seattle",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-25",
+      "groupKey": "2015-02-25::nectar lounge",
+      "displayVenue": "Nectar Lounge",
+      "parts": [
+        {
+          "id": "2015-02-25-217",
+          "artist": "Billy Strings",
+          "date": "2015-02-25",
+          "venue": "Nectar Lounge",
+          "city": "Seattle",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-25"
+        }
+      ]
+    },
+    "2015-02-26-218": {
+      "id": "2015-02-26-218",
+      "artist": "Billy Strings",
+      "date": "2015-02-26",
+      "venue": "The Hyatt Regency Bellevue - Grand Ballroom",
+      "city": "Bellevue",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-26",
+      "groupKey": "2015-02-26::the hyatt regency bellevue - grand ballroom",
+      "displayVenue": "The Hyatt Regency Bellevue - Grand Ballroom",
+      "parts": [
+        {
+          "id": "2015-02-26-218",
+          "artist": "Billy Strings",
+          "date": "2015-02-26",
+          "venue": "The Hyatt Regency Bellevue - Grand Ballroom",
+          "city": "Bellevue",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-26"
+        }
+      ]
+    },
+    "2015-02-26-219": {
+      "id": "2015-02-26-219",
+      "artist": "Billy Strings",
+      "date": "2015-02-26",
+      "venue": "The Hyatt Regency Bellevue - Regency Ballroom",
+      "city": "Bellevue",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-26",
+      "groupKey": "2015-02-26::the hyatt regency bellevue - regency ballroom",
+      "displayVenue": "The Hyatt Regency Bellevue - Regency Ballroom",
+      "parts": [
+        {
+          "id": "2015-02-26-219",
+          "artist": "Billy Strings",
+          "date": "2015-02-26",
+          "venue": "The Hyatt Regency Bellevue - Regency Ballroom",
+          "city": "Bellevue",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-26"
+        }
+      ]
+    },
+    "2015-02-27-220": {
+      "id": "2015-02-27-220",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-02-27",
+      "venue": "The Hyatt Regency Bellevue - Larch Room",
+      "city": "Bellevue",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-27",
+      "groupKey": "2015-02-27::the hyatt regency bellevue - larch room",
+      "displayVenue": "The Hyatt Regency Bellevue - Larch Room",
+      "parts": [
+        {
+          "id": "2015-02-27-220",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-02-27",
+          "venue": "The Hyatt Regency Bellevue - Larch Room",
+          "city": "Bellevue",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-27"
+        }
+      ]
+    },
+    "2015-02-28-221": {
+      "id": "2015-02-28-221",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-02-28",
+      "venue": "The Hyatt Regency Bellevue - Evergreen Ballroom",
+      "city": "Bellevue",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-02-28",
+      "groupKey": "2015-02-28::the hyatt regency bellevue - evergreen ballroom",
+      "displayVenue": "The Hyatt Regency Bellevue - Evergreen Ballroom",
+      "parts": [
+        {
+          "id": "2015-02-28-221",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-02-28",
+          "venue": "The Hyatt Regency Bellevue - Evergreen Ballroom",
+          "city": "Bellevue",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-02-28"
+        }
+      ]
+    },
+    "2015-03-04-222": {
+      "id": "2015-03-04-222",
+      "artist": "Billy Strings",
+      "date": "2015-03-04",
+      "venue": "Tsunami Books",
+      "city": "Eugene",
+      "state": "OR",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-04",
+      "groupKey": "2015-03-04::tsunami books",
+      "displayVenue": "Tsunami Books",
+      "parts": [
+        {
+          "id": "2015-03-04-222",
+          "artist": "Billy Strings",
+          "date": "2015-03-04",
+          "venue": "Tsunami Books",
+          "city": "Eugene",
+          "state": "OR",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-04"
+        }
+      ]
+    },
+    "2015-03-05-223": {
+      "id": "2015-03-05-223",
+      "artist": "Billy Strings",
+      "date": "2015-03-05",
+      "venue": "String Theory Music",
+      "city": "Bend",
+      "state": "OR",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-05",
+      "groupKey": "2015-03-05::string theory music",
+      "displayVenue": "String Theory Music",
+      "parts": [
+        {
+          "id": "2015-03-05-223",
+          "artist": "Billy Strings",
+          "date": "2015-03-05",
+          "venue": "String Theory Music",
+          "city": "Bend",
+          "state": "OR",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-05"
+        }
+      ]
+    },
+    "2015-03-06-224": {
+      "id": "2015-03-06-224",
+      "artist": "Billy Strings",
+      "date": "2015-03-06",
+      "venue": "The Green Frog",
+      "city": "Bellingham",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-06",
+      "groupKey": "2015-03-06::the green frog",
+      "displayVenue": "The Green Frog",
+      "parts": [
+        {
+          "id": "2015-03-06-224",
+          "artist": "Billy Strings",
+          "date": "2015-03-06",
+          "venue": "The Green Frog",
+          "city": "Bellingham",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-06"
+        }
+      ]
+    },
+    "2015-03-07-225": {
+      "id": "2015-03-07-225",
+      "artist": "Billy Strings",
+      "date": "2015-03-07",
+      "venue": "Abbie Weisenbloom's House Concerts",
+      "city": "Portland",
+      "state": "OR",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-07",
+      "groupKey": "2015-03-07::abbie weisenbloom's house concerts",
+      "displayVenue": "Abbie Weisenbloom's House Concerts",
+      "parts": [
+        {
+          "id": "2015-03-07-225",
+          "artist": "Billy Strings",
+          "date": "2015-03-07",
+          "venue": "Abbie Weisenbloom's House Concerts",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-07"
+        }
+      ]
+    },
+    "2015-03-08-226": {
+      "id": "2015-03-08-226",
+      "artist": "Billy Strings",
+      "date": "2015-03-08",
+      "venue": "Canyon Arts Center",
+      "city": "Mill City",
+      "state": "OR",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-08",
+      "groupKey": "2015-03-08::canyon arts center",
+      "displayVenue": "Canyon Arts Center",
+      "parts": [
+        {
+          "id": "2015-03-08-226",
+          "artist": "Billy Strings",
+          "date": "2015-03-08",
+          "venue": "Canyon Arts Center",
+          "city": "Mill City",
+          "state": "OR",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-08"
+        }
+      ]
+    },
+    "2015-03-10-227": {
+      "id": "2015-03-10-227",
+      "artist": "Billy Strings",
+      "date": "2015-03-10",
+      "venue": "House Concert",
+      "city": "Westcliffe",
+      "state": "CO",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-10",
+      "groupKey": "2015-03-10::house concert",
+      "displayVenue": "House Concert",
+      "parts": [
+        {
+          "id": "2015-03-10-227",
+          "artist": "Billy Strings",
+          "date": "2015-03-10",
+          "venue": "House Concert",
+          "city": "Westcliffe",
+          "state": "CO",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-10"
+        }
+      ]
+    },
+    "2015-03-11-228": {
+      "id": "2015-03-11-228",
+      "artist": "Billy Strings",
+      "date": "2015-03-11",
+      "venue": "House Concert",
+      "city": "Wichita",
+      "state": "KS",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-11",
+      "groupKey": "2015-03-11::house concert",
+      "displayVenue": "House Concert",
+      "parts": [
+        {
+          "id": "2015-03-11-228",
+          "artist": "Billy Strings",
+          "date": "2015-03-11",
+          "venue": "House Concert",
+          "city": "Wichita",
+          "state": "KS",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-11"
+        }
+      ]
+    },
+    "2015-03-12-229": {
+      "id": "2015-03-12-229",
+      "artist": "Billy Strings",
+      "date": "2015-03-12",
+      "venue": "House Concert",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-12",
+      "groupKey": "2015-03-12::house concert",
+      "displayVenue": "House Concert",
+      "parts": [
+        {
+          "id": "2015-03-12-229",
+          "artist": "Billy Strings",
+          "date": "2015-03-12",
+          "venue": "House Concert",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-12"
+        }
+      ]
+    },
+    "2015-03-15-230": {
+      "id": "2015-03-15-230",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-03-15",
+      "venue": "City Winery",
+      "city": "Chicago",
+      "state": "IL",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-15",
+      "groupKey": "2015-03-15::city winery",
+      "displayVenue": "City Winery",
+      "parts": [
+        {
+          "id": "2015-03-15-230",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-03-15",
+          "venue": "City Winery",
+          "city": "Chicago",
+          "state": "IL",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-15"
+        }
+      ]
+    },
+    "2015-03-19-231": {
+      "id": "2015-03-19-231",
+      "artist": "Billy Strings",
+      "date": "2015-03-19",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-19",
+      "groupKey": "2015-03-19::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-03-19-231",
+          "artist": "Billy Strings",
+          "date": "2015-03-19",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-19"
+        }
+      ]
+    },
+    "2015-03-20-232": {
+      "id": "2015-03-20-232",
+      "artist": "Billy Strings",
+      "date": "2015-03-20",
+      "venue": "MSU Community Music School",
+      "city": "Lansing",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-20",
+      "groupKey": "2015-03-20::msu community music school",
+      "displayVenue": "MSU Community Music School",
+      "parts": [
+        {
+          "id": "2015-03-20-232",
+          "artist": "Billy Strings",
+          "date": "2015-03-20",
+          "venue": "MSU Community Music School",
+          "city": "Lansing",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-20"
+        }
+      ]
+    },
+    "2015-03-21-233": {
+      "id": "2015-03-21-233",
+      "artist": "Billy Strings",
+      "date": "2015-03-21",
+      "venue": "The Kalamazoo Valley Museum",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-21",
+      "groupKey": "2015-03-21::the kalamazoo valley museum",
+      "displayVenue": "The Kalamazoo Valley Museum",
+      "parts": [
+        {
+          "id": "2015-03-21-233",
+          "artist": "Billy Strings",
+          "date": "2015-03-21",
+          "venue": "The Kalamazoo Valley Museum",
+          "city": "Kalamazoo",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-21"
+        }
+      ]
+    },
+    "2015-03-26-234": {
+      "id": "2015-03-26-234",
+      "artist": "Billy Strings",
+      "date": "2015-03-26",
+      "venue": "The Music Box",
+      "city": "Cleveland",
+      "state": "OH",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-26",
+      "groupKey": "2015-03-26::the music box",
+      "displayVenue": "The Music Box",
+      "parts": [
+        {
+          "id": "2015-03-26-234",
+          "artist": "Billy Strings",
+          "date": "2015-03-26",
+          "venue": "The Music Box",
+          "city": "Cleveland",
+          "state": "OH",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-26"
+        }
+      ]
+    },
+    "2015-03-27-235": {
+      "id": "2015-03-27-235",
+      "artist": "Billy Strings",
+      "date": "2015-03-27",
+      "venue": "Frontier Ranch",
+      "city": "Patsakala",
+      "state": "OH",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/YjA-h1EuPiU",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-27",
+      "groupKey": "2015-03-27::frontier ranch",
+      "displayVenue": "Frontier Ranch",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/YjA-h1EuPiU"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-03-27-235",
+          "artist": "Billy Strings",
+          "date": "2015-03-27",
+          "venue": "Frontier Ranch",
+          "city": "Patsakala",
+          "state": "OH",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/YjA-h1EuPiU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-27"
+        }
+      ]
+    },
+    "2015-03-28-236": {
+      "id": "2015-03-28-236",
+      "artist": "Billy Strings",
+      "date": "2015-03-28",
+      "venue": "Riverdog Retreat",
+      "city": "Wakeman",
+      "state": "OH",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-03-28",
+      "groupKey": "2015-03-28::riverdog retreat",
+      "displayVenue": "Riverdog Retreat",
+      "parts": [
+        {
+          "id": "2015-03-28-236",
+          "artist": "Billy Strings",
+          "date": "2015-03-28",
+          "venue": "Riverdog Retreat",
+          "city": "Wakeman",
+          "state": "OH",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-03-28"
+        }
+      ]
+    },
+    "2015-04-02-237": {
+      "id": "2015-04-02-237",
+      "artist": "Billy Strings",
+      "date": "2015-04-02",
+      "venue": "Marble Valley Correctional Facility",
+      "city": "Rutland",
+      "state": "VT",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-02",
+      "groupKey": "2015-04-02::marble valley correctional facility",
+      "displayVenue": "Marble Valley Correctional Facility",
+      "parts": [
+        {
+          "id": "2015-04-02-237",
+          "artist": "Billy Strings",
+          "date": "2015-04-02",
+          "venue": "Marble Valley Correctional Facility",
+          "city": "Rutland",
+          "state": "VT",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-02"
+        }
+      ]
+    },
+    "2015-04-03-238": {
+      "id": "2015-04-03-238",
+      "artist": "Billy Strings",
+      "date": "2015-04-03",
+      "venue": "Caffe Lena",
+      "city": "Saratoga Springs",
+      "state": "NY",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-03",
+      "groupKey": "2015-04-03::caffe lena",
+      "displayVenue": "Caffe Lena",
+      "parts": [
+        {
+          "id": "2015-04-03-238",
+          "artist": "Billy Strings",
+          "date": "2015-04-03",
+          "venue": "Caffe Lena",
+          "city": "Saratoga Springs",
+          "state": "NY",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-03"
+        }
+      ]
+    },
+    "2015-04-04-239": {
+      "id": "2015-04-04-239",
+      "artist": "Billy Strings",
+      "date": "2015-04-04",
+      "venue": "Harmony Presents",
+      "city": "Hawley",
+      "state": "PA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-04",
+      "groupKey": "2015-04-04::harmony presents",
+      "displayVenue": "Harmony Presents",
+      "parts": [
+        {
+          "id": "2015-04-04-239",
+          "artist": "Billy Strings",
+          "date": "2015-04-04",
+          "venue": "Harmony Presents",
+          "city": "Hawley",
+          "state": "PA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-04"
+        }
+      ]
+    },
+    "2015-04-10-240": {
+      "id": "2015-04-10-240",
+      "artist": "Billy Strings",
+      "date": "2015-04-10",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-10",
+      "groupKey": "2015-04-10::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2015-04-10-240",
+          "artist": "Billy Strings",
+          "date": "2015-04-10",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-10"
+        }
+      ]
+    },
+    "2015-04-11-241": {
+      "id": "2015-04-11-241",
+      "artist": "Billy Strings",
+      "date": "2015-04-11",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-11",
+      "groupKey": "2015-04-11::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2015-04-11-241",
+          "artist": "Billy Strings",
+          "date": "2015-04-11",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-11"
+        }
+      ]
+    },
+    "2015-04-14-242": {
+      "id": "2015-04-14-242",
+      "artist": "Billy Strings",
+      "date": "2015-04-14",
+      "venue": "The Pour House",
+      "city": "Charleston",
+      "state": "SC",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-14",
+      "groupKey": "2015-04-14::the pour house",
+      "displayVenue": "The Pour House",
+      "parts": [
+        {
+          "id": "2015-04-14-242",
+          "artist": "Billy Strings",
+          "date": "2015-04-14",
+          "venue": "The Pour House",
+          "city": "Charleston",
+          "state": "SC",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-14"
+        }
+      ]
+    },
+    "2015-04-15-243": {
+      "id": "2015-04-15-243",
+      "artist": "Billy Strings",
+      "date": "2015-04-15",
+      "venue": "RJ Rockers Brewing Company",
+      "city": "Spartansburg",
+      "state": "SC",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/M5JOB38OWCg",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-15",
+      "groupKey": "2015-04-15::rj rockers brewing company",
+      "displayVenue": "RJ Rockers Brewing Company",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "3-Part Performance",
+          "parts": [
+            {
+              "id": "2015-04-15-243",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/M5JOB38OWCg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-04-15-243-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/W57rpwrEBxM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-04-15-243-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/dYDCIekfNG4",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-04-15-243",
+          "artist": "Billy Strings",
+          "date": "2015-04-15",
+          "venue": "RJ Rockers Brewing Company",
+          "city": "Spartansburg",
+          "state": "SC",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/M5JOB38OWCg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-15"
+        },
+        {
+          "id": "2015-04-15-243-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-04-15",
+          "venue": "RJ Rockers Brewing Company (Part 2)",
+          "city": "Spartansburg",
+          "state": "SC",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/W57rpwrEBxM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-15"
+        },
+        {
+          "id": "2015-04-15-243-part-2",
+          "artist": "Billy Strings",
+          "date": "2015-04-15",
+          "venue": "RJ Rockers Brewing Company (Part 3)",
+          "city": "Spartansburg",
+          "state": "SC",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/dYDCIekfNG4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-15"
+        }
+      ]
+    },
+    "2015-04-18-244": {
+      "id": "2015-04-18-244",
+      "artist": "Billy Strings",
+      "date": "2015-04-18",
+      "venue": "Cuegrass Festival",
+      "city": "Raleigh",
+      "state": "NC",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/SnvsvImnQ9o",
+      "sourceType": "youtube",
+      "eventType": "festival",
+      "relistenDateSlug": "2015-04-18",
+      "groupKey": "2015-04-18::cuegrass festival",
+      "displayVenue": "Cuegrass Festival",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/SnvsvImnQ9o"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-04-18-244",
+          "artist": "Billy Strings",
+          "date": "2015-04-18",
+          "venue": "Cuegrass Festival",
+          "city": "Raleigh",
+          "state": "NC",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/SnvsvImnQ9o",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2015-04-18"
+        }
+      ]
+    },
+    "2015-04-22-245": {
+      "id": "2015-04-22-245",
+      "artist": "Billy Strings",
+      "date": "2015-04-22",
+      "venue": "Northern Natural Cider House",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-22",
+      "groupKey": "2015-04-22::northern natural cider house",
+      "displayVenue": "Northern Natural Cider House",
+      "parts": [
+        {
+          "id": "2015-04-22-245",
+          "artist": "Billy Strings",
+          "date": "2015-04-22",
+          "venue": "Northern Natural Cider House",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-22"
+        }
+      ]
+    },
+    "2015-04-23-246": {
+      "id": "2015-04-23-246",
+      "artist": "Billy Strings",
+      "date": "2015-04-23",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-23",
+      "groupKey": "2015-04-23::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-04-23-246",
+          "artist": "Billy Strings",
+          "date": "2015-04-23",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-23"
+        }
+      ]
+    },
+    "2015-04-24-247": {
+      "id": "2015-04-24-247",
+      "artist": "Billy Strings",
+      "date": "2015-04-24",
+      "venue": "The Ark",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-24",
+      "groupKey": "2015-04-24::the ark",
+      "displayVenue": "The Ark",
+      "parts": [
+        {
+          "id": "2015-04-24-247",
+          "artist": "Billy Strings",
+          "date": "2015-04-24",
+          "venue": "The Ark",
+          "city": "Ann Arbor",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-24"
+        }
+      ]
+    },
+    "2015-04-25-248": {
+      "id": "2015-04-25-248",
+      "artist": "Billy Strings",
+      "date": "2015-04-25",
+      "venue": "Stormcloud Brewing Company",
+      "city": "Frankfort",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-25",
+      "groupKey": "2015-04-25::stormcloud brewing company",
+      "displayVenue": "Stormcloud Brewing Company",
+      "parts": [
+        {
+          "id": "2015-04-25-248",
+          "artist": "Billy Strings",
+          "date": "2015-04-25",
+          "venue": "Stormcloud Brewing Company",
+          "city": "Frankfort",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-25"
+        }
+      ]
+    },
+    "2015-04-30-249": {
+      "id": "2015-04-30-249",
+      "artist": "Billy Strings",
+      "date": "2015-04-30",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-04-30",
+      "groupKey": "2015-04-30::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-04-30-249",
+          "artist": "Billy Strings",
+          "date": "2015-04-30",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-04-30"
+        }
+      ]
+    },
+    "2015-05-01-250": {
+      "id": "2015-05-01-250",
+      "artist": "Billy Strings",
+      "date": "2015-05-01",
+      "venue": "Space",
+      "city": "Evanston",
+      "state": "IL",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-01",
+      "groupKey": "2015-05-01::space",
+      "displayVenue": "Space",
+      "parts": [
+        {
+          "id": "2015-05-01-250",
+          "artist": "Billy Strings",
+          "date": "2015-05-01",
+          "venue": "Space",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-01"
+        }
+      ]
+    },
+    "2015-05-02-251": {
+      "id": "2015-05-02-251",
+      "artist": "Billy Strings",
+      "date": "2015-05-02",
+      "venue": "The Workshop Brewing Company",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-02",
+      "groupKey": "2015-05-02::the workshop brewing company",
+      "displayVenue": "The Workshop Brewing Company",
+      "parts": [
+        {
+          "id": "2015-05-02-251",
+          "artist": "Billy Strings",
+          "date": "2015-05-02",
+          "venue": "The Workshop Brewing Company",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-02"
+        }
+      ]
+    },
+    "2015-05-06-252": {
+      "id": "2015-05-06-252",
+      "artist": "Billy Strings",
+      "date": "2015-05-06",
+      "venue": "International Bluegrass Music Meseum",
+      "city": "Owensboro",
+      "state": "KY",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-06",
+      "groupKey": "2015-05-06::international bluegrass music meseum",
+      "displayVenue": "International Bluegrass Music Meseum",
+      "parts": [
+        {
+          "id": "2015-05-06-252",
+          "artist": "Billy Strings",
+          "date": "2015-05-06",
+          "venue": "International Bluegrass Music Meseum",
+          "city": "Owensboro",
+          "state": "KY",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-06"
+        }
+      ]
+    },
+    "2015-05-09-253": {
+      "id": "2015-05-09-253",
+      "artist": "Billy Strings",
+      "date": "2015-05-09",
+      "venue": "Indy Folk Series",
+      "city": "Indianapolis",
+      "state": "IN",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-09",
+      "groupKey": "2015-05-09::indy folk series",
+      "displayVenue": "Indy Folk Series",
+      "parts": [
+        {
+          "id": "2015-05-09-253",
+          "artist": "Billy Strings",
+          "date": "2015-05-09",
+          "venue": "Indy Folk Series",
+          "city": "Indianapolis",
+          "state": "IN",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-09"
+        }
+      ]
+    },
+    "2015-05-14-254": {
+      "id": "2015-05-14-254",
+      "artist": "Billy Strings",
+      "date": "2015-05-14",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-14",
+      "groupKey": "2015-05-14::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-05-14-254",
+          "artist": "Billy Strings",
+          "date": "2015-05-14",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-14"
+        }
+      ]
+    },
+    "2015-05-15-255": {
+      "id": "2015-05-15-255",
+      "artist": "Billy Strings",
+      "date": "2015-05-15",
+      "venue": "Rockford Brewing Company",
+      "city": "Rockford",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-15",
+      "groupKey": "2015-05-15::rockford brewing company",
+      "displayVenue": "Rockford Brewing Company",
+      "parts": [
+        {
+          "id": "2015-05-15-255",
+          "artist": "Billy Strings",
+          "date": "2015-05-15",
+          "venue": "Rockford Brewing Company",
+          "city": "Rockford",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-15"
+        }
+      ]
+    },
+    "2015-05-16-256": {
+      "id": "2015-05-16-256",
+      "artist": "Billy Strings",
+      "date": "2015-05-16",
+      "venue": "Empire Asparagus Festival",
+      "city": "Empire",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "festival",
+      "relistenDateSlug": "2015-05-16",
+      "groupKey": "2015-05-16::empire asparagus festival",
+      "displayVenue": "Empire Asparagus Festival",
+      "parts": [
+        {
+          "id": "2015-05-16-256",
+          "artist": "Billy Strings",
+          "date": "2015-05-16",
+          "venue": "Empire Asparagus Festival",
+          "city": "Empire",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "festival",
+          "relistenDateSlug": "2015-05-16"
+        }
+      ]
+    },
+    "2015-05-17-257": {
+      "id": "2015-05-17-257",
+      "artist": "Billy Strings",
+      "date": "2015-05-17",
+      "venue": "Wheeler House Concert",
+      "city": "Plainfield Charter Township",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-17",
+      "groupKey": "2015-05-17::wheeler house concert",
+      "displayVenue": "Wheeler House Concert",
+      "parts": [
+        {
+          "id": "2015-05-17-257",
+          "artist": "Billy Strings",
+          "date": "2015-05-17",
+          "venue": "Wheeler House Concert",
+          "city": "Plainfield Charter Township",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-17"
+        }
+      ]
+    },
+    "2015-05-21-258": {
+      "id": "2015-05-21-258",
+      "artist": "Billy Strings",
+      "date": "2015-05-21",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-21",
+      "groupKey": "2015-05-21::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-05-21-258",
+          "artist": "Billy Strings",
+          "date": "2015-05-21",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-21"
+        }
+      ]
+    },
+    "2015-05-23-259": {
+      "id": "2015-05-23-259",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-05-23",
+      "venue": "Allegany County Fairgrounds",
+      "city": "DelFest",
+      "state": "Cumberland",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/FJHE82-lXYQ",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-23",
+      "groupKey": "2015-05-23::allegany county fairgrounds",
+      "displayVenue": "Allegany County Fairgrounds",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2015-05-23-259",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/FJHE82-lXYQ",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-05-23-259-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/Pc3yOAVAxy8",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-05-23-259",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-05-23",
+          "venue": "Allegany County Fairgrounds",
+          "city": "DelFest",
+          "state": "Cumberland",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/FJHE82-lXYQ",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-23"
+        },
+        {
+          "id": "2015-05-23-259-part-1",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-05-23",
+          "venue": "Allegany County Fairgrounds (Part 2)",
+          "city": "DelFest",
+          "state": "Cumberland",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/Pc3yOAVAxy8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-23"
+        }
+      ]
+    },
+    "2015-05-24-260": {
+      "id": "2015-05-24-260",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-05-24",
+      "venue": "Allegany County Fairgrounds",
+      "city": "DelFest",
+      "state": "Cumberland",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-24",
+      "groupKey": "2015-05-24::allegany county fairgrounds",
+      "displayVenue": "Allegany County Fairgrounds",
+      "parts": [
+        {
+          "id": "2015-05-24-260",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-05-24",
+          "venue": "Allegany County Fairgrounds",
+          "city": "DelFest",
+          "state": "Cumberland",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-24"
+        }
+      ]
+    },
+    "2015-05-28-261": {
+      "id": "2015-05-28-261",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-05-28",
+      "venue": "Bill Monroe Memorial Park",
+      "city": "John Hartford Memorial Music Festival",
+      "state": "Bean Blossom",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-28",
+      "groupKey": "2015-05-28::bill monroe memorial park",
+      "displayVenue": "Bill Monroe Memorial Park",
+      "parts": [
+        {
+          "id": "2015-05-28-261",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-05-28",
+          "venue": "Bill Monroe Memorial Park",
+          "city": "John Hartford Memorial Music Festival",
+          "state": "Bean Blossom",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-28"
+        }
+      ]
+    },
+    "2015-05-30-262": {
+      "id": "2015-05-30-262",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-05-30",
+      "venue": "Bill Monroe Memorial Park - Main Stage",
+      "city": "John Hartford Memorial Music Festival",
+      "state": "Bean Blossom",
+      "year": 2015,
+      "videoUrl": "https://drive.google.com/file/d/1L7fqrZ_NnvGuOntIPkb7eEFHdspcOkQx/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-05-30",
+      "groupKey": "2015-05-30::bill monroe memorial park - main stage",
+      "displayVenue": "Bill Monroe Memorial Park - Main Stage",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "Full Show",
+          "url": "https://drive.google.com/file/d/1L7fqrZ_NnvGuOntIPkb7eEFHdspcOkQx/preview"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-05-30-262",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-05-30",
+          "venue": "Bill Monroe Memorial Park - Main Stage",
+          "city": "John Hartford Memorial Music Festival",
+          "state": "Bean Blossom",
+          "year": 2015,
+          "videoUrl": "https://drive.google.com/file/d/1L7fqrZ_NnvGuOntIPkb7eEFHdspcOkQx/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-05-30"
+        }
+      ]
+    },
+    "2015-06-04-263": {
+      "id": "2015-06-04-263",
+      "artist": "Billy Strings",
+      "date": "2015-06-04",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-04",
+      "groupKey": "2015-06-04::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-06-04-263",
+          "artist": "Billy Strings",
+          "date": "2015-06-04",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-04"
+        }
+      ]
+    },
+    "2015-06-05-264": {
+      "id": "2015-06-05-264",
+      "artist": "Billy Strings",
+      "date": "2015-06-05",
+      "venue": "Bell's Beer Garden",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-05",
+      "groupKey": "2015-06-05::bell's beer garden",
+      "displayVenue": "Bell's Beer Garden",
+      "parts": [
+        {
+          "id": "2015-06-05-264",
+          "artist": "Billy Strings",
+          "date": "2015-06-05",
+          "venue": "Bell's Beer Garden",
+          "city": "Kalamazoo",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-05"
+        }
+      ]
+    },
+    "2015-06-07-265": {
+      "id": "2015-06-07-265",
+      "artist": "Billy Strings",
+      "date": "2015-06-07",
+      "venue": "Red House Concert Series",
+      "city": "Grand Haven",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-07",
+      "groupKey": "2015-06-07::red house concert series",
+      "displayVenue": "Red House Concert Series",
+      "parts": [
+        {
+          "id": "2015-06-07-265",
+          "artist": "Billy Strings",
+          "date": "2015-06-07",
+          "venue": "Red House Concert Series",
+          "city": "Grand Haven",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-07"
+        }
+      ]
+    },
+    "2015-06-10-266": {
+      "id": "2015-06-10-266",
+      "artist": "Billy Strings",
+      "date": "2015-06-10",
+      "venue": "Short's Brewing Company",
+      "city": "Bellaire",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-10",
+      "groupKey": "2015-06-10::short's brewing company",
+      "displayVenue": "Short's Brewing Company",
+      "parts": [
+        {
+          "id": "2015-06-10-266",
+          "artist": "Billy Strings",
+          "date": "2015-06-10",
+          "venue": "Short's Brewing Company",
+          "city": "Bellaire",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-10"
+        }
+      ]
+    },
+    "2015-06-11-267": {
+      "id": "2015-06-11-267",
+      "artist": "Billy Strings",
+      "date": "2015-06-11",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-11",
+      "groupKey": "2015-06-11::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-06-11-267",
+          "artist": "Billy Strings",
+          "date": "2015-06-11",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-11"
+        }
+      ]
+    },
+    "2015-06-12-268": {
+      "id": "2015-06-12-268",
+      "artist": "Billy Strings",
+      "date": "2015-06-12",
+      "venue": "The Mitten Bar",
+      "city": "Ludington",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-12",
+      "groupKey": "2015-06-12::the mitten bar",
+      "displayVenue": "The Mitten Bar",
+      "parts": [
+        {
+          "id": "2015-06-12-268",
+          "artist": "Billy Strings",
+          "date": "2015-06-12",
+          "venue": "The Mitten Bar",
+          "city": "Ludington",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-12"
+        }
+      ]
+    },
+    "2015-06-13-269": {
+      "id": "2015-06-13-269",
+      "artist": "Billy Strings",
+      "date": "2015-06-13",
+      "venue": "The Workshop Brewing Company",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-13",
+      "groupKey": "2015-06-13::the workshop brewing company",
+      "displayVenue": "The Workshop Brewing Company",
+      "parts": [
+        {
+          "id": "2015-06-13-269",
+          "artist": "Billy Strings",
+          "date": "2015-06-13",
+          "venue": "The Workshop Brewing Company",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-13"
+        }
+      ]
+    },
+    "2015-06-14-270": {
+      "id": "2015-06-14-270",
+      "artist": "Billy Strings",
+      "date": "2015-06-14",
+      "venue": "Circle Pine Center",
+      "city": "Delton",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-14",
+      "groupKey": "2015-06-14::circle pine center",
+      "displayVenue": "Circle Pine Center",
+      "parts": [
+        {
+          "id": "2015-06-14-270",
+          "artist": "Billy Strings",
+          "date": "2015-06-14",
+          "venue": "Circle Pine Center",
+          "city": "Delton",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-14"
+        }
+      ]
+    },
+    "2015-06-17-271": {
+      "id": "2015-06-17-271",
+      "artist": "Billy Strings",
+      "date": "2015-06-17",
+      "venue": "Fountain Point",
+      "city": "Lake Leelanau",
+      "state": "MI",
+      "year": 2015,
+      "videoUrl": "https://drive.google.com/file/d/16gImhwFaeBZn-JILObUa8XcARfg1rWMd/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-17",
+      "groupKey": "2015-06-17::fountain point",
+      "displayVenue": "Fountain Point",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2015-06-17-271",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/16gImhwFaeBZn-JILObUa8XcARfg1rWMd/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2015-06-17-271-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/b08ENF4BzLU",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-06-17-271",
+          "artist": "Billy Strings",
+          "date": "2015-06-17",
+          "venue": "Fountain Point",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://drive.google.com/file/d/16gImhwFaeBZn-JILObUa8XcARfg1rWMd/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-17"
+        },
+        {
+          "id": "2015-06-17-271-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-06-17",
+          "venue": "Fountain Point (Part 2)",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/b08ENF4BzLU",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-17"
+        }
+      ]
+    },
+    "2015-06-18-272": {
+      "id": "2015-06-18-272",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-06-18",
+      "venue": "Eaton County Fair - Early Set",
+      "city": "Charlotte",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-18",
+      "groupKey": "2015-06-18::eaton county fair - early set",
+      "displayVenue": "Eaton County Fair - Early Set",
+      "parts": [
+        {
+          "id": "2015-06-18-272",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-06-18",
+          "venue": "Eaton County Fair - Early Set",
+          "city": "Charlotte",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-18"
+        }
+      ]
+    },
+    "2015-06-18-273": {
+      "id": "2015-06-18-273",
+      "artist": "Billy Strings",
+      "date": "2015-06-18",
+      "venue": "Eaton County Fair - Late Set",
+      "city": "Charlotte",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-18",
+      "groupKey": "2015-06-18::eaton county fair - late set",
+      "displayVenue": "Eaton County Fair - Late Set",
+      "parts": [
+        {
+          "id": "2015-06-18-273",
+          "artist": "Billy Strings",
+          "date": "2015-06-18",
+          "venue": "Eaton County Fair - Late Set",
+          "city": "Charlotte",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-18"
+        }
+      ]
+    },
+    "2015-06-19-274": {
+      "id": "2015-06-19-274",
+      "artist": "Billy Strings",
+      "date": "2015-06-19",
+      "venue": "Johnny's Speakeasy",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-19",
+      "groupKey": "2015-06-19::johnny's speakeasy",
+      "displayVenue": "Johnny's Speakeasy",
+      "parts": [
+        {
+          "id": "2015-06-19-274",
+          "artist": "Billy Strings",
+          "date": "2015-06-19",
+          "venue": "Johnny's Speakeasy",
+          "city": "Ann Arbor",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-19"
+        }
+      ]
+    },
+    "2015-06-20-275": {
+      "id": "2015-06-20-275",
+      "artist": "Billy Strings",
+      "date": "2015-06-20",
+      "venue": "Founders Brewing Company",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-20",
+      "groupKey": "2015-06-20::founders brewing company",
+      "displayVenue": "Founders Brewing Company",
+      "parts": [
+        {
+          "id": "2015-06-20-275",
+          "artist": "Billy Strings",
+          "date": "2015-06-20",
+          "venue": "Founders Brewing Company",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-20"
+        }
+      ]
+    },
+    "2015-06-27-276": {
+      "id": "2015-06-27-276",
+      "artist": "Billy Strings",
+      "date": "2015-06-27",
+      "venue": "Yellow Creek Park - Main Stage",
+      "city": "Romp Festival",
+      "state": "Owensboro",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-27",
+      "groupKey": "2015-06-27::yellow creek park - main stage",
+      "displayVenue": "Yellow Creek Park - Main Stage",
+      "parts": [
+        {
+          "id": "2015-06-27-276",
+          "artist": "Billy Strings",
+          "date": "2015-06-27",
+          "venue": "Yellow Creek Park - Main Stage",
+          "city": "Romp Festival",
+          "state": "Owensboro",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-27"
+        }
+      ]
+    },
+    "2015-06-30-277": {
+      "id": "2015-06-30-277",
+      "artist": "Billy Strings",
+      "date": "2015-06-30",
+      "venue": "Montague Band Shell",
+      "city": "Montague",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-06-30",
+      "groupKey": "2015-06-30::montague band shell",
+      "displayVenue": "Montague Band Shell",
+      "parts": [
+        {
+          "id": "2015-06-30-277",
+          "artist": "Billy Strings",
+          "date": "2015-06-30",
+          "venue": "Montague Band Shell",
+          "city": "Montague",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-06-30"
+        }
+      ]
+    },
+    "2015-07-01-278": {
+      "id": "2015-07-01-278",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-07-01",
+      "venue": "Fountain Point",
+      "city": "Lake Leelanau",
+      "state": "MI",
+      "year": 2015,
+      "videoUrl": "https://drive.google.com/file/d/1Ju8zjIr6TSa2R_Y3llA16YHYCzN_-eKr/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-01",
+      "groupKey": "2015-07-01::fountain point",
+      "displayVenue": "Fountain Point",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2015-07-01-278",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1Ju8zjIr6TSa2R_Y3llA16YHYCzN_-eKr/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2015-07-01-278-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/iuU6urwejh4",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-07-01-278",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-07-01",
+          "venue": "Fountain Point",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://drive.google.com/file/d/1Ju8zjIr6TSa2R_Y3llA16YHYCzN_-eKr/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-01"
+        },
+        {
+          "id": "2015-07-01-278-part-1",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-07-01",
+          "venue": "Fountain Point (Part 2)",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/iuU6urwejh4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-01"
+        }
+      ]
+    },
+    "2015-07-02-279": {
+      "id": "2015-07-02-279",
+      "artist": "Billy Strings",
+      "date": "2015-07-02",
+      "venue": "Pavillions Circle",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-02",
+      "groupKey": "2015-07-02::pavillions circle",
+      "displayVenue": "Pavillions Circle",
+      "parts": [
+        {
+          "id": "2015-07-02-279",
+          "artist": "Billy Strings",
+          "date": "2015-07-02",
+          "venue": "Pavillions Circle",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-02"
+        }
+      ]
+    },
+    "2015-07-03-280": {
+      "id": "2015-07-03-280",
+      "artist": "Billy Strings",
+      "date": "2015-07-03",
+      "venue": "Coyote Crossing Resort",
+      "city": "Cadillac",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-03",
+      "groupKey": "2015-07-03::coyote crossing resort",
+      "displayVenue": "Coyote Crossing Resort",
+      "parts": [
+        {
+          "id": "2015-07-03-280",
+          "artist": "Billy Strings",
+          "date": "2015-07-03",
+          "venue": "Coyote Crossing Resort",
+          "city": "Cadillac",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-03"
+        }
+      ]
+    },
+    "2015-07-04-281": {
+      "id": "2015-07-04-281",
+      "artist": "Billy Strings",
+      "date": "2015-07-04",
+      "venue": "Great Lakes Maritime Heritage Center",
+      "city": "Alpena",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-04",
+      "groupKey": "2015-07-04::great lakes maritime heritage center",
+      "displayVenue": "Great Lakes Maritime Heritage Center",
+      "parts": [
+        {
+          "id": "2015-07-04-281",
+          "artist": "Billy Strings",
+          "date": "2015-07-04",
+          "venue": "Great Lakes Maritime Heritage Center",
+          "city": "Alpena",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-04"
+        }
+      ]
+    },
+    "2015-07-08-282": {
+      "id": "2015-07-08-282",
+      "artist": "Billy Strings",
+      "date": "2015-07-08",
+      "venue": "Fountain Point",
+      "city": "Lake Leelanau",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-08",
+      "groupKey": "2015-07-08::fountain point",
+      "displayVenue": "Fountain Point",
+      "parts": [
+        {
+          "id": "2015-07-08-282",
+          "artist": "Billy Strings",
+          "date": "2015-07-08",
+          "venue": "Fountain Point",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-08"
+        }
+      ]
+    },
+    "2015-07-11-283": {
+      "id": "2015-07-11-283",
+      "artist": "Billy Strings",
+      "date": "2015-07-11",
+      "venue": "Somerset Community College",
+      "city": "Somerset",
+      "state": "KY",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-11",
+      "groupKey": "2015-07-11::somerset community college",
+      "displayVenue": "Somerset Community College",
+      "parts": [
+        {
+          "id": "2015-07-11-283",
+          "artist": "Billy Strings",
+          "date": "2015-07-11",
+          "venue": "Somerset Community College",
+          "city": "Somerset",
+          "state": "KY",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-11"
+        }
+      ]
+    },
+    "2015-07-12-284": {
+      "id": "2015-07-12-284",
+      "artist": "Billy Strings",
+      "date": "2015-07-12",
+      "venue": "Natural Chimneys Park",
+      "city": "Mount Solon",
+      "state": "VA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-12",
+      "groupKey": "2015-07-12::natural chimneys park",
+      "displayVenue": "Natural Chimneys Park",
+      "parts": [
+        {
+          "id": "2015-07-12-284",
+          "artist": "Billy Strings",
+          "date": "2015-07-12",
+          "venue": "Natural Chimneys Park",
+          "city": "Mount Solon",
+          "state": "VA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-12"
+        }
+      ]
+    },
+    "2015-07-14-285": {
+      "id": "2015-07-14-285",
+      "artist": "Billy Strings",
+      "date": "2015-07-14",
+      "venue": "Eagleview Town Center",
+      "city": "Exton",
+      "state": "PA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-14",
+      "groupKey": "2015-07-14::eagleview town center",
+      "displayVenue": "Eagleview Town Center",
+      "parts": [
+        {
+          "id": "2015-07-14-285",
+          "artist": "Billy Strings",
+          "date": "2015-07-14",
+          "venue": "Eagleview Town Center",
+          "city": "Exton",
+          "state": "PA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-14"
+        }
+      ]
+    },
+    "2015-07-17-286": {
+      "id": "2015-07-17-286",
+      "artist": "Billy Strings",
+      "date": "2015-07-17",
+      "venue": "Walsh Farm - Grass Roots Stage",
+      "city": "Grey Fox Bluegrass Festival",
+      "state": "Oak Hill",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-17",
+      "groupKey": "2015-07-17::walsh farm - grass roots stage",
+      "displayVenue": "Walsh Farm - Grass Roots Stage",
+      "parts": [
+        {
+          "id": "2015-07-17-286",
+          "artist": "Billy Strings",
+          "date": "2015-07-17",
+          "venue": "Walsh Farm - Grass Roots Stage",
+          "city": "Grey Fox Bluegrass Festival",
+          "state": "Oak Hill",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-17"
+        }
+      ]
+    },
+    "2015-07-18-287": {
+      "id": "2015-07-18-287",
+      "artist": "Billy Strings",
+      "date": "2015-07-18",
+      "venue": "Walsh Farm - High Meadow Stage",
+      "city": "Grey Fox Bluegrass Festival",
+      "state": "Oak Hill",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/D5lC8OWboec",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-18",
+      "groupKey": "2015-07-18::walsh farm - high meadow stage",
+      "displayVenue": "Walsh Farm - High Meadow Stage",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2015-07-18-287",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/D5lC8OWboec",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-07-18-287-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/pf2R2hz6U5U",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-07-18-287",
+          "artist": "Billy Strings",
+          "date": "2015-07-18",
+          "venue": "Walsh Farm - High Meadow Stage",
+          "city": "Grey Fox Bluegrass Festival",
+          "state": "Oak Hill",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/D5lC8OWboec",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-18"
+        },
+        {
+          "id": "2015-07-18-287-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-07-18",
+          "venue": "Walsh Farm - High Meadow Stage (Part 2)",
+          "city": "Grey Fox Bluegrass Festival",
+          "state": "Oak Hill",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/pf2R2hz6U5U",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-18"
+        }
+      ]
+    },
+    "2015-07-19-288": {
+      "id": "2015-07-19-288",
+      "artist": "Billy Strings",
+      "date": "2015-07-19",
+      "venue": "Walsh Farm - High Meadow Stage",
+      "city": "Grey Fox Bluegrass Festival",
+      "state": "Oak Hill",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/xa9V23tts8w",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-19",
+      "groupKey": "2015-07-19::walsh farm - high meadow stage",
+      "displayVenue": "Walsh Farm - High Meadow Stage",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/xa9V23tts8w"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-07-19-288",
+          "artist": "Billy Strings",
+          "date": "2015-07-19",
+          "venue": "Walsh Farm - High Meadow Stage",
+          "city": "Grey Fox Bluegrass Festival",
+          "state": "Oak Hill",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/xa9V23tts8w",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-19"
+        }
+      ]
+    },
+    "2015-07-23-289": {
+      "id": "2015-07-23-289",
+      "artist": "Billy Strings",
+      "date": "2015-07-23",
+      "venue": "Cervante's Other Side",
+      "city": "Denver",
+      "state": "CO",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-23",
+      "groupKey": "2015-07-23::cervante's other side",
+      "displayVenue": "Cervante's Other Side",
+      "parts": [
+        {
+          "id": "2015-07-23-289",
+          "artist": "Billy Strings",
+          "date": "2015-07-23",
+          "venue": "Cervante's Other Side",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-23"
+        }
+      ]
+    },
+    "2015-07-26-290": {
+      "id": "2015-07-26-290",
+      "artist": "Billy Strings",
+      "date": "2015-07-26",
+      "venue": "Planet Bluegrass Ranch",
+      "city": "Lyons",
+      "state": "CO",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-26",
+      "groupKey": "2015-07-26::planet bluegrass ranch",
+      "displayVenue": "Planet Bluegrass Ranch",
+      "parts": [
+        {
+          "id": "2015-07-26-290",
+          "artist": "Billy Strings",
+          "date": "2015-07-26",
+          "venue": "Planet Bluegrass Ranch",
+          "city": "Lyons",
+          "state": "CO",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-26"
+        }
+      ]
+    },
+    "2015-07-31-291": {
+      "id": "2015-07-31-291",
+      "artist": "Billy Strings",
+      "date": "2015-07-31",
+      "venue": "Pendarvis Farm",
+      "city": "Pickathon Music Festival",
+      "state": "Happy Valley",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-07-31",
+      "groupKey": "2015-07-31::pendarvis farm",
+      "displayVenue": "Pendarvis Farm",
+      "parts": [
+        {
+          "id": "2015-07-31-291",
+          "artist": "Billy Strings",
+          "date": "2015-07-31",
+          "venue": "Pendarvis Farm",
+          "city": "Pickathon Music Festival",
+          "state": "Happy Valley",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-07-31"
+        }
+      ]
+    },
+    "2015-08-01-292": {
+      "id": "2015-08-01-292",
+      "artist": "Billy Strings",
+      "date": "2015-08-01",
+      "venue": "Pendarvis Farm",
+      "city": "Pickathon Music Festival",
+      "state": "Happy Valley",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-01",
+      "groupKey": "2015-08-01::pendarvis farm",
+      "displayVenue": "Pendarvis Farm",
+      "parts": [
+        {
+          "id": "2015-08-01-292",
+          "artist": "Billy Strings",
+          "date": "2015-08-01",
+          "venue": "Pendarvis Farm",
+          "city": "Pickathon Music Festival",
+          "state": "Happy Valley",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-01"
+        }
+      ]
+    },
+    "2015-08-02-293": {
+      "id": "2015-08-02-293",
+      "artist": "Billy Strings",
+      "date": "2015-08-02",
+      "venue": "The Spotlight",
+      "city": "Seattle",
+      "state": "WA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-02",
+      "groupKey": "2015-08-02::the spotlight",
+      "displayVenue": "The Spotlight",
+      "parts": [
+        {
+          "id": "2015-08-02-293",
+          "artist": "Billy Strings",
+          "date": "2015-08-02",
+          "venue": "The Spotlight",
+          "city": "Seattle",
+          "state": "WA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-02"
+        }
+      ]
+    },
+    "2015-08-07-294": {
+      "id": "2015-08-07-294",
+      "artist": "Billy Strings",
+      "date": "2015-08-07",
+      "venue": "Tucker's of Northport",
+      "city": "Northport",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-07",
+      "groupKey": "2015-08-07::tucker's of northport",
+      "displayVenue": "Tucker's of Northport",
+      "parts": [
+        {
+          "id": "2015-08-07-294",
+          "artist": "Billy Strings",
+          "date": "2015-08-07",
+          "venue": "Tucker's of Northport",
+          "city": "Northport",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-07"
+        }
+      ]
+    },
+    "2015-08-11-295": {
+      "id": "2015-08-11-295",
+      "artist": "Billy Strings",
+      "date": "2015-08-11",
+      "venue": "Frederick Meijer Gardens",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-11",
+      "groupKey": "2015-08-11::frederick meijer gardens",
+      "displayVenue": "Frederick Meijer Gardens",
+      "parts": [
+        {
+          "id": "2015-08-11-295",
+          "artist": "Billy Strings",
+          "date": "2015-08-11",
+          "venue": "Frederick Meijer Gardens",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-11"
+        }
+      ]
+    },
+    "2015-08-12-296": {
+      "id": "2015-08-12-296",
+      "artist": "Billy Strings",
+      "date": "2015-08-12",
+      "venue": "The Leelandau School",
+      "city": "Glen Arbor",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-12",
+      "groupKey": "2015-08-12::the leelandau school",
+      "displayVenue": "The Leelandau School",
+      "parts": [
+        {
+          "id": "2015-08-12-296",
+          "artist": "Billy Strings",
+          "date": "2015-08-12",
+          "venue": "The Leelandau School",
+          "city": "Glen Arbor",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-12"
+        }
+      ]
+    },
+    "2015-08-13-297": {
+      "id": "2015-08-13-297",
+      "artist": "Billy Strings",
+      "date": "2015-08-13",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-13",
+      "groupKey": "2015-08-13::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-08-13-297",
+          "artist": "Billy Strings",
+          "date": "2015-08-13",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-13"
+        }
+      ]
+    },
+    "2015-08-14-298": {
+      "id": "2015-08-14-298",
+      "artist": "Billy Strings",
+      "date": "2015-08-14",
+      "venue": "Ed White Field",
+      "city": "Petoskey",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-14",
+      "groupKey": "2015-08-14::ed white field",
+      "displayVenue": "Ed White Field",
+      "parts": [
+        {
+          "id": "2015-08-14-298",
+          "artist": "Billy Strings",
+          "date": "2015-08-14",
+          "venue": "Ed White Field",
+          "city": "Petoskey",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-14"
+        }
+      ]
+    },
+    "2015-08-15-299": {
+      "id": "2015-08-15-299",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-08-15",
+      "venue": "Hoxeyville Festival Grounds",
+      "city": "Hoxeyville Music Festival",
+      "state": "Wellston",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/lnGbbb8oCZU",
+      "sourceType": "youtube",
+      "eventType": "festival",
+      "relistenDateSlug": "2015-08-15",
+      "groupKey": "2015-08-15::hoxeyville festival grounds",
+      "displayVenue": "Hoxeyville Festival Grounds",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/lnGbbb8oCZU"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-08-15-299",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-08-15",
+          "venue": "Hoxeyville Festival Grounds",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/lnGbbb8oCZU",
+          "sourceType": "youtube",
+          "eventType": "festival",
+          "relistenDateSlug": "2015-08-15"
+        }
+      ]
+    },
+    "2015-08-16-300": {
+      "id": "2015-08-16-300",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2015-08-16",
+      "venue": "Hoxeyville Festival Grounds",
+      "city": "Hoxeyville Music Festival",
+      "state": "Wellston",
+      "year": 2015,
+      "eventType": "festival",
+      "relistenDateSlug": "2015-08-16",
+      "groupKey": "2015-08-16::hoxeyville festival grounds",
+      "displayVenue": "Hoxeyville Festival Grounds",
+      "parts": [
+        {
+          "id": "2015-08-16-300",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2015-08-16",
+          "venue": "Hoxeyville Festival Grounds",
+          "city": "Hoxeyville Music Festival",
+          "state": "Wellston",
+          "year": 2015,
+          "eventType": "festival",
+          "relistenDateSlug": "2015-08-16"
+        }
+      ]
+    },
+    "2015-08-18-301": {
+      "id": "2015-08-18-301",
+      "artist": "Billy Strings",
+      "date": "2015-08-18",
+      "venue": "Beaver Island Community Center",
+      "city": "Beaver Island",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-18",
+      "groupKey": "2015-08-18::beaver island community center",
+      "displayVenue": "Beaver Island Community Center",
+      "parts": [
+        {
+          "id": "2015-08-18-301",
+          "artist": "Billy Strings",
+          "date": "2015-08-18",
+          "venue": "Beaver Island Community Center",
+          "city": "Beaver Island",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-18"
+        }
+      ]
+    },
+    "2015-08-19-302": {
+      "id": "2015-08-19-302",
+      "artist": "Billy Strings",
+      "date": "2015-08-19",
+      "venue": "Fountain Point",
+      "city": "Lake Leelanau",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-19",
+      "groupKey": "2015-08-19::fountain point",
+      "displayVenue": "Fountain Point",
+      "parts": [
+        {
+          "id": "2015-08-19-302",
+          "artist": "Billy Strings",
+          "date": "2015-08-19",
+          "venue": "Fountain Point",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-19"
+        }
+      ]
+    },
+    "2015-08-20-303": {
+      "id": "2015-08-20-303",
+      "artist": "Billy Strings",
+      "date": "2015-08-20",
+      "venue": "Ludington State Park",
+      "city": "Ludington",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-20",
+      "groupKey": "2015-08-20::ludington state park",
+      "displayVenue": "Ludington State Park",
+      "parts": [
+        {
+          "id": "2015-08-20-303",
+          "artist": "Billy Strings",
+          "date": "2015-08-20",
+          "venue": "Ludington State Park",
+          "city": "Ludington",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-20"
+        }
+      ]
+    },
+    "2015-08-21-304": {
+      "id": "2015-08-21-304",
+      "artist": "Billy Strings",
+      "date": "2015-08-21",
+      "venue": "Grand Traverse Commons",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-21",
+      "groupKey": "2015-08-21::grand traverse commons",
+      "displayVenue": "Grand Traverse Commons",
+      "parts": [
+        {
+          "id": "2015-08-21-304",
+          "artist": "Billy Strings",
+          "date": "2015-08-21",
+          "venue": "Grand Traverse Commons",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-21"
+        }
+      ]
+    },
+    "2015-08-22-305": {
+      "id": "2015-08-22-305",
+      "artist": "Billy Strings",
+      "date": "2015-08-22",
+      "venue": "Almira Township Park",
+      "city": "Lake Ann",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-22",
+      "groupKey": "2015-08-22::almira township park",
+      "displayVenue": "Almira Township Park",
+      "parts": [
+        {
+          "id": "2015-08-22-305",
+          "artist": "Billy Strings",
+          "date": "2015-08-22",
+          "venue": "Almira Township Park",
+          "city": "Lake Ann",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-22"
+        }
+      ]
+    },
+    "2015-08-27-306": {
+      "id": "2015-08-27-306",
+      "artist": "Billy Strings",
+      "date": "2015-08-27",
+      "venue": "Full Moon House Concerts",
+      "city": "Iron Mountain",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-27",
+      "groupKey": "2015-08-27::full moon house concerts",
+      "displayVenue": "Full Moon House Concerts",
+      "parts": [
+        {
+          "id": "2015-08-27-306",
+          "artist": "Billy Strings",
+          "date": "2015-08-27",
+          "venue": "Full Moon House Concerts",
+          "city": "Iron Mountain",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-27"
+        }
+      ]
+    },
+    "2015-08-28-307": {
+      "id": "2015-08-28-307",
+      "artist": "Billy Strings",
+      "date": "2015-08-28",
+      "venue": "Porcupine Mountains Wilderness State Park",
+      "city": "Porcupine Mountains Music Festival",
+      "state": "Ontonagon",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-28",
+      "groupKey": "2015-08-28::porcupine mountains wilderness state park",
+      "displayVenue": "Porcupine Mountains Wilderness State Park",
+      "parts": [
+        {
+          "id": "2015-08-28-307",
+          "artist": "Billy Strings",
+          "date": "2015-08-28",
+          "venue": "Porcupine Mountains Wilderness State Park",
+          "city": "Porcupine Mountains Music Festival",
+          "state": "Ontonagon",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-28"
+        }
+      ]
+    },
+    "2015-08-29-308": {
+      "id": "2015-08-29-308",
+      "artist": "Billy Strings",
+      "date": "2015-08-29",
+      "venue": "Porcupine Mountains Wilderness State Park",
+      "city": "Porcupine Mountains Music Festival",
+      "state": "Ontonagon",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-08-29",
+      "groupKey": "2015-08-29::porcupine mountains wilderness state park",
+      "displayVenue": "Porcupine Mountains Wilderness State Park",
+      "parts": [
+        {
+          "id": "2015-08-29-308",
+          "artist": "Billy Strings",
+          "date": "2015-08-29",
+          "venue": "Porcupine Mountains Wilderness State Park",
+          "city": "Porcupine Mountains Music Festival",
+          "state": "Ontonagon",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-08-29"
+        }
+      ]
+    },
+    "2015-09-17-309": {
+      "id": "2015-09-17-309",
+      "artist": "Billy Strings",
+      "date": "2015-09-17",
+      "venue": "Parkway",
+      "city": "Gatlinburg",
+      "state": "TN",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-17",
+      "groupKey": "2015-09-17::parkway",
+      "displayVenue": "Parkway",
+      "parts": [
+        {
+          "id": "2015-09-17-309",
+          "artist": "Billy Strings",
+          "date": "2015-09-17",
+          "venue": "Parkway",
+          "city": "Gatlinburg",
+          "state": "TN",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-17"
+        }
+      ]
+    },
+    "2015-09-18-310": {
+      "id": "2015-09-18-310",
+      "artist": "Billy Strings",
+      "date": "2015-09-18",
+      "venue": "Bristol Rhythm & Roots Festival - Moore Stage",
+      "city": "Bristol",
+      "state": "VA",
+      "year": 2015,
+      "eventType": "festival",
+      "relistenDateSlug": "2015-09-18",
+      "groupKey": "2015-09-18::bristol rhythm & roots festival - moore stage",
+      "displayVenue": "Bristol Rhythm & Roots Festival - Moore Stage",
+      "parts": [
+        {
+          "id": "2015-09-18-310",
+          "artist": "Billy Strings",
+          "date": "2015-09-18",
+          "venue": "Bristol Rhythm & Roots Festival - Moore Stage",
+          "city": "Bristol",
+          "state": "VA",
+          "year": 2015,
+          "eventType": "festival",
+          "relistenDateSlug": "2015-09-18"
+        }
+      ]
+    },
+    "2015-09-19-311": {
+      "id": "2015-09-19-311",
+      "artist": "Billy Strings",
+      "date": "2015-09-19",
+      "venue": "Bristol Rhythm & Roots Festival - Mural Stage",
+      "city": "Bristol",
+      "state": "VA",
+      "year": 2015,
+      "eventType": "festival",
+      "relistenDateSlug": "2015-09-19",
+      "groupKey": "2015-09-19::bristol rhythm & roots festival - mural stage",
+      "displayVenue": "Bristol Rhythm & Roots Festival - Mural Stage",
+      "parts": [
+        {
+          "id": "2015-09-19-311",
+          "artist": "Billy Strings",
+          "date": "2015-09-19",
+          "venue": "Bristol Rhythm & Roots Festival - Mural Stage",
+          "city": "Bristol",
+          "state": "VA",
+          "year": 2015,
+          "eventType": "festival",
+          "relistenDateSlug": "2015-09-19"
+        }
+      ]
+    },
+    "2015-09-19-312": {
+      "id": "2015-09-19-312",
+      "artist": "Billy Strings",
+      "date": "2015-09-19",
+      "venue": "Bristol Rhythm & Roots Festival - State Stage",
+      "city": "Bristol",
+      "state": "VA",
+      "year": 2015,
+      "eventType": "festival",
+      "relistenDateSlug": "2015-09-19",
+      "groupKey": "2015-09-19::bristol rhythm & roots festival - state stage",
+      "displayVenue": "Bristol Rhythm & Roots Festival - State Stage",
+      "parts": [
+        {
+          "id": "2015-09-19-312",
+          "artist": "Billy Strings",
+          "date": "2015-09-19",
+          "venue": "Bristol Rhythm & Roots Festival - State Stage",
+          "city": "Bristol",
+          "state": "VA",
+          "year": 2015,
+          "eventType": "festival",
+          "relistenDateSlug": "2015-09-19"
+        }
+      ]
+    },
+    "2015-09-20-313": {
+      "id": "2015-09-20-313",
+      "artist": "Billy Strings",
+      "date": "2015-09-20",
+      "venue": "Coastal Credit Union Midtown Park",
+      "city": "Raleigh",
+      "state": "NC",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-20",
+      "groupKey": "2015-09-20::coastal credit union midtown park",
+      "displayVenue": "Coastal Credit Union Midtown Park",
+      "parts": [
+        {
+          "id": "2015-09-20-313",
+          "artist": "Billy Strings",
+          "date": "2015-09-20",
+          "venue": "Coastal Credit Union Midtown Park",
+          "city": "Raleigh",
+          "state": "NC",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-20"
+        }
+      ]
+    },
+    "2015-09-23-314": {
+      "id": "2015-09-23-314",
+      "artist": "Billy Strings",
+      "date": "2015-09-23",
+      "venue": "The Nick",
+      "city": "Birmingham",
+      "state": "AL",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-23",
+      "groupKey": "2015-09-23::the nick",
+      "displayVenue": "The Nick",
+      "parts": [
+        {
+          "id": "2015-09-23-314",
+          "artist": "Billy Strings",
+          "date": "2015-09-23",
+          "venue": "The Nick",
+          "city": "Birmingham",
+          "state": "AL",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-23"
+        }
+      ]
+    },
+    "2015-09-24-315": {
+      "id": "2015-09-24-315",
+      "artist": "Billy Strings",
+      "date": "2015-09-24",
+      "venue": "Varsity Theatre",
+      "city": "Baton Rouge",
+      "state": "LA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-24",
+      "groupKey": "2015-09-24::varsity theatre",
+      "displayVenue": "Varsity Theatre",
+      "parts": [
+        {
+          "id": "2015-09-24-315",
+          "artist": "Billy Strings",
+          "date": "2015-09-24",
+          "venue": "Varsity Theatre",
+          "city": "Baton Rouge",
+          "state": "LA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-24"
+        }
+      ]
+    },
+    "2015-09-25-316": {
+      "id": "2015-09-25-316",
+      "artist": "Billy Strings",
+      "date": "2015-09-25",
+      "venue": "Robin Bledsoe Park",
+      "city": "Leander",
+      "state": "TX",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-25",
+      "groupKey": "2015-09-25::robin bledsoe park",
+      "displayVenue": "Robin Bledsoe Park",
+      "parts": [
+        {
+          "id": "2015-09-25-316",
+          "artist": "Billy Strings",
+          "date": "2015-09-25",
+          "venue": "Robin Bledsoe Park",
+          "city": "Leander",
+          "state": "TX",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-25"
+        }
+      ]
+    },
+    "2015-09-27-317": {
+      "id": "2015-09-27-317",
+      "artist": "Billy Strings",
+      "date": "2015-09-27",
+      "venue": "Lafayette's Music Room",
+      "city": "Memphis",
+      "state": "TN",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-27",
+      "groupKey": "2015-09-27::lafayette's music room",
+      "displayVenue": "Lafayette's Music Room",
+      "parts": [
+        {
+          "id": "2015-09-27-317",
+          "artist": "Billy Strings",
+          "date": "2015-09-27",
+          "venue": "Lafayette's Music Room",
+          "city": "Memphis",
+          "state": "TN",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-27"
+        }
+      ]
+    },
+    "2015-09-29-318": {
+      "id": "2015-09-29-318",
+      "artist": "Billy Strings",
+      "date": "2015-09-29",
+      "venue": "Lincoln Theatre",
+      "city": "Raleigh",
+      "state": "NC",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-09-29",
+      "groupKey": "2015-09-29::lincoln theatre",
+      "displayVenue": "Lincoln Theatre",
+      "parts": [
+        {
+          "id": "2015-09-29-318",
+          "artist": "Billy Strings",
+          "date": "2015-09-29",
+          "venue": "Lincoln Theatre",
+          "city": "Raleigh",
+          "state": "NC",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-09-29"
+        }
+      ]
+    },
+    "2015-10-01-319": {
+      "id": "2015-10-01-319",
+      "artist": "Billy Strings",
+      "date": "2015-10-01",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-01",
+      "groupKey": "2015-10-01::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2015-10-01-319",
+          "artist": "Billy Strings",
+          "date": "2015-10-01",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-01"
+        }
+      ]
+    },
+    "2015-10-02-320": {
+      "id": "2015-10-02-320",
+      "artist": "Billy Strings",
+      "date": "2015-10-02",
+      "venue": "Skunk Farm",
+      "city": "Albino Skunk Music Festival",
+      "state": "Greer",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-02",
+      "groupKey": "2015-10-02::skunk farm",
+      "displayVenue": "Skunk Farm",
+      "parts": [
+        {
+          "id": "2015-10-02-320",
+          "artist": "Billy Strings",
+          "date": "2015-10-02",
+          "venue": "Skunk Farm",
+          "city": "Albino Skunk Music Festival",
+          "state": "Greer",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-02"
+        }
+      ]
+    },
+    "2015-10-03-321": {
+      "id": "2015-10-03-321",
+      "artist": "Billy Strings",
+      "date": "2015-10-03",
+      "venue": "City Plaza",
+      "city": "Raleigh",
+      "state": "NC",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-03",
+      "groupKey": "2015-10-03::city plaza",
+      "displayVenue": "City Plaza",
+      "parts": [
+        {
+          "id": "2015-10-03-321",
+          "artist": "Billy Strings",
+          "date": "2015-10-03",
+          "venue": "City Plaza",
+          "city": "Raleigh",
+          "state": "NC",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-03"
+        }
+      ]
+    },
+    "2015-10-07-322": {
+      "id": "2015-10-07-322",
+      "artist": "Billy Strings",
+      "date": "2015-10-07",
+      "venue": "SpeakEZ Lounge",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-07",
+      "groupKey": "2015-10-07::speakez lounge",
+      "displayVenue": "SpeakEZ Lounge",
+      "parts": [
+        {
+          "id": "2015-10-07-322",
+          "artist": "Billy Strings",
+          "date": "2015-10-07",
+          "venue": "SpeakEZ Lounge",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-07"
+        }
+      ]
+    },
+    "2015-10-08-323": {
+      "id": "2015-10-08-323",
+      "artist": "Billy Strings",
+      "date": "2015-10-08",
+      "venue": "Sixth Street Park",
+      "city": "Grand Rapids",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-08",
+      "groupKey": "2015-10-08::sixth street park",
+      "displayVenue": "Sixth Street Park",
+      "parts": [
+        {
+          "id": "2015-10-08-323",
+          "artist": "Billy Strings",
+          "date": "2015-10-08",
+          "venue": "Sixth Street Park",
+          "city": "Grand Rapids",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-08"
+        }
+      ]
+    },
+    "2015-10-09-324": {
+      "id": "2015-10-09-324",
+      "artist": "Billy Strings",
+      "date": "2015-10-09",
+      "venue": "Park Theatre",
+      "city": "Holland",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-09",
+      "groupKey": "2015-10-09::park theatre",
+      "displayVenue": "Park Theatre",
+      "parts": [
+        {
+          "id": "2015-10-09-324",
+          "artist": "Billy Strings",
+          "date": "2015-10-09",
+          "venue": "Park Theatre",
+          "city": "Holland",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-09"
+        }
+      ]
+    },
+    "2015-10-10-325": {
+      "id": "2015-10-10-325",
+      "artist": "Billy Strings",
+      "date": "2015-10-10",
+      "venue": "Traverse City",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-10",
+      "groupKey": "2015-10-10::traverse city",
+      "displayVenue": "Traverse City",
+      "parts": [
+        {
+          "id": "2015-10-10-325",
+          "artist": "Billy Strings",
+          "date": "2015-10-10",
+          "venue": "Traverse City",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-10"
+        }
+      ]
+    },
+    "2015-10-17-326": {
+      "id": "2015-10-17-326",
+      "artist": "Billy Strings",
+      "date": "2015-10-17",
+      "venue": "Caramoor Center for Music and Arts",
+      "city": "Katonah",
+      "state": "NY",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-17",
+      "groupKey": "2015-10-17::caramoor center for music and arts",
+      "displayVenue": "Caramoor Center for Music and Arts",
+      "parts": [
+        {
+          "id": "2015-10-17-326",
+          "artist": "Billy Strings",
+          "date": "2015-10-17",
+          "venue": "Caramoor Center for Music and Arts",
+          "city": "Katonah",
+          "state": "NY",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-17"
+        }
+      ]
+    },
+    "2015-10-22-327": {
+      "id": "2015-10-22-327",
+      "artist": "Billy Strings",
+      "date": "2015-10-22",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-22",
+      "groupKey": "2015-10-22::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-10-22-327",
+          "artist": "Billy Strings",
+          "date": "2015-10-22",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-22"
+        }
+      ]
+    },
+    "2015-10-23-328": {
+      "id": "2015-10-23-328",
+      "artist": "Billy Strings",
+      "date": "2015-10-23",
+      "venue": "Central United Methodist Church",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-23",
+      "groupKey": "2015-10-23::central united methodist church",
+      "displayVenue": "Central United Methodist Church",
+      "parts": [
+        {
+          "id": "2015-10-23-328",
+          "artist": "Billy Strings",
+          "date": "2015-10-23",
+          "venue": "Central United Methodist Church",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-23"
+        }
+      ]
+    },
+    "2015-10-30-329": {
+      "id": "2015-10-30-329",
+      "artist": "Billy Strings",
+      "date": "2015-10-30",
+      "venue": "Bell's Eccentric Cafe Back Room",
+      "city": "Kalmazoo",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-30",
+      "groupKey": "2015-10-30::bell's eccentric cafe back room",
+      "displayVenue": "Bell's Eccentric Cafe Back Room",
+      "parts": [
+        {
+          "id": "2015-10-30-329",
+          "artist": "Billy Strings",
+          "date": "2015-10-30",
+          "venue": "Bell's Eccentric Cafe Back Room",
+          "city": "Kalmazoo",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-30"
+        }
+      ]
+    },
+    "2015-10-31-330": {
+      "id": "2015-10-31-330",
+      "artist": "Billy Strings",
+      "date": "2015-10-31",
+      "venue": "Space",
+      "city": "Evanston",
+      "state": "IL",
+      "year": 2015,
+      "videoUrl": "https://drive.google.com/file/d/1DzEhAuXRgRWeiaRkuF1T0nD7sAo8v80C/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-10-31",
+      "groupKey": "2015-10-31::space",
+      "displayVenue": "Space",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "7-Part Performance",
+          "parts": [
+            {
+              "id": "2015-10-31-330",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1DzEhAuXRgRWeiaRkuF1T0nD7sAo8v80C/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2015-10-31-330-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/DP2UV6i_Ov4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-10-31-330-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/JR828xpB8KY",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-10-31-330-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/UOUiVQAXdNs",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-10-31-330-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/pBKcilO7cyc",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-10-31-330-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/t5_vpp2-Sfs",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-10-31-330-part-6",
+              "label": "Part 7",
+              "url": "https://www.youtube.com/embed/ym8cY5gd74E",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-10-31-330",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://drive.google.com/file/d/1DzEhAuXRgRWeiaRkuF1T0nD7sAo8v80C/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        },
+        {
+          "id": "2015-10-31-330-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space (Part 2)",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/DP2UV6i_Ov4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        },
+        {
+          "id": "2015-10-31-330-part-2",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space (Part 3)",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/JR828xpB8KY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        },
+        {
+          "id": "2015-10-31-330-part-3",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space (Part 4)",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/UOUiVQAXdNs",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        },
+        {
+          "id": "2015-10-31-330-part-4",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space (Part 5)",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/pBKcilO7cyc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        },
+        {
+          "id": "2015-10-31-330-part-5",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space (Part 6)",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/t5_vpp2-Sfs",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        },
+        {
+          "id": "2015-10-31-330-part-6",
+          "artist": "Billy Strings",
+          "date": "2015-10-31",
+          "venue": "Space (Part 7)",
+          "city": "Evanston",
+          "state": "IL",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/ym8cY5gd74E",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-10-31"
+        }
+      ]
+    },
+    "2015-11-01-331": {
+      "id": "2015-11-01-331",
+      "artist": "Billy Strings",
+      "date": "2015-11-01",
+      "venue": "Reid Holt Memorial Chapel - Lake Forest College",
+      "city": "Lake Forest",
+      "state": "IL",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-01",
+      "groupKey": "2015-11-01::reid holt memorial chapel - lake forest college",
+      "displayVenue": "Reid Holt Memorial Chapel - Lake Forest College",
+      "parts": [
+        {
+          "id": "2015-11-01-331",
+          "artist": "Billy Strings",
+          "date": "2015-11-01",
+          "venue": "Reid Holt Memorial Chapel - Lake Forest College",
+          "city": "Lake Forest",
+          "state": "IL",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-01"
+        }
+      ]
+    },
+    "2015-11-05-332": {
+      "id": "2015-11-05-332",
+      "artist": "Billy Strings",
+      "date": "2015-11-05",
+      "venue": "Wonder Ballroom",
+      "city": "Portland",
+      "state": "OR",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/45eqAfT4vT0",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-05",
+      "groupKey": "2015-11-05::wonder ballroom",
+      "displayVenue": "Wonder Ballroom",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "9-Part Performance",
+          "parts": [
+            {
+              "id": "2015-11-05-332",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/45eqAfT4vT0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/DPo5_LfMN-4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/DryjzXB56y4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/WS4N6YwfGdE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/amDWJCY51tE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/ckgkFuoyxWE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-6",
+              "label": "Part 7",
+              "url": "https://www.youtube.com/embed/oJEhrXZv00c",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-7",
+              "label": "Part 8",
+              "url": "https://www.youtube.com/embed/v1J4e-x9r5s",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-05-332-part-8",
+              "label": "Part 9",
+              "url": "https://www.youtube.com/embed/yuKenBxJ3ag",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-11-05-332",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/45eqAfT4vT0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 2)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/DPo5_LfMN-4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-2",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 3)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/DryjzXB56y4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-3",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 4)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/WS4N6YwfGdE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-4",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 5)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/amDWJCY51tE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-5",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 6)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/ckgkFuoyxWE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-6",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 7)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/oJEhrXZv00c",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-7",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 8)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/v1J4e-x9r5s",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        },
+        {
+          "id": "2015-11-05-332-part-8",
+          "artist": "Billy Strings",
+          "date": "2015-11-05",
+          "venue": "Wonder Ballroom (Part 9)",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/yuKenBxJ3ag",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-05"
+        }
+      ]
+    },
+    "2015-11-06-333": {
+      "id": "2015-11-06-333",
+      "artist": "Billy Strings",
+      "date": "2015-11-06",
+      "venue": "Tsunami Books",
+      "city": "Eugene",
+      "state": "OR",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/0kvNDCx0QSE",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-06",
+      "groupKey": "2015-11-06::tsunami books",
+      "displayVenue": "Tsunami Books",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "4-Part Performance",
+          "parts": [
+            {
+              "id": "2015-11-06-333",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/0kvNDCx0QSE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-06-333-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/2aPakoUubjE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-06-333-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/PVwWNkdkwV0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-11-06-333-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/dLDDDHp304U",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-11-06-333",
+          "artist": "Billy Strings",
+          "date": "2015-11-06",
+          "venue": "Tsunami Books",
+          "city": "Eugene",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/0kvNDCx0QSE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-06"
+        },
+        {
+          "id": "2015-11-06-333-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-11-06",
+          "venue": "Tsunami Books (Part 2)",
+          "city": "Eugene",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/2aPakoUubjE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-06"
+        },
+        {
+          "id": "2015-11-06-333-part-2",
+          "artist": "Billy Strings",
+          "date": "2015-11-06",
+          "venue": "Tsunami Books (Part 3)",
+          "city": "Eugene",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/PVwWNkdkwV0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-06"
+        },
+        {
+          "id": "2015-11-06-333-part-3",
+          "artist": "Billy Strings",
+          "date": "2015-11-06",
+          "venue": "Tsunami Books (Part 4)",
+          "city": "Eugene",
+          "state": "OR",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/dLDDDHp304U",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-06"
+        }
+      ]
+    },
+    "2015-11-19-extra": {
+      "id": "2015-11-19-extra",
+      "artist": "Billy Strings",
+      "date": "2015-11-19",
+      "venue": "Ogden Theatre",
+      "city": "Denver",
+      "state": "CO",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/V41R6nTPOXg",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-19",
+      "groupKey": "2015-11-19::ogden theatre",
+      "displayVenue": "Ogden Theatre",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/V41R6nTPOXg"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-11-19-extra",
+          "artist": "Billy Strings",
+          "date": "2015-11-19",
+          "venue": "Ogden Theatre",
+          "city": "Denver",
+          "state": "CO",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/V41R6nTPOXg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-19"
+        }
+      ]
+    },
+    "2015-11-21-334": {
+      "id": "2015-11-21-334",
+      "artist": "Billy Strings",
+      "date": "2015-11-21",
+      "venue": "Hotel Cafe",
+      "city": "Los Angeles",
+      "state": "CA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-21",
+      "groupKey": "2015-11-21::hotel cafe",
+      "displayVenue": "Hotel Cafe",
+      "parts": [
+        {
+          "id": "2015-11-21-334",
+          "artist": "Billy Strings",
+          "date": "2015-11-21",
+          "venue": "Hotel Cafe",
+          "city": "Los Angeles",
+          "state": "CA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-21"
+        }
+      ]
+    },
+    "2015-11-25-335": {
+      "id": "2015-11-25-335",
+      "artist": "Billy Strings",
+      "date": "2015-11-25",
+      "venue": "InsideOut Gallery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-25",
+      "groupKey": "2015-11-25::insideout gallery",
+      "displayVenue": "InsideOut Gallery",
+      "parts": [
+        {
+          "id": "2015-11-25-335",
+          "artist": "Billy Strings",
+          "date": "2015-11-25",
+          "venue": "InsideOut Gallery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-25"
+        }
+      ]
+    },
+    "2015-11-28-336": {
+      "id": "2015-11-28-336",
+      "artist": "Billy Strings",
+      "date": "2015-11-28",
+      "venue": "Kalamazoo State Theater",
+      "city": "Kalamazoo",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-11-28",
+      "groupKey": "2015-11-28::kalamazoo state theater",
+      "displayVenue": "Kalamazoo State Theater",
+      "parts": [
+        {
+          "id": "2015-11-28-336",
+          "artist": "Billy Strings",
+          "date": "2015-11-28",
+          "venue": "Kalamazoo State Theater",
+          "city": "Kalamazoo",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-11-28"
+        }
+      ]
+    },
+    "2015-12-04-337": {
+      "id": "2015-12-04-337",
+      "artist": "Billy Strings",
+      "date": "2015-12-04",
+      "venue": "Seven Steps Up Live Music & Event Venue",
+      "city": "Spring Lake",
+      "state": "MI",
+      "year": 2015,
+      "videoUrl": "https://www.youtube.com/embed/-XRVpqJFMiI",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-04",
+      "groupKey": "2015-12-04::seven steps up live music & event venue",
+      "displayVenue": "Seven Steps Up Live Music & Event Venue",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2015-12-04-337",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/-XRVpqJFMiI",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2015-12-04-337-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/fziV5y-e5Qw",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-12-04-337",
+          "artist": "Billy Strings",
+          "date": "2015-12-04",
+          "venue": "Seven Steps Up Live Music & Event Venue",
+          "city": "Spring Lake",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/-XRVpqJFMiI",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-04"
+        },
+        {
+          "id": "2015-12-04-337-part-1",
+          "artist": "Billy Strings",
+          "date": "2015-12-04",
+          "venue": "Seven Steps Up Live Music & Event Venue (Part 2)",
+          "city": "Spring Lake",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://www.youtube.com/embed/fziV5y-e5Qw",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-04"
+        }
+      ]
+    },
+    "2015-12-05-338": {
+      "id": "2015-12-05-338",
+      "artist": "Billy Strings",
+      "date": "2015-12-05",
+      "venue": "Iowa Yacht Club",
+      "city": "Iowa City",
+      "state": "IA",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-05",
+      "groupKey": "2015-12-05::iowa yacht club",
+      "displayVenue": "Iowa Yacht Club",
+      "parts": [
+        {
+          "id": "2015-12-05-338",
+          "artist": "Billy Strings",
+          "date": "2015-12-05",
+          "venue": "Iowa Yacht Club",
+          "city": "Iowa City",
+          "state": "IA",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-05"
+        }
+      ]
+    },
+    "2015-12-06-339": {
+      "id": "2015-12-06-339",
+      "artist": "Billy Strings",
+      "date": "2015-12-06",
+      "venue": "Icehouse",
+      "city": "Minneapolis",
+      "state": "MN",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-06",
+      "groupKey": "2015-12-06::icehouse",
+      "displayVenue": "Icehouse",
+      "parts": [
+        {
+          "id": "2015-12-06-339",
+          "artist": "Billy Strings",
+          "date": "2015-12-06",
+          "venue": "Icehouse",
+          "city": "Minneapolis",
+          "state": "MN",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-06"
+        }
+      ]
+    },
+    "2015-12-18-340": {
+      "id": "2015-12-18-340",
+      "artist": "Billy Strings",
+      "date": "2015-12-18",
+      "venue": "The Ark",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "year": 2015,
+      "videoUrl": "https://drive.google.com/file/d/1-mkeGTHmzOvqHNK70ylH8Y3MJv7w9-9M/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-18",
+      "groupKey": "2015-12-18::the ark",
+      "displayVenue": "The Ark",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "Full Show",
+          "url": "https://drive.google.com/file/d/1-mkeGTHmzOvqHNK70ylH8Y3MJv7w9-9M/preview"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2015-12-18-340",
+          "artist": "Billy Strings",
+          "date": "2015-12-18",
+          "venue": "The Ark",
+          "city": "Ann Arbor",
+          "state": "MI",
+          "year": 2015,
+          "videoUrl": "https://drive.google.com/file/d/1-mkeGTHmzOvqHNK70ylH8Y3MJv7w9-9M/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-18"
+        }
+      ]
+    },
+    "2015-12-26-341": {
+      "id": "2015-12-26-341",
+      "artist": "Billy Strings",
+      "date": "2015-12-26",
+      "venue": "Freshwater Art Gallery & Concert Venue",
+      "city": "Boyne City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-26",
+      "groupKey": "2015-12-26::freshwater art gallery & concert venue",
+      "displayVenue": "Freshwater Art Gallery & Concert Venue",
+      "parts": [
+        {
+          "id": "2015-12-26-341",
+          "artist": "Billy Strings",
+          "date": "2015-12-26",
+          "venue": "Freshwater Art Gallery & Concert Venue",
+          "city": "Boyne City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-26"
+        }
+      ]
+    },
+    "2015-12-31-342": {
+      "id": "2015-12-31-342",
+      "artist": "Billy Strings",
+      "date": "2015-12-31",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-31",
+      "groupKey": "2015-12-31::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2015-12-31-342",
+          "artist": "Billy Strings",
+          "date": "2015-12-31",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-31"
+        }
+      ]
+    },
+    "2015-12-31-343": {
+      "id": "2015-12-31-343",
+      "artist": "Billy Strings",
+      "date": "2015-12-31",
+      "venue": "Grand Armory Brewing Company",
+      "city": "Grand Haven",
+      "state": "MI",
+      "year": 2015,
+      "eventType": "full_show",
+      "relistenDateSlug": "2015-12-31",
+      "groupKey": "2015-12-31::grand armory brewing company",
+      "displayVenue": "Grand Armory Brewing Company",
+      "parts": [
+        {
+          "id": "2015-12-31-343",
+          "artist": "Billy Strings",
+          "date": "2015-12-31",
+          "venue": "Grand Armory Brewing Company",
+          "city": "Grand Haven",
+          "state": "MI",
+          "year": 2015,
+          "eventType": "full_show",
+          "relistenDateSlug": "2015-12-31"
+        }
+      ]
+    }
+  }
+}

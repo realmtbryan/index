@@ -3,7 +3,9 @@ import assert from 'node:assert/strict';
 import { getVideoInfo, isDirectStreamUrl } from './video';
 import {
   buildSongIndex,
+  CollectionFilter,
   computeArchiveStats,
+  computeCollectionYearCounts,
   countHiddenArchiveMatches,
   filterAndSortGroupedShows,
   filterAndSortShows,
@@ -15,16 +17,27 @@ import {
   groupShowsByPerformance,
   isRecapOrPromo,
   parseSetlist,
+  parseShowIdFromLocation,
   pickRandomPlayableGroup,
   pickRandomPlayableShow,
 } from './shows';
 import {
   buildShowChapters,
+  computeCalibratedSetOffsets,
   formatTimestamp,
   getActiveChapterIndex,
   getChaptersForShow,
   parseCustomTimingsInput,
 } from './chapters';
+import { getNugsReleaseUrl } from '../data/nugsCatalog';
+import { applyOverridesToCatalog } from './dataLoader';
+import {
+  isAllowedFetchMetaUrl,
+  isAllowedGithubTarget,
+  isValidDriveFileId,
+} from './serverSecurity';
+import { parseYouTubeChaptersFromText } from '../../scripts/sync/youtube-chapters';
+import { parsePipeDelimitedReviews } from '../../scripts/sync/import-csv';
 import { detectDeviceProfile, parseModeFromQuery } from './device';
 import {
   loadAutoAdvanceParts,
@@ -176,7 +189,8 @@ test('getVideoInfo parses YouTube, Google Drive, HLS (.m3u8), and direct video/a
     'https://drive.google.com/file/d/1YK0r7P5eNNGeYZKDtDcfj9TiDA-iGzXm/preview'
   );
   assert.equal(drive?.source, 'drive');
-  assert.equal(drive?.supportsSeek, false);
+  assert.equal(drive?.supportsSeek, true);
+  assert.equal(drive?.streamProxyUrl, '/api/stream?id=1YK0r7P5eNNGeYZKDtDcfj9TiDA-iGzXm');
 
   const hls = getVideoInfo(
     'https://example.akamaized.net/nas5/bstr/260829.hls/bstr260829_hls_4200.m3u8?token=abc'
@@ -426,3 +440,179 @@ test('filterAndSortShows, stats, hidden archive count, random show, and storage 
   persistAutoAdvanceParts(false, mockStorage);
   assert.equal(loadAutoAdvanceParts(mockStorage), false);
 });
+
+test('Tour Years counts dynamically and accurately sum to the active collection total across ALL tabs', () => {
+  const groups = groupShowsByPerformance(SHOWS, false);
+  const saved = new Set<string>(['2023-03-07-1258', '2018-12-19-827']);
+  const recent = ['2023-03-07-1258', '2019-11-14-1000'];
+
+  const collections: CollectionFilter[] = [
+    'video',
+    'youtube',
+    'drive',
+    'setlist',
+    'all',
+    'none',
+    'saved',
+    'recent',
+  ];
+
+  for (const col of collections) {
+    const yc = computeCollectionYearCounts(groups, col, saved, recent);
+    const sumOfYears = Object.values(yc.byYear).reduce((a, b) => a + b, 0);
+    assert.equal(
+      sumOfYears,
+      yc.allYearsCount,
+      `Expected sum of year rows (${sumOfYears}) to equal All Years (${yc.allYearsCount}) for collection "${col}"`
+    );
+
+    const filtered = filterAndSortGroupedShows(groups, {
+      searchQuery: '',
+      selectedYear: 'All',
+      collection: col,
+      sortOrder: 'desc',
+      savedIds: saved,
+      recentIds: recent,
+    });
+    assert.equal(
+      yc.allYearsCount,
+      filtered.length,
+      `Expected All Years (${yc.allYearsCount}) to equal active grid length (${filtered.length}) for collection "${col}"`
+    );
+  }
+
+  // Verify Full Archive matches 1,412 and includes early 2012-2016 years accurately
+  const allCounts = computeCollectionYearCounts(groups, 'all', saved, recent);
+  assert.equal(allCounts.allYearsCount, groups.length);
+  assert.ok((allCounts.byYear[2014] ?? 0) > 0, 'Expected non-zero 2014 count in Full Archive');
+  assert.ok((allCounts.byYear[2015] ?? 0) > 0, 'Expected non-zero 2015 count in Full Archive');
+  assert.ok((allCounts.byYear[2016] ?? 0) > 0, 'Expected non-zero 2016 count in Full Archive');
+});
+
+test('Priority Timing Engine supports explicit chapters, per-set offsets, Live Calibration, and marks estimated fallback', () => {
+  const baseShow: Show = {
+    id: 'test-timing-1',
+    artist: 'Billy Strings',
+    date: '2024-01-01',
+    year: 2024,
+    venue: 'Test Hall',
+    city: 'Denver',
+    state: 'CO',
+    setlist: 'Opener | Jam | Set 2 Opener | Encore Song',
+    trackDurations: [200, 400, 300, 250],
+    trackSets: [1, 1, 2, 4],
+    timing: {
+      source: 'nugs_duration_sync',
+      setOffsetsSeconds: { set1: 10, set2: 120, encore: 180 },
+    },
+  };
+
+  const res = getChaptersForShow(baseShow, 0);
+  assert.equal(res.isExact, true);
+  assert.equal(res.timingSource, 'nugs_duration_sync');
+  assert.equal(res.chapters[0].startTime, 10); // Set 1 offset +10s
+  assert.equal(res.chapters[1].startTime, 210); // 10 + 200
+  assert.equal(res.chapters[2].startTime, 720); // 600 cumulative + 120 set2 offset
+  assert.equal(res.chapters[3].startTime, 1080); // 900 cumulative + 180 encore offset
+
+  // Live Calibration: pin Set 2 Opener to start at 750s (+30s shift for set2 only)
+  const cal = computeCalibratedSetOffsets(
+    res.chapters,
+    2,
+    750,
+    baseShow.timing!.setOffsetsSeconds!
+  );
+  assert.equal(cal.setKey, 'set2');
+  assert.equal(cal.deltaSeconds, 30);
+  assert.equal(cal.nextSetOffsets.set2, 150);
+  assert.equal(cal.nextSetOffsets.set1, 10); // Set 1 untouched!
+
+  // Explicit YouTube chapters take Priority 1
+  const ytShow: Show = {
+    ...baseShow,
+    trackDurations: undefined,
+    timing: {
+      source: 'verified_chapters',
+      explicitTimestamps: { 0: 0, 1: 245, 2: 810, 3: 1400 },
+    },
+  };
+  const ytRes = getChaptersForShow(ytShow, 0);
+  assert.equal(ytRes.isExact, true);
+  assert.equal(ytRes.timingSource, 'verified_chapters');
+  assert.equal(ytRes.chapters[1].startTime, 245);
+  assert.equal(ytRes.chapters[2].startTime, 810);
+
+  // Strict last resort: estimated_even_split clearly marked isExact: false
+  const estShow: Show = {
+    id: 'test-est-1',
+    artist: 'Billy Strings',
+    date: '2015-05-05',
+    year: 2015,
+    venue: 'Small Club',
+    city: 'Traverse City',
+    state: 'MI',
+    setlist: 'Song A | Song B | Song C | Song D',
+  };
+  const estRes = getChaptersForShow(estShow, 0, null, 1600);
+  assert.equal(estRes.isExact, false);
+  assert.equal(estRes.timingSource, 'estimated_even_split');
+});
+
+test('Permalinks, verified-only Nugs URLs, override merging, sync parsers, and security validators', () => {
+  // Legacy #show-* hash permalinks & ?show=* query permalinks
+  assert.equal(parseShowIdFromLocation('', '#show-2023-03-07-1258'), '2023-03-07-1258');
+  assert.equal(parseShowIdFromLocation('?show=2018-12-19-827', ''), '2018-12-19-827');
+  assert.equal(parseShowIdFromLocation('', ''), null);
+
+  // Zero dead Nugs search URLs
+  assert.equal(getNugsReleaseUrl('31782'), 'https://play.nugs.net/release/31782');
+  assert.equal(getNugsReleaseUrl(undefined), null);
+  assert.equal(getNugsReleaseUrl(''), null);
+
+  // Override merge priority preserves base shows and adds new shows
+  const merged = applyOverridesToCatalog(SAMPLE_SHOWS, {
+    '2018-12-19-827': {
+      id: '2018-12-19-827',
+      tour: 'Winter 2018 Club Run',
+      customPosterUrl: 'https://example.com/poster.jpg',
+    },
+    '2026-12-31-new': {
+      id: '2026-12-31-new',
+      isNew: true,
+      date: '2026-12-31',
+      venue: 'UNO Lakefront Arena',
+      city: 'New Orleans',
+      state: 'LA',
+    },
+  });
+  assert.equal(merged.length, SAMPLE_SHOWS.length + 1);
+  assert.equal(merged.find((s) => s.id === '2018-12-19-827')?.tour, 'Winter 2018 Club Run');
+  assert.equal(merged.find((s) => s.id === '2026-12-31-new')?.venue, 'UNO Lakefront Arena');
+
+  // Sync parsers: YouTube chapters & pipe-delimited CSV reviews
+  const ytChapters = parseYouTubeChaptersFromText(
+    '0:00 Intro\n01:24 Dust In A Baggie\n05:40 Turmoil & Tinfoil\n18:10 Encore'
+  );
+  assert.equal(ytChapters.length, 4);
+  assert.equal(ytChapters[1].startSeconds, 84);
+  assert.equal(ytChapters[2].title, 'Turmoil & Tinfoil');
+
+  const parsedReviews = parsePipeDelimitedReviews('Incredible energy! | Best Creek of the tour!');
+  assert.equal(parsedReviews.length, 2);
+  assert.equal(parsedReviews[1].text, 'Best Creek of the tour!');
+
+  // Server security validators
+  assert.equal(isValidDriveFileId('1YK0r7P5eNNGeYZKDtDcfj9TiDA-iGzXm'), true);
+  assert.equal(isValidDriveFileId('../etc/passwd'), false);
+  assert.equal(isValidDriveFileId('http://169.254.169.254/latest'), false);
+
+  assert.ok(isAllowedFetchMetaUrl('https://bmfsdb.com/setlist/abc'));
+  assert.ok(isAllowedFetchMetaUrl('https://www.youtube.com/watch?v=abc123'));
+  assert.equal(isAllowedFetchMetaUrl('http://127.0.0.1:3000/secret'), null);
+  assert.equal(isAllowedFetchMetaUrl('javascript:alert(1)'), null);
+
+  assert.equal(isAllowedGithubTarget('data/overrides.json', 'dev').ok, true);
+  assert.equal(isAllowedGithubTarget('data/overrides.json', 'main').ok, false);
+  assert.equal(isAllowedGithubTarget('src/App.tsx', 'dev').ok, false);
+});
+

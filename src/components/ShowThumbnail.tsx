@@ -1,7 +1,12 @@
 import { useEffect, useState } from 'react';
 import { HardDrive, Layers, ListMusic, Play, Radio, Youtube } from 'lucide-react';
 import { Show } from '../types';
-import { formatLocation, getBaseVenueName, parseSetlist } from '../utils/shows';
+import {
+  formatLocation,
+  getBaseVenueName,
+  getOrderedSongTitles,
+  getShowPosterUrl,
+} from '../utils/shows';
 import { getVideoInfo } from '../utils/video';
 
 interface ShowThumbnailProps {
@@ -81,15 +86,15 @@ export function ShowThumbnail({
   const info = getVideoInfo(show.directStreamUrl || show.videoUrl);
   const displayVenue = getBaseVenueName(show.venue);
   const location = formatLocation(show);
-  const songs = parseSetlist(show.setlist);
+  const songs = getOrderedSongTitles(show);
   const songCount = songs.length;
   const palette = getPosterPalette(`${show.date}-${displayVenue}`);
 
-  // Google Drive thumbnails frequently render pitch-black frames or SMPTE "PLEASE STAY TUNED" bars.
-  // For Drive entries, prefer official Nugs concert artwork when available, otherwise render
-  // our bespoke archival Concert Poster Card with unique atmospheric tour palettes.
-  const preferredImageSrc = show.nugsArtworkUrl
-    ? show.nugsArtworkUrl
+  // Poster priority: customPoster -> posterUrl / nugsPosterUrl -> youtubeThumbnail -> typographic concert card
+  // (Never render Drive's broken/blank SMPTE thumbnail.)
+  const posterUrl = getShowPosterUrl(show);
+  const preferredImageSrc = posterUrl
+    ? posterUrl
     : info?.source === 'youtube'
     ? compact
       ? info.compactThumbnailUrl
@@ -153,13 +158,11 @@ export function ShowThumbnail({
           className="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-300 ease-out"
         />
       ) : (
-        /* Bespoke Archival Concert Poster Card (for vintage Drive tapes without Nugs artwork & archive records) */
         <div
           className={`w-full h-full bg-gradient-to-br ${palette.bg} relative flex flex-col justify-between ${
             compact ? 'p-2.5' : 'p-4'
           }`}
         >
-          {/* Warm stage spotlight glow + fine concert poster texture */}
           <div
             aria-hidden="true"
             className="absolute inset-0 pointer-events-none"
@@ -169,7 +172,6 @@ export function ShowThumbnail({
             }}
           />
 
-          {/* Subtle archival inner frame */}
           {!compact && (
             <div
               aria-hidden="true"
@@ -219,7 +221,7 @@ export function ShowThumbnail({
                   ? openerPreview
                   : info
                   ? `${show.year} Concert Film`
-                  : 'Archive Record'}
+                  : 'Audio / Archive'}
               </span>
             ) : (
               <span className="h-4" aria-hidden="true" />
@@ -228,12 +230,10 @@ export function ShowThumbnail({
         </div>
       )}
 
-      {/* Measured contrast scrim at bottom for readable overlays */}
       {!showPoster && (
         <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/30 to-transparent pointer-events-none" />
       )}
 
-      {/* Bottom-left metadata cue: multi-part count or chapters */}
       {!compact && (partCount > 1 || hasChapters) && (
         <div className="absolute bottom-2 left-2 z-10 flex items-center gap-2 rounded bg-black/80 backdrop-blur-sm px-2 py-0.5 text-[11px] font-medium text-zinc-100">
           {partCount > 1 && (
@@ -247,7 +247,6 @@ export function ShowThumbnail({
         </div>
       )}
 
-      {/* Bottom-right source indicator */}
       {sourceLabel && (
         <div
           className={`absolute bottom-2 right-2 z-10 inline-flex items-center gap-1 rounded bg-black/80 backdrop-blur-sm text-zinc-100 font-medium ${
@@ -274,7 +273,6 @@ export function ShowThumbnail({
         </div>
       )}
 
-      {/* Subtle play button affordance on hover/focus */}
       {!compact && info && (
         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-200 pointer-events-none">
           <div className="w-12 h-12 rounded-full bg-black/75 backdrop-blur-sm flex items-center justify-center border border-white/25 shadow-lg">

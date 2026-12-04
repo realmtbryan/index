@@ -1,0 +1,350 @@
+{
+  "version": 2,
+  "year": 2012,
+  "generatedAt": "2026-12-04T22:19:41.502Z",
+  "shows": {
+    "2012-05-03-0": {
+      "id": "2012-05-03-0",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-05-03",
+      "venue": "Southside Hideout",
+      "city": "Buckley",
+      "state": "MI",
+      "year": 2012,
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-05-03",
+      "groupKey": "2012-05-03::southside hideout",
+      "displayVenue": "Southside Hideout",
+      "parts": [
+        {
+          "id": "2012-05-03-0",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-05-03",
+          "venue": "Southside Hideout",
+          "city": "Buckley",
+          "state": "MI",
+          "year": 2012,
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-05-03"
+        }
+      ]
+    },
+    "2012-05-09-1": {
+      "id": "2012-05-09-1",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-05-09",
+      "venue": "WNMC Station",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2012,
+      "videoUrl": "https://www.youtube.com/embed/rG7sM3q023U",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-05-09",
+      "groupKey": "2012-05-09::wnmc station",
+      "displayVenue": "WNMC Station",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/rG7sM3q023U"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2012-05-09-1",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-05-09",
+          "venue": "WNMC Station",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/rG7sM3q023U",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-05-09"
+        }
+      ]
+    },
+    "2012-06-01-2": {
+      "id": "2012-06-01-2",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-06-01",
+      "venue": "Left Foot Charley",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2012,
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-06-01",
+      "groupKey": "2012-06-01::left foot charley",
+      "displayVenue": "Left Foot Charley",
+      "parts": [
+        {
+          "id": "2012-06-01-2",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-06-01",
+          "venue": "Left Foot Charley",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-06-01"
+        }
+      ]
+    },
+    "2012-07-31-3": {
+      "id": "2012-07-31-3",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-07-31",
+      "venue": "Downtown Traverse City",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2012,
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-07-31",
+      "groupKey": "2012-07-31::downtown traverse city",
+      "displayVenue": "Downtown Traverse City",
+      "parts": [
+        {
+          "id": "2012-07-31-3",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-07-31",
+          "venue": "Downtown Traverse City",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-07-31"
+        }
+      ]
+    },
+    "2012-08-11-4": {
+      "id": "2012-08-11-4",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-08-11",
+      "venue": "Poppycocks",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2012,
+      "videoUrl": "https://drive.google.com/file/d/1YK0r7P5eNNGeYZKDtDcfj9TiDA-iGzXm/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-08-11",
+      "groupKey": "2012-08-11::poppycocks",
+      "displayVenue": "Poppycocks",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "3-Part Performance",
+          "parts": [
+            {
+              "id": "2012-08-11-4",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1YK0r7P5eNNGeYZKDtDcfj9TiDA-iGzXm/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2012-08-11-4-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/uG89f0nqFAE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2012-08-11-4-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/7Z_yqBzh2aE",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2012-08-11-4",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-08-11",
+          "venue": "Poppycocks",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://drive.google.com/file/d/1YK0r7P5eNNGeYZKDtDcfj9TiDA-iGzXm/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-08-11"
+        },
+        {
+          "id": "2012-08-11-4-part-1",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-08-11",
+          "venue": "Poppycocks (Part 2)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/uG89f0nqFAE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-08-11"
+        },
+        {
+          "id": "2012-08-11-4-part-2",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-08-11",
+          "venue": "Poppycocks (Part 3)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/7Z_yqBzh2aE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-08-11"
+        }
+      ]
+    },
+    "2012-11-18-5": {
+      "id": "2012-11-18-5",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-11-18",
+      "venue": "Left Foot Charley",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2012,
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-11-18",
+      "groupKey": "2012-11-18::left foot charley",
+      "displayVenue": "Left Foot Charley",
+      "parts": [
+        {
+          "id": "2012-11-18-5",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-11-18",
+          "venue": "Left Foot Charley",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-11-18"
+        }
+      ]
+    },
+    "2012-12-30-6": {
+      "id": "2012-12-30-6",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2012-12-30",
+      "venue": "Brew",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2012,
+      "videoUrl": "https://drive.google.com/file/d/1kUkelBSyvC6BBznyMxvRRILFhpdcLifw/preview",
+      "sourceType": "drive",
+      "eventType": "full_show",
+      "relistenDateSlug": "2012-12-30",
+      "groupKey": "2012-12-30::brew",
+      "displayVenue": "Brew",
+      "videoSources": [
+        {
+          "type": "drive",
+          "label": "5-Part Performance",
+          "parts": [
+            {
+              "id": "2012-12-30-6",
+              "label": "Part 1",
+              "url": "https://drive.google.com/file/d/1kUkelBSyvC6BBznyMxvRRILFhpdcLifw/preview",
+              "sourceType": "drive"
+            },
+            {
+              "id": "2012-12-30-6-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/9nZTzm67jks",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2012-12-30-6-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/bhH7rqGaDxg",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2012-12-30-6-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/Fnst2KCj6z0",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2012-12-30-6-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/Mee46-v3Tj8",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2012-12-30-6",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-12-30",
+          "venue": "Brew",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://drive.google.com/file/d/1kUkelBSyvC6BBznyMxvRRILFhpdcLifw/preview",
+          "sourceType": "drive",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-12-30"
+        },
+        {
+          "id": "2012-12-30-6-part-1",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-12-30",
+          "venue": "Brew (Part 2)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/9nZTzm67jks",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-12-30"
+        },
+        {
+          "id": "2012-12-30-6-part-2",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-12-30",
+          "venue": "Brew (Part 3)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/bhH7rqGaDxg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-12-30"
+        },
+        {
+          "id": "2012-12-30-6-part-3",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-12-30",
+          "venue": "Brew (Part 4)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/Fnst2KCj6z0",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-12-30"
+        },
+        {
+          "id": "2012-12-30-6-part-4",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2012-12-30",
+          "venue": "Brew (Part 5)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2012,
+          "videoUrl": "https://www.youtube.com/embed/Mee46-v3Tj8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2012-12-30"
+        }
+      ]
+    }
+  }
+}

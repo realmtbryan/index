@@ -1,0 +1,1499 @@
+{
+  "version": 2,
+  "year": 2026,
+  "generatedAt": "2026-12-04T22:19:41.502Z",
+  "shows": {
+    "2026-02-10-1482": {
+      "id": "2026-02-10-1482",
+      "artist": "Billy Strings",
+      "date": "2026-02-10",
+      "venue": "Exploreasheville.com Arena",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2026,
+      "setlist": "Red Daisy | Doin' My Time | While I'm Waiting Here | Home Of The Red Fox | Secrets | Be Your Man | End Of The Rainbow | Dawg's Rag | Stratosphere Blues / I Believe in You | Lumpy, Beanpole And Dirt | Cabin Song | I'm One Of Those | Age | Happy Hollow | Love And Regret | Home | On The Line | Ruby | Away From The Mire | 10,000 Miles From A Friend | Malfunction Junction | Little Maggie | Richard Petty | Long Gone",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Red Daisy",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Doin' My Time",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "While I'm Waiting Here",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Home Of The Red Fox",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Secrets",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Be Your Man",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "End Of The Rainbow",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Dawg's Rag",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Stratosphere Blues / I Believe in You",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Lumpy, Beanpole And Dirt",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Cabin Song",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "I'm One Of Those",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Age",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "Happy Hollow",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "Love And Regret",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Home",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "On The Line",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "Ruby",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "Away From The Mire",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "10,000 Miles From A Friend",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "Malfunction Junction",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Little Maggie",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "Richard Petty",
+              "segue": false
+            },
+            {
+              "position": 24,
+              "title": "Long Gone",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-02-10",
+      "nugsReleaseId": "46203",
+      "nugsShowId": "46203",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260210_04.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260210_04.jpg?w=640&h=360",
+      "groupKey": "2026-02-10::exploreasheville.com arena",
+      "displayVenue": "Exploreasheville.com Arena",
+      "parts": [
+        {
+          "id": "2026-02-10-1482",
+          "artist": "Billy Strings",
+          "date": "2026-02-10",
+          "venue": "Exploreasheville.com Arena",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2026,
+          "setlist": "Red Daisy | Doin' My Time | While I'm Waiting Here | Home Of The Red Fox | Secrets | Be Your Man | End Of The Rainbow | Dawg's Rag | Stratosphere Blues / I Believe in You | Lumpy, Beanpole And Dirt | Cabin Song | I'm One Of Those | Age | Happy Hollow | Love And Regret | Home | On The Line | Ruby | Away From The Mire | 10,000 Miles From A Friend | Malfunction Junction | Little Maggie | Richard Petty | Long Gone",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-02-10",
+          "nugsReleaseId": "46203",
+          "nugsShowId": "46203",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260210_04.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260210_04.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-02-11-1483": {
+      "id": "2026-02-11-1483",
+      "artist": "Billy Strings",
+      "date": "2026-02-11",
+      "venue": "Exploreasheville.com Arena",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2026,
+      "setlist": "Dust In A Baggie | Everything's The Same | In The Morning Light | Run Down | Pretty Daughter | Doin' Things Right | The Lonesome River | Know It All | Seney Stretch | Don't Be Calling Me (at 4AM) | Thunder | Guitar Peace | Fearless | Leaders | Dealing Despair | Cold, Cold World | Thirst Mutilator | Running | Enough To Leave | California Sober | Alberta | Watch It Fall | All Fall Down",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Dust In A Baggie",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Everything's The Same",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "In The Morning Light",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Run Down",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Pretty Daughter",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Doin' Things Right",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "The Lonesome River",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Know It All",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Seney Stretch",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Don't Be Calling Me (at 4AM)",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Thunder",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "Guitar Peace",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Fearless",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "Leaders",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "Dealing Despair",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Cold, Cold World",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "Thirst Mutilator",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "Running",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "Enough To Leave",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "California Sober",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "Alberta",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Watch It Fall",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "All Fall Down",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-02-11",
+      "nugsReleaseId": "46204",
+      "nugsShowId": "46204",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260211_03.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260211_03.jpg?w=640&h=360",
+      "groupKey": "2026-02-11::exploreasheville.com arena",
+      "displayVenue": "Exploreasheville.com Arena",
+      "parts": [
+        {
+          "id": "2026-02-11-1483",
+          "artist": "Billy Strings",
+          "date": "2026-02-11",
+          "venue": "Exploreasheville.com Arena",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2026,
+          "setlist": "Dust In A Baggie | Everything's The Same | In The Morning Light | Run Down | Pretty Daughter | Doin' Things Right | The Lonesome River | Know It All | Seney Stretch | Don't Be Calling Me (at 4AM) | Thunder | Guitar Peace | Fearless | Leaders | Dealing Despair | Cold, Cold World | Thirst Mutilator | Running | Enough To Leave | California Sober | Alberta | Watch It Fall | All Fall Down",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-02-11",
+          "nugsReleaseId": "46204",
+          "nugsShowId": "46204",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260211_03.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260211_03.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-02-13-1484": {
+      "id": "2026-02-13-1484",
+      "artist": "Billy Strings",
+      "date": "2026-02-13",
+      "venue": "Exploreasheville.com Arena",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2026,
+      "setlist": "The Fire On My Tongue | Bronzeback | Red Rocking Chair | Heartbeat Of America | My Alice | Shady Grove | This Old World | The Train That Carried My Girl From Town | Black Mountain Rag | Living Like An Animal | The Cuckoo | Fire Line | Raleigh And Spencer | Swannanoa Tunnel | Done Gone | She Makes My Love Come Rolling Down | Hide And Seek | I Only Exist | Running The Route | Hollow Heart | Blackjack County Chains | Gone A Long Time | Tennessee Stud | Hellbender | Drifter's Escape | Leadfoot",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "The Fire On My Tongue",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Bronzeback",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "Red Rocking Chair",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Heartbeat Of America",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "My Alice",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Shady Grove",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "This Old World",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "The Train That Carried My Girl From Town",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Black Mountain Rag",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Living Like An Animal",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "The Cuckoo",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "Fire Line",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Raleigh And Spencer",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "Swannanoa Tunnel",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "Done Gone",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "She Makes My Love Come Rolling Down",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "Hide And Seek",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "I Only Exist",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "Running The Route",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "Hollow Heart",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "Blackjack County Chains",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Gone A Long Time",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "Tennessee Stud",
+              "segue": false
+            },
+            {
+              "position": 24,
+              "title": "Hellbender",
+              "segue": false
+            },
+            {
+              "position": 25,
+              "title": "Drifter's Escape",
+              "segue": false
+            },
+            {
+              "position": 26,
+              "title": "Leadfoot",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-02-13",
+      "nugsReleaseId": "46205",
+      "nugsShowId": "46205",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260213_04.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260213_04.jpg?w=640&h=360",
+      "groupKey": "2026-02-13::exploreasheville.com arena",
+      "displayVenue": "Exploreasheville.com Arena",
+      "parts": [
+        {
+          "id": "2026-02-13-1484",
+          "artist": "Billy Strings",
+          "date": "2026-02-13",
+          "venue": "Exploreasheville.com Arena",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2026,
+          "setlist": "The Fire On My Tongue | Bronzeback | Red Rocking Chair | Heartbeat Of America | My Alice | Shady Grove | This Old World | The Train That Carried My Girl From Town | Black Mountain Rag | Living Like An Animal | The Cuckoo | Fire Line | Raleigh And Spencer | Swannanoa Tunnel | Done Gone | She Makes My Love Come Rolling Down | Hide And Seek | I Only Exist | Running The Route | Hollow Heart | Blackjack County Chains | Gone A Long Time | Tennessee Stud | Hellbender | Drifter's Escape | Leadfoot",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-02-13",
+          "nugsReleaseId": "46205",
+          "nugsShowId": "46205",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260213_04.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260213_04.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-02-14-1485": {
+      "id": "2026-02-14-1485",
+      "artist": "Billy Strings",
+      "date": "2026-02-14",
+      "venue": "Exploreasheville.com Arena",
+      "city": "Asheville",
+      "state": "NC",
+      "year": 2026,
+      "setlist": "Love Like Me | Whisper My Name | All Of Tomorrow | She Left Me Standing On The Mountain | Love Or Confusion | Pyramid Country | Spinning | Must Be Seven | Wait A Minute | Sliding Rock | Show Me The Door | How Mountain Girls Can Love | Key To The City | This Heart of Mine | In The Clear | Old Train | Turmoil and Tinfoil | Nobody's Love Is Like Mine | I'll Cry Instead | Nights In White Satin | I Don't Want Your Ramblin' Letters | West Dakota Rose | Can't You Hear Me Callin' | Gild the Lily | Nellie Kane | Sophronie",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Love Like Me",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Whisper My Name",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "All Of Tomorrow",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "She Left Me Standing On The Mountain",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Love Or Confusion",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Pyramid Country",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "Spinning",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Must Be Seven",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Wait A Minute",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Sliding Rock",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Show Me The Door",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "How Mountain Girls Can Love",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Key To The City",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "This Heart of Mine",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "In The Clear",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Old Train",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "Turmoil and Tinfoil",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "Nobody's Love Is Like Mine",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "I'll Cry Instead",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "Nights In White Satin",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "I Don't Want Your Ramblin' Letters",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "West Dakota Rose",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "Can't You Hear Me Callin'",
+              "segue": false
+            },
+            {
+              "position": 24,
+              "title": "Gild the Lily",
+              "segue": false
+            },
+            {
+              "position": 25,
+              "title": "Nellie Kane",
+              "segue": false
+            },
+            {
+              "position": 26,
+              "title": "Sophronie",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-02-14",
+      "nugsReleaseId": "46206",
+      "nugsShowId": "46206",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260214_04.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260214_04.jpg?w=640&h=360",
+      "groupKey": "2026-02-14::exploreasheville.com arena",
+      "displayVenue": "Exploreasheville.com Arena",
+      "parts": [
+        {
+          "id": "2026-02-14-1485",
+          "artist": "Billy Strings",
+          "date": "2026-02-14",
+          "venue": "Exploreasheville.com Arena",
+          "city": "Asheville",
+          "state": "NC",
+          "year": 2026,
+          "setlist": "Love Like Me | Whisper My Name | All Of Tomorrow | She Left Me Standing On The Mountain | Love Or Confusion | Pyramid Country | Spinning | Must Be Seven | Wait A Minute | Sliding Rock | Show Me The Door | How Mountain Girls Can Love | Key To The City | This Heart of Mine | In The Clear | Old Train | Turmoil and Tinfoil | Nobody's Love Is Like Mine | I'll Cry Instead | Nights In White Satin | I Don't Want Your Ramblin' Letters | West Dakota Rose | Can't You Hear Me Callin' | Gild the Lily | Nellie Kane | Sophronie",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-02-14",
+          "nugsReleaseId": "46206",
+          "nugsShowId": "46206",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260214_04.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260214_04.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-04-08-1492": {
+      "id": "2026-04-08-1492",
+      "artist": "Billy Strings",
+      "date": "2026-04-08",
+      "venue": "Benchmark International Arena",
+      "city": "Tampa",
+      "state": "FL",
+      "year": 2026,
+      "setlist": "Red Daisy | Living Like An Animal | Crossing Muddy Waters | Cabin Song | Stratosphere Blues > I Believe In You | Just A Rambler | All Fall Down | On The Line | Ruby | Brown's Ferry Blues | Catch & Release | Dos Banjos | The Gold Rush | Ole Slew-Foot | Thirst Mutilator | Running | Leaders | Nighthawk | California Sober | Reverend | Meet Me at the Creek | Thunder | Meet Me at the Creek",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Red Daisy",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Living Like An Animal",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "Crossing Muddy Waters",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Cabin Song",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Stratosphere Blues > I Believe In You",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Just A Rambler",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "All Fall Down",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "On The Line",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Ruby",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Brown's Ferry Blues",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Catch & Release",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "Dos Banjos",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "The Gold Rush",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "Ole Slew-Foot",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "Thirst Mutilator",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Running",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "Leaders",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "Nighthawk",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "California Sober",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "Reverend",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "Meet Me at the Creek",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Thunder",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "Meet Me at the Creek",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-04-08",
+      "nugsReleaseId": "46798",
+      "nugsShowId": "46798",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260408_03.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260408_03.jpg?w=640&h=360",
+      "groupKey": "2026-04-08::benchmark international arena",
+      "displayVenue": "Benchmark International Arena",
+      "parts": [
+        {
+          "id": "2026-04-08-1492",
+          "artist": "Billy Strings",
+          "date": "2026-04-08",
+          "venue": "Benchmark International Arena",
+          "city": "Tampa",
+          "state": "FL",
+          "year": 2026,
+          "setlist": "Red Daisy | Living Like An Animal | Crossing Muddy Waters | Cabin Song | Stratosphere Blues > I Believe In You | Just A Rambler | All Fall Down | On The Line | Ruby | Brown's Ferry Blues | Catch & Release | Dos Banjos | The Gold Rush | Ole Slew-Foot | Thirst Mutilator | Running | Leaders | Nighthawk | California Sober | Reverend | Meet Me at the Creek | Thunder | Meet Me at the Creek",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-04-08",
+          "nugsReleaseId": "46798",
+          "nugsShowId": "46798",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260408_03.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260408_03.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-04-10-1493": {
+      "id": "2026-04-10-1493",
+      "artist": "Billy Strings",
+      "date": "2026-04-10",
+      "venue": "Enmarket Arena",
+      "city": "Savannah",
+      "state": "GA",
+      "year": 2026,
+      "setlist": "Hollow Heart | Tipper | Taking Water | Rueben's Train | Tentacle Dragon (Revenge of The) | Doin' Things Right | Hellbender | Half A Heart | Libby Phillips Rag | I'm Still Here | Everything's The Same | Guitar Peace | Fearless | I'm One Of Those | Ernest T. Grass | Secrets | My Alice | Whisper My Name | Gild the Lily | Hide And Seek | Freedom | Uncle Pen",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Hollow Heart",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Tipper",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "Taking Water",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Rueben's Train",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Tentacle Dragon (Revenge of The)",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Doin' Things Right",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "Hellbender",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Half A Heart",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Libby Phillips Rag",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "I'm Still Here",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Everything's The Same",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "Guitar Peace",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Fearless",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "I'm One Of Those",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "Ernest T. Grass",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Secrets",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "My Alice",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "Whisper My Name",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "Gild the Lily",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "Hide And Seek",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "Freedom",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Uncle Pen",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-04-10",
+      "nugsReleaseId": "46799",
+      "nugsShowId": "46799",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260410_02.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260410_02.jpg?w=640&h=360",
+      "groupKey": "2026-04-10::enmarket arena",
+      "displayVenue": "Enmarket Arena",
+      "parts": [
+        {
+          "id": "2026-04-10-1493",
+          "artist": "Billy Strings",
+          "date": "2026-04-10",
+          "venue": "Enmarket Arena",
+          "city": "Savannah",
+          "state": "GA",
+          "year": 2026,
+          "setlist": "Hollow Heart | Tipper | Taking Water | Rueben's Train | Tentacle Dragon (Revenge of The) | Doin' Things Right | Hellbender | Half A Heart | Libby Phillips Rag | I'm Still Here | Everything's The Same | Guitar Peace | Fearless | I'm One Of Those | Ernest T. Grass | Secrets | My Alice | Whisper My Name | Gild the Lily | Hide And Seek | Freedom | Uncle Pen",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-04-10",
+          "nugsReleaseId": "46799",
+          "nugsShowId": "46799",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260410_02.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260410_02.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-04-11-1494": {
+      "id": "2026-04-11-1494",
+      "artist": "Billy Strings",
+      "date": "2026-04-11",
+      "venue": "Enmarket Arena",
+      "city": "Savannah",
+      "state": "GA",
+      "year": 2026,
+      "setlist": "Dust In A Baggie | Bluegrass Breakdown | Love And Regret | Escanaba | Unwanted Love | Happy Hollow | Show Me The Door | Heartbeat Of America | Streamlined Cannonball | Broken Doe | Doin' My Time | Seven Weeks In County | Malfunction Junction | John Hardy | This Old World | Be Your Man | It Ain't Before | Away From The Mire | New Country Blues | St. James Hospital | 10,000 Miles From A Friend | Pretty Daughter",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Dust In A Baggie",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Bluegrass Breakdown",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "Love And Regret",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Escanaba",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Unwanted Love",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Happy Hollow",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "Show Me The Door",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Heartbeat Of America",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Streamlined Cannonball",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Broken Doe",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Doin' My Time",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "Seven Weeks In County",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Malfunction Junction",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "John Hardy",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "This Old World",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Be Your Man",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "It Ain't Before",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "Away From The Mire",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "New Country Blues",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "St. James Hospital",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "10,000 Miles From A Friend",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Pretty Daughter",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-04-11",
+      "nugsReleaseId": "46800",
+      "nugsShowId": "46800",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260411_03.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260411_03.jpg?w=640&h=360",
+      "groupKey": "2026-04-11::enmarket arena",
+      "displayVenue": "Enmarket Arena",
+      "parts": [
+        {
+          "id": "2026-04-11-1494",
+          "artist": "Billy Strings",
+          "date": "2026-04-11",
+          "venue": "Enmarket Arena",
+          "city": "Savannah",
+          "state": "GA",
+          "year": 2026,
+          "setlist": "Dust In A Baggie | Bluegrass Breakdown | Love And Regret | Escanaba | Unwanted Love | Happy Hollow | Show Me The Door | Heartbeat Of America | Streamlined Cannonball | Broken Doe | Doin' My Time | Seven Weeks In County | Malfunction Junction | John Hardy | This Old World | Be Your Man | It Ain't Before | Away From The Mire | New Country Blues | St. James Hospital | 10,000 Miles From A Friend | Pretty Daughter",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-04-11",
+          "nugsReleaseId": "46800",
+          "nugsShowId": "46800",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260411_03.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260411_03.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-04-17-1496": {
+      "id": "2026-04-17-1496",
+      "artist": "Billy Strings",
+      "date": "2026-04-17",
+      "venue": "John Paul Jones Arena",
+      "city": "Charlottesville",
+      "state": "VA",
+      "year": 2026,
+      "setlist": "Leaning on a Travelin' Song | California Sober | Old Home Place | Shenandoah Breakdown | Drifter's Escape | Watch It Fall | Black Clouds | Enough To Leave | Home | Cocaine Blues | Lonely At The Top (Bitch At The Bottom) | Sorrow And Me | Fiddle Tune Medley | Country Blues | Am I Born To Die? | Rueben's Train | Red Daisy | I Only Exist | So Many Miles | Stratosphere Blues / I Believe in You | Cabin Song | While I'm Waiting Here | White Dove | Meet Me at the Creek | Richard Petty | How Long Have I Been Waiting for You | Ole Slew-Foot",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Leaning on a Travelin' Song",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "California Sober",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "Old Home Place",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Shenandoah Breakdown",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Drifter's Escape",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Watch It Fall",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "Black Clouds",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Enough To Leave",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Home",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Cocaine Blues",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Lonely At The Top (Bitch At The Bottom)",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "Sorrow And Me",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Fiddle Tune Medley",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "Country Blues",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "Am I Born To Die?",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Rueben's Train",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "Red Daisy",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "I Only Exist",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "So Many Miles",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "Stratosphere Blues / I Believe in You",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "Cabin Song",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "While I'm Waiting Here",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "White Dove",
+              "segue": false
+            },
+            {
+              "position": 24,
+              "title": "Meet Me at the Creek",
+              "segue": false
+            },
+            {
+              "position": 25,
+              "title": "Richard Petty",
+              "segue": false
+            },
+            {
+              "position": 26,
+              "title": "How Long Have I Been Waiting for You",
+              "segue": false
+            },
+            {
+              "position": 27,
+              "title": "Ole Slew-Foot",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-04-17",
+      "nugsReleaseId": "46802",
+      "nugsShowId": "46802",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260417_03.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260417_03.jpg?w=640&h=360",
+      "groupKey": "2026-04-17::john paul jones arena",
+      "displayVenue": "John Paul Jones Arena",
+      "parts": [
+        {
+          "id": "2026-04-17-1496",
+          "artist": "Billy Strings",
+          "date": "2026-04-17",
+          "venue": "John Paul Jones Arena",
+          "city": "Charlottesville",
+          "state": "VA",
+          "year": 2026,
+          "setlist": "Leaning on a Travelin' Song | California Sober | Old Home Place | Shenandoah Breakdown | Drifter's Escape | Watch It Fall | Black Clouds | Enough To Leave | Home | Cocaine Blues | Lonely At The Top (Bitch At The Bottom) | Sorrow And Me | Fiddle Tune Medley | Country Blues | Am I Born To Die? | Rueben's Train | Red Daisy | I Only Exist | So Many Miles | Stratosphere Blues / I Believe in You | Cabin Song | While I'm Waiting Here | White Dove | Meet Me at the Creek | Richard Petty | How Long Have I Been Waiting for You | Ole Slew-Foot",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-04-17",
+          "nugsReleaseId": "46802",
+          "nugsShowId": "46802",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260417_03.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260417_03.jpg?w=640&h=360"
+        }
+      ]
+    },
+    "2026-04-18-1497": {
+      "id": "2026-04-18-1497",
+      "artist": "Billy Strings",
+      "date": "2026-04-18",
+      "venue": "John Paul Jones Arena",
+      "city": "Charlottesville",
+      "state": "VA",
+      "year": 2026,
+      "videoUrl": "https://www.youtube.com/embed/SdF6d6JnYJA",
+      "setlist": "Taking Water | Ice Bridges | Gone A Long Time | Love Like Me | Home Of The Red Fox | Secrets | East Virginia Blues | Hellbender | Doin' Things Right | Dealing Despair | Cold, Cold World | On The Line | Train 45 | Leadfoot | I'm One Of Those | Cold Virginia Night | Bronzeback | My Alice | She Left Me Standing On The Mountain | Don't Be Calling Me (at 4AM) | My Love Come Rolling Down | Hide And Seek | Train, Train | Hide And Seek",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "sets": [
+        {
+          "name": "Setlist",
+          "setNumber": 1,
+          "songs": [
+            {
+              "position": 1,
+              "title": "Taking Water",
+              "segue": false
+            },
+            {
+              "position": 2,
+              "title": "Ice Bridges",
+              "segue": false
+            },
+            {
+              "position": 3,
+              "title": "Gone A Long Time",
+              "segue": false
+            },
+            {
+              "position": 4,
+              "title": "Love Like Me",
+              "segue": false
+            },
+            {
+              "position": 5,
+              "title": "Home Of The Red Fox",
+              "segue": false
+            },
+            {
+              "position": 6,
+              "title": "Secrets",
+              "segue": false
+            },
+            {
+              "position": 7,
+              "title": "East Virginia Blues",
+              "segue": false
+            },
+            {
+              "position": 8,
+              "title": "Hellbender",
+              "segue": false
+            },
+            {
+              "position": 9,
+              "title": "Doin' Things Right",
+              "segue": false
+            },
+            {
+              "position": 10,
+              "title": "Dealing Despair",
+              "segue": false
+            },
+            {
+              "position": 11,
+              "title": "Cold, Cold World",
+              "segue": false
+            },
+            {
+              "position": 12,
+              "title": "On The Line",
+              "segue": false
+            },
+            {
+              "position": 13,
+              "title": "Train 45",
+              "segue": false
+            },
+            {
+              "position": 14,
+              "title": "Leadfoot",
+              "segue": false
+            },
+            {
+              "position": 15,
+              "title": "I'm One Of Those",
+              "segue": false
+            },
+            {
+              "position": 16,
+              "title": "Cold Virginia Night",
+              "segue": false
+            },
+            {
+              "position": 17,
+              "title": "Bronzeback",
+              "segue": false
+            },
+            {
+              "position": 18,
+              "title": "My Alice",
+              "segue": false
+            },
+            {
+              "position": 19,
+              "title": "She Left Me Standing On The Mountain",
+              "segue": false
+            },
+            {
+              "position": 20,
+              "title": "Don't Be Calling Me (at 4AM)",
+              "segue": false
+            },
+            {
+              "position": 21,
+              "title": "My Love Come Rolling Down",
+              "segue": false
+            },
+            {
+              "position": 22,
+              "title": "Hide And Seek",
+              "segue": false
+            },
+            {
+              "position": 23,
+              "title": "Train, Train",
+              "segue": false
+            },
+            {
+              "position": 24,
+              "title": "Hide And Seek",
+              "segue": false
+            }
+          ]
+        }
+      ],
+      "relistenDateSlug": "2026-04-18",
+      "nugsReleaseId": "46803",
+      "nugsShowId": "46803",
+      "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260418_04.jpg?w=640&h=360",
+      "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260418_04.jpg?w=640&h=360",
+      "groupKey": "2026-04-18::john paul jones arena",
+      "displayVenue": "John Paul Jones Arena",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/SdF6d6JnYJA"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2026-04-18-1497",
+          "artist": "Billy Strings",
+          "date": "2026-04-18",
+          "venue": "John Paul Jones Arena",
+          "city": "Charlottesville",
+          "state": "VA",
+          "year": 2026,
+          "videoUrl": "https://www.youtube.com/embed/SdF6d6JnYJA",
+          "setlist": "Taking Water | Ice Bridges | Gone A Long Time | Love Like Me | Home Of The Red Fox | Secrets | East Virginia Blues | Hellbender | Doin' Things Right | Dealing Despair | Cold, Cold World | On The Line | Train 45 | Leadfoot | I'm One Of Those | Cold Virginia Night | Bronzeback | My Alice | She Left Me Standing On The Mountain | Don't Be Calling Me (at 4AM) | My Love Come Rolling Down | Hide And Seek | Train, Train | Hide And Seek",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2026-04-18",
+          "nugsReleaseId": "46803",
+          "nugsShowId": "46803",
+          "nugsArtworkUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260418_04.jpg?w=640&h=360",
+          "posterUrl": "https://assets-01.nugscdn.net/livedownloads/images/shows/bstr260418_04.jpg?w=640&h=360"
+        }
+      ]
+    }
+  }
+}

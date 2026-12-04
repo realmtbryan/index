@@ -1,0 +1,2791 @@
+{
+  "version": 2,
+  "year": 2013,
+  "generatedAt": "2026-12-04T22:19:41.502Z",
+  "shows": {
+    "2013-01-03-7": {
+      "id": "2013-01-03-7",
+      "artist": "Billy Strings",
+      "date": "2013-01-03",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-01-03",
+      "groupKey": "2013-01-03::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-01-03-7",
+          "artist": "Billy Strings",
+          "date": "2013-01-03",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-01-03"
+        }
+      ]
+    },
+    "2013-01-10-8": {
+      "id": "2013-01-10-8",
+      "artist": "Billy Strings",
+      "date": "2013-01-10",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-01-10",
+      "groupKey": "2013-01-10::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-01-10-8",
+          "artist": "Billy Strings",
+          "date": "2013-01-10",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-01-10"
+        }
+      ]
+    },
+    "2013-01-15-extra": {
+      "id": "2013-01-15-extra",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2013-01-15",
+      "venue": "City Opera House (Picnic at the Opera)",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/Q4jpymF8iVk",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-01-15",
+      "groupKey": "2013-01-15::city opera house (picnic at the opera)",
+      "displayVenue": "City Opera House (Picnic at the Opera)",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/Q4jpymF8iVk"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-01-15-extra",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2013-01-15",
+          "venue": "City Opera House (Picnic at the Opera)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/Q4jpymF8iVk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-01-15"
+        }
+      ]
+    },
+    "2013-01-17-9": {
+      "id": "2013-01-17-9",
+      "artist": "Billy Strings",
+      "date": "2013-01-17",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-01-17",
+      "groupKey": "2013-01-17::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-01-17-9",
+          "artist": "Billy Strings",
+          "date": "2013-01-17",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-01-17"
+        }
+      ]
+    },
+    "2013-01-31-10": {
+      "id": "2013-01-31-10",
+      "artist": "Billy Strings",
+      "date": "2013-01-31",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-01-31",
+      "groupKey": "2013-01-31::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-01-31-10",
+          "artist": "Billy Strings",
+          "date": "2013-01-31",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-01-31"
+        }
+      ]
+    },
+    "2013-02-07-11": {
+      "id": "2013-02-07-11",
+      "artist": "Billy Strings",
+      "date": "2013-02-07",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-02-07",
+      "groupKey": "2013-02-07::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-02-07-11",
+          "artist": "Billy Strings",
+          "date": "2013-02-07",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-07"
+        }
+      ]
+    },
+    "2013-02-09-12": {
+      "id": "2013-02-09-12",
+      "artist": "Billy Strings",
+      "date": "2013-02-09",
+      "venue": "Horizon Books",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/baYODRBp0HY",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-02-09",
+      "groupKey": "2013-02-09::horizon books",
+      "displayVenue": "Horizon Books",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "7-Part Performance",
+          "parts": [
+            {
+              "id": "2013-02-09-12",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/baYODRBp0HY",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-02-09-12-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/sssakz1Jd_o",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-02-09-12-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/xZOcWRYpGg4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-02-09-12-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/DE3pkh-xnc4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-02-09-12-part-4",
+              "label": "Part 5",
+              "url": "https://www.youtube.com/embed/bND81hCUrMM",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-02-09-12-part-5",
+              "label": "Part 6",
+              "url": "https://www.youtube.com/embed/BZbNQ9QE11w",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-02-09-12-part-6",
+              "label": "Part 7",
+              "url": "https://www.youtube.com/embed/l1Xnb7daIvk",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-02-09-12",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/baYODRBp0HY",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        },
+        {
+          "id": "2013-02-09-12-part-1",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books (Part 2)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/sssakz1Jd_o",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        },
+        {
+          "id": "2013-02-09-12-part-2",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books (Part 3)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/xZOcWRYpGg4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        },
+        {
+          "id": "2013-02-09-12-part-3",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books (Part 4)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/DE3pkh-xnc4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        },
+        {
+          "id": "2013-02-09-12-part-4",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books (Part 5)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/bND81hCUrMM",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        },
+        {
+          "id": "2013-02-09-12-part-5",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books (Part 6)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/BZbNQ9QE11w",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        },
+        {
+          "id": "2013-02-09-12-part-6",
+          "artist": "Billy Strings",
+          "date": "2013-02-09",
+          "venue": "Horizon Books (Part 7)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/l1Xnb7daIvk",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-09"
+        }
+      ]
+    },
+    "2013-02-21-13": {
+      "id": "2013-02-21-13",
+      "artist": "Billy Strings",
+      "date": "2013-02-21",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-02-21",
+      "groupKey": "2013-02-21::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-02-21-13",
+          "artist": "Billy Strings",
+          "date": "2013-02-21",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-21"
+        }
+      ]
+    },
+    "2013-02-22-14": {
+      "id": "2013-02-22-14",
+      "artist": "Billy Strings",
+      "date": "2013-02-22",
+      "venue": "InsideOut Gallery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-02-22",
+      "groupKey": "2013-02-22::insideout gallery",
+      "displayVenue": "InsideOut Gallery",
+      "parts": [
+        {
+          "id": "2013-02-22-14",
+          "artist": "Billy Strings",
+          "date": "2013-02-22",
+          "venue": "InsideOut Gallery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-22"
+        }
+      ]
+    },
+    "2013-02-28-15": {
+      "id": "2013-02-28-15",
+      "artist": "Billy Strings",
+      "date": "2013-02-28",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-02-28",
+      "groupKey": "2013-02-28::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-02-28-15",
+          "artist": "Billy Strings",
+          "date": "2013-02-28",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-02-28"
+        }
+      ]
+    },
+    "2013-03-01-16": {
+      "id": "2013-03-01-16",
+      "artist": "Billy Strings",
+      "date": "2013-03-01",
+      "venue": "Left Foot Charley",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-03-01",
+      "groupKey": "2013-03-01::left foot charley",
+      "displayVenue": "Left Foot Charley",
+      "parts": [
+        {
+          "id": "2013-03-01-16",
+          "artist": "Billy Strings",
+          "date": "2013-03-01",
+          "venue": "Left Foot Charley",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-03-01"
+        }
+      ]
+    },
+    "2013-03-07-17": {
+      "id": "2013-03-07-17",
+      "artist": "Billy Strings",
+      "date": "2013-03-07",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-03-07",
+      "groupKey": "2013-03-07::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-03-07-17",
+          "artist": "Billy Strings",
+          "date": "2013-03-07",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-03-07"
+        }
+      ]
+    },
+    "2013-03-08-18": {
+      "id": "2013-03-08-18",
+      "artist": "Billy Strings",
+      "date": "2013-03-08",
+      "venue": "Short's Brewing Company",
+      "city": "Bellaire",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-03-08",
+      "groupKey": "2013-03-08::short's brewing company",
+      "displayVenue": "Short's Brewing Company",
+      "parts": [
+        {
+          "id": "2013-03-08-18",
+          "artist": "Billy Strings",
+          "date": "2013-03-08",
+          "venue": "Short's Brewing Company",
+          "city": "Bellaire",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-03-08"
+        }
+      ]
+    },
+    "2013-03-14-19": {
+      "id": "2013-03-14-19",
+      "artist": "Billy Strings",
+      "date": "2013-03-14",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-03-14",
+      "groupKey": "2013-03-14::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-03-14-19",
+          "artist": "Billy Strings",
+          "date": "2013-03-14",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-03-14"
+        }
+      ]
+    },
+    "2013-03-21-extra": {
+      "id": "2013-03-21-extra",
+      "artist": "Billy Strings & Don Julin w/ The Cobb Brothers",
+      "date": "2013-03-21",
+      "venue": "Northern Michigan Concert",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/kutn-1JVTA8",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-03-21",
+      "groupKey": "2013-03-21::northern michigan concert",
+      "displayVenue": "Northern Michigan Concert",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2013-03-21-extra",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/kutn-1JVTA8",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-03-21-extra-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/vIUi7afmj7s",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-03-21-extra",
+          "artist": "Billy Strings & Don Julin w/ The Cobb Brothers",
+          "date": "2013-03-21",
+          "venue": "Northern Michigan Concert",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/kutn-1JVTA8",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-03-21"
+        },
+        {
+          "id": "2013-03-21-extra-part-1",
+          "artist": "Billy Strings & Don Julin w/ The Cobb Brothers",
+          "date": "2013-03-21",
+          "venue": "Northern Michigan Concert (Part 2)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/vIUi7afmj7s",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-03-21"
+        }
+      ]
+    },
+    "2013-03-28-extra": {
+      "id": "2013-03-28-extra",
+      "artist": "Billy Strings",
+      "date": "2013-03-28",
+      "venue": "The Hayloft (Roundup Radio Show)",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/xnKtHZt-U4o",
+      "sourceType": "youtube",
+      "eventType": "radio_session",
+      "relistenDateSlug": "2013-03-28",
+      "groupKey": "2013-03-28::the hayloft (roundup radio show)",
+      "displayVenue": "The Hayloft (Roundup Radio Show)",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/xnKtHZt-U4o"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-03-28-extra",
+          "artist": "Billy Strings",
+          "date": "2013-03-28",
+          "venue": "The Hayloft (Roundup Radio Show)",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/xnKtHZt-U4o",
+          "sourceType": "youtube",
+          "eventType": "radio_session",
+          "relistenDateSlug": "2013-03-28"
+        }
+      ]
+    },
+    "2013-04-03-20": {
+      "id": "2013-04-03-20",
+      "artist": "Billy Strings",
+      "date": "2013-04-03",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-03",
+      "groupKey": "2013-04-03::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-04-03-20",
+          "artist": "Billy Strings",
+          "date": "2013-04-03",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-03"
+        }
+      ]
+    },
+    "2013-04-04-21": {
+      "id": "2013-04-04-21",
+      "artist": "Billy Strings",
+      "date": "2013-04-04",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-04",
+      "groupKey": "2013-04-04::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-04-04-21",
+          "artist": "Billy Strings",
+          "date": "2013-04-04",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-04"
+        }
+      ]
+    },
+    "2013-04-05-22": {
+      "id": "2013-04-05-22",
+      "artist": "Billy Strings",
+      "date": "2013-04-05",
+      "venue": "Short's Brewing Company",
+      "city": "Bellaire",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-05",
+      "groupKey": "2013-04-05::short's brewing company",
+      "displayVenue": "Short's Brewing Company",
+      "parts": [
+        {
+          "id": "2013-04-05-22",
+          "artist": "Billy Strings",
+          "date": "2013-04-05",
+          "venue": "Short's Brewing Company",
+          "city": "Bellaire",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-05"
+        }
+      ]
+    },
+    "2013-04-06-23": {
+      "id": "2013-04-06-23",
+      "artist": "Billy Strings",
+      "date": "2013-04-06",
+      "venue": "Elderly Instruments",
+      "city": "Lansing",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-06",
+      "groupKey": "2013-04-06::elderly instruments",
+      "displayVenue": "Elderly Instruments",
+      "parts": [
+        {
+          "id": "2013-04-06-23",
+          "artist": "Billy Strings",
+          "date": "2013-04-06",
+          "venue": "Elderly Instruments",
+          "city": "Lansing",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-06"
+        }
+      ]
+    },
+    "2013-04-06-24": {
+      "id": "2013-04-06-24",
+      "artist": "Billy Strings",
+      "date": "2013-04-06",
+      "venue": "Callahan's Music Hall",
+      "city": "Auburn Hills",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-06",
+      "groupKey": "2013-04-06::callahan's music hall",
+      "displayVenue": "Callahan's Music Hall",
+      "parts": [
+        {
+          "id": "2013-04-06-24",
+          "artist": "Billy Strings",
+          "date": "2013-04-06",
+          "venue": "Callahan's Music Hall",
+          "city": "Auburn Hills",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-06"
+        }
+      ]
+    },
+    "2013-04-07-25": {
+      "id": "2013-04-07-25",
+      "artist": "Billy Strings",
+      "date": "2013-04-07",
+      "venue": "Ionia Theatre",
+      "city": "Ionia",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-07",
+      "groupKey": "2013-04-07::ionia theatre",
+      "displayVenue": "Ionia Theatre",
+      "parts": [
+        {
+          "id": "2013-04-07-25",
+          "artist": "Billy Strings",
+          "date": "2013-04-07",
+          "venue": "Ionia Theatre",
+          "city": "Ionia",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-07"
+        }
+      ]
+    },
+    "2013-04-11-26": {
+      "id": "2013-04-11-26",
+      "artist": "Billy Strings",
+      "date": "2013-04-11",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-11",
+      "groupKey": "2013-04-11::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-04-11-26",
+          "artist": "Billy Strings",
+          "date": "2013-04-11",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-11"
+        }
+      ]
+    },
+    "2013-04-12-27": {
+      "id": "2013-04-12-27",
+      "artist": "Billy Strings",
+      "date": "2013-04-12",
+      "venue": "Brew North",
+      "city": "Northport",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-12",
+      "groupKey": "2013-04-12::brew north",
+      "displayVenue": "Brew North",
+      "parts": [
+        {
+          "id": "2013-04-12-27",
+          "artist": "Billy Strings",
+          "date": "2013-04-12",
+          "venue": "Brew North",
+          "city": "Northport",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-12"
+        }
+      ]
+    },
+    "2013-04-13-28": {
+      "id": "2013-04-13-28",
+      "artist": "Billy Strings",
+      "date": "2013-04-13",
+      "venue": "Short's Brewing Company",
+      "city": "Bellaire",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-13",
+      "groupKey": "2013-04-13::short's brewing company",
+      "displayVenue": "Short's Brewing Company",
+      "parts": [
+        {
+          "id": "2013-04-13-28",
+          "artist": "Billy Strings",
+          "date": "2013-04-13",
+          "venue": "Short's Brewing Company",
+          "city": "Bellaire",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-13"
+        }
+      ]
+    },
+    "2013-04-18-29": {
+      "id": "2013-04-18-29",
+      "artist": "Billy Strings",
+      "date": "2013-04-18",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-18",
+      "groupKey": "2013-04-18::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-04-18-29",
+          "artist": "Billy Strings",
+          "date": "2013-04-18",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-18"
+        }
+      ]
+    },
+    "2013-04-25-30": {
+      "id": "2013-04-25-30",
+      "artist": "Billy Strings",
+      "date": "2013-04-25",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-25",
+      "groupKey": "2013-04-25::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-04-25-30",
+          "artist": "Billy Strings",
+          "date": "2013-04-25",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-25"
+        }
+      ]
+    },
+    "2013-04-26-31": {
+      "id": "2013-04-26-31",
+      "artist": "Billy Strings",
+      "date": "2013-04-26",
+      "venue": "The Good Work Collective",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-26",
+      "groupKey": "2013-04-26::the good work collective",
+      "displayVenue": "The Good Work Collective",
+      "parts": [
+        {
+          "id": "2013-04-26-31",
+          "artist": "Billy Strings",
+          "date": "2013-04-26",
+          "venue": "The Good Work Collective",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-26"
+        }
+      ]
+    },
+    "2013-04-27-32": {
+      "id": "2013-04-27-32",
+      "artist": "Billy Strings",
+      "date": "2013-04-27",
+      "venue": "Bush Theatre",
+      "city": "Mount Pleasant",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-27",
+      "groupKey": "2013-04-27::bush theatre",
+      "displayVenue": "Bush Theatre",
+      "parts": [
+        {
+          "id": "2013-04-27-32",
+          "artist": "Billy Strings",
+          "date": "2013-04-27",
+          "venue": "Bush Theatre",
+          "city": "Mount Pleasant",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-27"
+        }
+      ]
+    },
+    "2013-04-27-33": {
+      "id": "2013-04-27-33",
+      "artist": "Billy Strings",
+      "date": "2013-04-27",
+      "venue": "Elderly Instruments",
+      "city": "Timing is Everything Workshop",
+      "state": "Lansing",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-04-27",
+      "groupKey": "2013-04-27::elderly instruments",
+      "displayVenue": "Elderly Instruments",
+      "parts": [
+        {
+          "id": "2013-04-27-33",
+          "artist": "Billy Strings",
+          "date": "2013-04-27",
+          "venue": "Elderly Instruments",
+          "city": "Timing is Everything Workshop",
+          "state": "Lansing",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-27"
+        },
+        {
+          "id": "2013-04-27-34",
+          "artist": "Billy Strings",
+          "date": "2013-04-27",
+          "venue": "Elderly Instruments",
+          "city": "Improvisation 101 Workshop",
+          "state": "Lansing",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-04-27"
+        }
+      ]
+    },
+    "2013-05-02-35": {
+      "id": "2013-05-02-35",
+      "artist": "Billy Strings",
+      "date": "2013-05-02",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-05-02",
+      "groupKey": "2013-05-02::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-05-02-35",
+          "artist": "Billy Strings",
+          "date": "2013-05-02",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-05-02"
+        }
+      ]
+    },
+    "2013-05-09-36": {
+      "id": "2013-05-09-36",
+      "artist": "Billy Strings",
+      "date": "2013-05-09",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-05-09",
+      "groupKey": "2013-05-09::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-05-09-36",
+          "artist": "Billy Strings",
+          "date": "2013-05-09",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-05-09"
+        }
+      ]
+    },
+    "2013-05-15-37": {
+      "id": "2013-05-15-37",
+      "artist": "Billy Strings",
+      "date": "2013-05-15",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-05-15",
+      "groupKey": "2013-05-15::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-05-15-37",
+          "artist": "Billy Strings",
+          "date": "2013-05-15",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-05-15"
+        }
+      ]
+    },
+    "2013-05-26-38": {
+      "id": "2013-05-26-38",
+      "artist": "Billy Strings",
+      "date": "2013-05-26",
+      "venue": "Fountain Point",
+      "city": "Lake Leelanau",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-05-26",
+      "groupKey": "2013-05-26::fountain point",
+      "displayVenue": "Fountain Point",
+      "parts": [
+        {
+          "id": "2013-05-26-38",
+          "artist": "Billy Strings",
+          "date": "2013-05-26",
+          "venue": "Fountain Point",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-05-26"
+        }
+      ]
+    },
+    "2013-05-31-39": {
+      "id": "2013-05-31-39",
+      "artist": "Billy Strings",
+      "date": "2013-05-31",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-05-31",
+      "groupKey": "2013-05-31::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-05-31-39",
+          "artist": "Billy Strings",
+          "date": "2013-05-31",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-05-31"
+        }
+      ]
+    },
+    "2013-06-05-40": {
+      "id": "2013-06-05-40",
+      "artist": "Billy Strings",
+      "date": "2013-06-05",
+      "venue": "Nauti Cat Cruises",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-05",
+      "groupKey": "2013-06-05::nauti cat cruises",
+      "displayVenue": "Nauti Cat Cruises",
+      "parts": [
+        {
+          "id": "2013-06-05-40",
+          "artist": "Billy Strings",
+          "date": "2013-06-05",
+          "venue": "Nauti Cat Cruises",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-05"
+        }
+      ]
+    },
+    "2013-06-06-41": {
+      "id": "2013-06-06-41",
+      "artist": "Billy Strings",
+      "date": "2013-06-06",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-06",
+      "groupKey": "2013-06-06::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-06-06-41",
+          "artist": "Billy Strings",
+          "date": "2013-06-06",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-06"
+        }
+      ]
+    },
+    "2013-06-13-42": {
+      "id": "2013-06-13-42",
+      "artist": "Billy Strings",
+      "date": "2013-06-13",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-13",
+      "groupKey": "2013-06-13::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-06-13-42",
+          "artist": "Billy Strings",
+          "date": "2013-06-13",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-13"
+        }
+      ]
+    },
+    "2013-06-18-43": {
+      "id": "2013-06-18-43",
+      "artist": "Billy Strings",
+      "date": "2013-06-18",
+      "venue": "Memorial Park",
+      "city": "Weiser",
+      "state": "ID",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-18",
+      "groupKey": "2013-06-18::memorial park",
+      "displayVenue": "Memorial Park",
+      "parts": [
+        {
+          "id": "2013-06-18-43",
+          "artist": "Billy Strings",
+          "date": "2013-06-18",
+          "venue": "Memorial Park",
+          "city": "Weiser",
+          "state": "ID",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-18"
+        }
+      ]
+    },
+    "2013-06-19-44": {
+      "id": "2013-06-19-44",
+      "artist": "Billy Strings",
+      "date": "2013-06-19",
+      "venue": "The Green Frog",
+      "city": "Bellingham",
+      "state": "WA",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/BU0SriTdP-4",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-19",
+      "groupKey": "2013-06-19::the green frog",
+      "displayVenue": "The Green Frog",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "3-Part Performance",
+          "parts": [
+            {
+              "id": "2013-06-19-44",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/BU0SriTdP-4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-06-19-44-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/_kGHdg-Syi4",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-06-19-44-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/_o-0IKmQNyc",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-06-19-44",
+          "artist": "Billy Strings",
+          "date": "2013-06-19",
+          "venue": "The Green Frog",
+          "city": "Bellingham",
+          "state": "WA",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/BU0SriTdP-4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-19"
+        },
+        {
+          "id": "2013-06-19-44-part-1",
+          "artist": "Billy Strings",
+          "date": "2013-06-19",
+          "venue": "The Green Frog (Part 2)",
+          "city": "Bellingham",
+          "state": "WA",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/_kGHdg-Syi4",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-19"
+        },
+        {
+          "id": "2013-06-19-44-part-2",
+          "artist": "Billy Strings",
+          "date": "2013-06-19",
+          "venue": "The Green Frog (Part 3)",
+          "city": "Bellingham",
+          "state": "WA",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/_o-0IKmQNyc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-19"
+        }
+      ]
+    },
+    "2013-06-20-45": {
+      "id": "2013-06-20-45",
+      "artist": "Billy Strings",
+      "date": "2013-06-20",
+      "venue": "Mississippi Pizza",
+      "city": "Portland",
+      "state": "OR",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-20",
+      "groupKey": "2013-06-20::mississippi pizza",
+      "displayVenue": "Mississippi Pizza",
+      "parts": [
+        {
+          "id": "2013-06-20-45",
+          "artist": "Billy Strings",
+          "date": "2013-06-20",
+          "venue": "Mississippi Pizza",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-20"
+        }
+      ]
+    },
+    "2013-06-21-46": {
+      "id": "2013-06-21-46",
+      "artist": "Billy Strings",
+      "date": "2013-06-21",
+      "venue": "Artichoke Community Music",
+      "city": "Portland",
+      "state": "OR",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-21",
+      "groupKey": "2013-06-21::artichoke community music",
+      "displayVenue": "Artichoke Community Music",
+      "parts": [
+        {
+          "id": "2013-06-21-46",
+          "artist": "Billy Strings",
+          "date": "2013-06-21",
+          "venue": "Artichoke Community Music",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-21"
+        }
+      ]
+    },
+    "2013-06-22-47": {
+      "id": "2013-06-22-47",
+      "artist": "Billy Strings",
+      "date": "2013-06-22",
+      "venue": "Abbie Weisenbloom's House Concerts",
+      "city": "Portland",
+      "state": "OR",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-06-22",
+      "groupKey": "2013-06-22::abbie weisenbloom's house concerts",
+      "displayVenue": "Abbie Weisenbloom's House Concerts",
+      "parts": [
+        {
+          "id": "2013-06-22-47",
+          "artist": "Billy Strings",
+          "date": "2013-06-22",
+          "venue": "Abbie Weisenbloom's House Concerts",
+          "city": "Portland",
+          "state": "OR",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-06-22"
+        }
+      ]
+    },
+    "2013-07-03-48": {
+      "id": "2013-07-03-48",
+      "artist": "Billy Strings",
+      "date": "2013-07-03",
+      "venue": "The Leelandau Community Cultural Center",
+      "city": "Leland",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-07-03",
+      "groupKey": "2013-07-03::the leelandau community cultural center",
+      "displayVenue": "The Leelandau Community Cultural Center",
+      "parts": [
+        {
+          "id": "2013-07-03-48",
+          "artist": "Billy Strings",
+          "date": "2013-07-03",
+          "venue": "The Leelandau Community Cultural Center",
+          "city": "Leland",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-07-03"
+        }
+      ]
+    },
+    "2013-07-11-49": {
+      "id": "2013-07-11-49",
+      "artist": "Billy Strings",
+      "date": "2013-07-11",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-07-11",
+      "groupKey": "2013-07-11::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-07-11-49",
+          "artist": "Billy Strings",
+          "date": "2013-07-11",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-07-11"
+        }
+      ]
+    },
+    "2013-07-13-50": {
+      "id": "2013-07-13-50",
+      "artist": "Billy Strings",
+      "date": "2013-07-13",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-07-13",
+      "groupKey": "2013-07-13::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-07-13-50",
+          "artist": "Billy Strings",
+          "date": "2013-07-13",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-07-13"
+        }
+      ]
+    },
+    "2013-07-14-51": {
+      "id": "2013-07-14-51",
+      "artist": "Billy Strings",
+      "date": "2013-07-14",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-07-14",
+      "groupKey": "2013-07-14::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-07-14-51",
+          "artist": "Billy Strings",
+          "date": "2013-07-14",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-07-14"
+        }
+      ]
+    },
+    "2013-07-18-52": {
+      "id": "2013-07-18-52",
+      "artist": "Billy Strings",
+      "date": "2013-07-18",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-07-18",
+      "groupKey": "2013-07-18::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-07-18-52",
+          "artist": "Billy Strings",
+          "date": "2013-07-18",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-07-18"
+        }
+      ]
+    },
+    "2013-08-02-53": {
+      "id": "2013-08-02-53",
+      "artist": "Billy Strings",
+      "date": "2013-08-02",
+      "venue": "Short's Brewing Company",
+      "city": "Bellaire",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-02",
+      "groupKey": "2013-08-02::short's brewing company",
+      "displayVenue": "Short's Brewing Company",
+      "parts": [
+        {
+          "id": "2013-08-02-53",
+          "artist": "Billy Strings",
+          "date": "2013-08-02",
+          "venue": "Short's Brewing Company",
+          "city": "Bellaire",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-02"
+        }
+      ]
+    },
+    "2013-08-04-54": {
+      "id": "2013-08-04-54",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2013-08-04",
+      "venue": "Rocky Top Preserve",
+      "city": "Rootenanny",
+      "state": "Ellsworth",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-04",
+      "groupKey": "2013-08-04::rocky top preserve",
+      "displayVenue": "Rocky Top Preserve",
+      "parts": [
+        {
+          "id": "2013-08-04-54",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2013-08-04",
+          "venue": "Rocky Top Preserve",
+          "city": "Rootenanny",
+          "state": "Ellsworth",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-04"
+        }
+      ]
+    },
+    "2013-08-04-55": {
+      "id": "2013-08-04-55",
+      "artist": "Billy Strings",
+      "date": "2013-08-04",
+      "venue": "Open Space Park",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-04",
+      "groupKey": "2013-08-04::open space park",
+      "displayVenue": "Open Space Park",
+      "parts": [
+        {
+          "id": "2013-08-04-55",
+          "artist": "Billy Strings",
+          "date": "2013-08-04",
+          "venue": "Open Space Park",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-04"
+        }
+      ]
+    },
+    "2013-08-08-56": {
+      "id": "2013-08-08-56",
+      "artist": "Billy Strings",
+      "date": "2013-08-08",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-08",
+      "groupKey": "2013-08-08::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-08-08-56",
+          "artist": "Billy Strings",
+          "date": "2013-08-08",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-08"
+        }
+      ]
+    },
+    "2013-08-14-57": {
+      "id": "2013-08-14-57",
+      "artist": "Billy Strings",
+      "date": "2013-08-14",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-14",
+      "groupKey": "2013-08-14::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-08-14-57",
+          "artist": "Billy Strings",
+          "date": "2013-08-14",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-14"
+        }
+      ]
+    },
+    "2013-08-22-58": {
+      "id": "2013-08-22-58",
+      "artist": "Billy Strings",
+      "date": "2013-08-22",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-22",
+      "groupKey": "2013-08-22::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-08-22-58",
+          "artist": "Billy Strings",
+          "date": "2013-08-22",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-22"
+        }
+      ]
+    },
+    "2013-08-28-59": {
+      "id": "2013-08-28-59",
+      "artist": "Billy Strings",
+      "date": "2013-08-28",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-28",
+      "groupKey": "2013-08-28::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-08-28-59",
+          "artist": "Billy Strings",
+          "date": "2013-08-28",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-28"
+        }
+      ]
+    },
+    "2013-08-29-60": {
+      "id": "2013-08-29-60",
+      "artist": "Billy Strings",
+      "date": "2013-08-29",
+      "venue": "Jaycees Bandshell in Veterans Memorial Park",
+      "city": "Manistee",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-29",
+      "groupKey": "2013-08-29::jaycees bandshell in veterans memorial park",
+      "displayVenue": "Jaycees Bandshell in Veterans Memorial Park",
+      "parts": [
+        {
+          "id": "2013-08-29-60",
+          "artist": "Billy Strings",
+          "date": "2013-08-29",
+          "venue": "Jaycees Bandshell in Veterans Memorial Park",
+          "city": "Manistee",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-29"
+        }
+      ]
+    },
+    "2013-08-30-61": {
+      "id": "2013-08-30-61",
+      "artist": "Billy Strings",
+      "date": "2013-08-30",
+      "venue": "City Park Grill",
+      "city": "Petosky",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-30",
+      "groupKey": "2013-08-30::city park grill",
+      "displayVenue": "City Park Grill",
+      "parts": [
+        {
+          "id": "2013-08-30-61",
+          "artist": "Billy Strings",
+          "date": "2013-08-30",
+          "venue": "City Park Grill",
+          "city": "Petosky",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-30"
+        }
+      ]
+    },
+    "2013-08-31-62": {
+      "id": "2013-08-31-62",
+      "artist": "Billy Strings",
+      "date": "2013-08-31",
+      "venue": "Short's Brewing Company",
+      "city": "Bellaire",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-08-31",
+      "groupKey": "2013-08-31::short's brewing company",
+      "displayVenue": "Short's Brewing Company",
+      "parts": [
+        {
+          "id": "2013-08-31-62",
+          "artist": "Billy Strings",
+          "date": "2013-08-31",
+          "venue": "Short's Brewing Company",
+          "city": "Bellaire",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-08-31"
+        }
+      ]
+    },
+    "2013-09-01-63": {
+      "id": "2013-09-01-63",
+      "artist": "Billy Strings",
+      "date": "2013-09-01",
+      "venue": "Apache Trout Grill",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-01",
+      "groupKey": "2013-09-01::apache trout grill",
+      "displayVenue": "Apache Trout Grill",
+      "parts": [
+        {
+          "id": "2013-09-01-63",
+          "artist": "Billy Strings",
+          "date": "2013-09-01",
+          "venue": "Apache Trout Grill",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-01"
+        }
+      ]
+    },
+    "2013-09-05-64": {
+      "id": "2013-09-05-64",
+      "artist": "Billy Strings",
+      "date": "2013-09-05",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-05",
+      "groupKey": "2013-09-05::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-09-05-64",
+          "artist": "Billy Strings",
+          "date": "2013-09-05",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-05"
+        }
+      ]
+    },
+    "2013-09-08-65": {
+      "id": "2013-09-08-65",
+      "artist": "Billy Strings",
+      "date": "2013-09-08",
+      "venue": "Wheatland Music Organization",
+      "city": "Remus",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-08",
+      "groupKey": "2013-09-08::wheatland music organization",
+      "displayVenue": "Wheatland Music Organization",
+      "parts": [
+        {
+          "id": "2013-09-08-65",
+          "artist": "Billy Strings",
+          "date": "2013-09-08",
+          "venue": "Wheatland Music Organization",
+          "city": "Remus",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-08"
+        }
+      ]
+    },
+    "2013-09-12-66": {
+      "id": "2013-09-12-66",
+      "artist": "Billy Strings",
+      "date": "2013-09-12",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-12",
+      "groupKey": "2013-09-12::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-09-12-66",
+          "artist": "Billy Strings",
+          "date": "2013-09-12",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-12"
+        }
+      ]
+    },
+    "2013-09-13-67": {
+      "id": "2013-09-13-67",
+      "artist": "Billy Strings",
+      "date": "2013-09-13",
+      "venue": "Ore Dock Brewing Company",
+      "city": "Marquette",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-13",
+      "groupKey": "2013-09-13::ore dock brewing company",
+      "displayVenue": "Ore Dock Brewing Company",
+      "parts": [
+        {
+          "id": "2013-09-13-67",
+          "artist": "Billy Strings",
+          "date": "2013-09-13",
+          "venue": "Ore Dock Brewing Company",
+          "city": "Marquette",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-13"
+        }
+      ]
+    },
+    "2013-09-14-68": {
+      "id": "2013-09-14-68",
+      "artist": "Billy Strings",
+      "date": "2013-09-14",
+      "venue": "Orpheum Theater",
+      "city": "Hancock",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-14",
+      "groupKey": "2013-09-14::orpheum theater",
+      "displayVenue": "Orpheum Theater",
+      "parts": [
+        {
+          "id": "2013-09-14-68",
+          "artist": "Billy Strings",
+          "date": "2013-09-14",
+          "venue": "Orpheum Theater",
+          "city": "Hancock",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-14"
+        }
+      ]
+    },
+    "2013-09-15-69": {
+      "id": "2013-09-15-69",
+      "artist": "Billy Strings",
+      "date": "2013-09-15",
+      "venue": "House Concert",
+      "city": "Little Lake",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-15",
+      "groupKey": "2013-09-15::house concert",
+      "displayVenue": "House Concert",
+      "parts": [
+        {
+          "id": "2013-09-15-69",
+          "artist": "Billy Strings",
+          "date": "2013-09-15",
+          "venue": "House Concert",
+          "city": "Little Lake",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-15"
+        }
+      ]
+    },
+    "2013-09-19-70": {
+      "id": "2013-09-19-70",
+      "artist": "Billy Strings",
+      "date": "2013-09-19",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-19",
+      "groupKey": "2013-09-19::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-09-19-70",
+          "artist": "Billy Strings",
+          "date": "2013-09-19",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-19"
+        }
+      ]
+    },
+    "2013-09-22-71": {
+      "id": "2013-09-22-71",
+      "artist": "Billy Strings & Don Julin",
+      "date": "2013-09-22",
+      "venue": "Earthworks Harvest Gathering",
+      "city": "Lake City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-22",
+      "groupKey": "2013-09-22::earthworks harvest gathering",
+      "displayVenue": "Earthworks Harvest Gathering",
+      "parts": [
+        {
+          "id": "2013-09-22-71",
+          "artist": "Billy Strings & Don Julin",
+          "date": "2013-09-22",
+          "venue": "Earthworks Harvest Gathering",
+          "city": "Lake City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-22"
+        }
+      ]
+    },
+    "2013-09-26-72": {
+      "id": "2013-09-26-72",
+      "artist": "Billy Strings",
+      "date": "2013-09-26",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-09-26",
+      "groupKey": "2013-09-26::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-09-26-72",
+          "artist": "Billy Strings",
+          "date": "2013-09-26",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-09-26"
+        }
+      ]
+    },
+    "2013-10-02-73": {
+      "id": "2013-10-02-73",
+      "artist": "Billy Strings",
+      "date": "2013-10-02",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-02",
+      "groupKey": "2013-10-02::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-10-02-73",
+          "artist": "Billy Strings",
+          "date": "2013-10-02",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-02"
+        }
+      ]
+    },
+    "2013-10-10-74": {
+      "id": "2013-10-10-74",
+      "artist": "Billy Strings",
+      "date": "2013-10-10",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-10",
+      "groupKey": "2013-10-10::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-10-10-74",
+          "artist": "Billy Strings",
+          "date": "2013-10-10",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-10"
+        }
+      ]
+    },
+    "2013-10-11-75": {
+      "id": "2013-10-11-75",
+      "artist": "Billy Strings",
+      "date": "2013-10-11",
+      "venue": "City Park Grill",
+      "city": "Petosky",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-11",
+      "groupKey": "2013-10-11::city park grill",
+      "displayVenue": "City Park Grill",
+      "parts": [
+        {
+          "id": "2013-10-11-75",
+          "artist": "Billy Strings",
+          "date": "2013-10-11",
+          "venue": "City Park Grill",
+          "city": "Petosky",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-11"
+        }
+      ]
+    },
+    "2013-10-17-76": {
+      "id": "2013-10-17-76",
+      "artist": "Billy Strings",
+      "date": "2013-10-17",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-17",
+      "groupKey": "2013-10-17::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-10-17-76",
+          "artist": "Billy Strings",
+          "date": "2013-10-17",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-17"
+        }
+      ]
+    },
+    "2013-10-20-77": {
+      "id": "2013-10-20-77",
+      "artist": "Billy Strings",
+      "date": "2013-10-20",
+      "venue": "Bluestone Vineyards",
+      "city": "Lake Leelanau",
+      "state": "MI",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/zy41JeSM1uQ",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-20",
+      "groupKey": "2013-10-20::bluestone vineyards",
+      "displayVenue": "Bluestone Vineyards",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "4-Part Performance",
+          "parts": [
+            {
+              "id": "2013-10-20-77",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/zy41JeSM1uQ",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-10-20-77-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/lzgXPI3M84A",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-10-20-77-part-2",
+              "label": "Part 3",
+              "url": "https://www.youtube.com/embed/wQBevzXLFiE",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-10-20-77-part-3",
+              "label": "Part 4",
+              "url": "https://www.youtube.com/embed/1UQAKI65tBg",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-10-20-77",
+          "artist": "Billy Strings",
+          "date": "2013-10-20",
+          "venue": "Bluestone Vineyards",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/zy41JeSM1uQ",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-20"
+        },
+        {
+          "id": "2013-10-20-77-part-1",
+          "artist": "Billy Strings",
+          "date": "2013-10-20",
+          "venue": "Bluestone Vineyards (Part 2)",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/lzgXPI3M84A",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-20"
+        },
+        {
+          "id": "2013-10-20-77-part-2",
+          "artist": "Billy Strings",
+          "date": "2013-10-20",
+          "venue": "Bluestone Vineyards (Part 3)",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/wQBevzXLFiE",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-20"
+        },
+        {
+          "id": "2013-10-20-77-part-3",
+          "artist": "Billy Strings",
+          "date": "2013-10-20",
+          "venue": "Bluestone Vineyards (Part 4)",
+          "city": "Lake Leelanau",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/1UQAKI65tBg",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-20"
+        }
+      ]
+    },
+    "2013-10-25-78": {
+      "id": "2013-10-25-78",
+      "artist": "Billy Strings",
+      "date": "2013-10-25",
+      "venue": "Two Way Street Coffeehouse",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/QMjI_ynubDs",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-25",
+      "groupKey": "2013-10-25::two way street coffeehouse",
+      "displayVenue": "Two Way Street Coffeehouse",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "2-Part Performance",
+          "parts": [
+            {
+              "id": "2013-10-25-78",
+              "label": "Part 1",
+              "url": "https://www.youtube.com/embed/QMjI_ynubDs",
+              "sourceType": "youtube"
+            },
+            {
+              "id": "2013-10-25-78-part-1",
+              "label": "Part 2",
+              "url": "https://www.youtube.com/embed/FRxzxXnDn2M",
+              "sourceType": "youtube"
+            }
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-10-25-78",
+          "artist": "Billy Strings",
+          "date": "2013-10-25",
+          "venue": "Two Way Street Coffeehouse",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/QMjI_ynubDs",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-25"
+        },
+        {
+          "id": "2013-10-25-78-part-1",
+          "artist": "Billy Strings",
+          "date": "2013-10-25",
+          "venue": "Two Way Street Coffeehouse (Part 2)",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/FRxzxXnDn2M",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-25"
+        }
+      ]
+    },
+    "2013-10-25-79": {
+      "id": "2013-10-25-79",
+      "artist": "Billy Strings",
+      "date": "2013-10-25",
+      "venue": "Sheraton Westport Plaza Hotel (Official Showcase)",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/3Lnd8M1gR6s",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-25",
+      "groupKey": "2013-10-25::sheraton westport plaza hotel (official showcase)",
+      "displayVenue": "Sheraton Westport Plaza Hotel (Official Showcase)",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/3Lnd8M1gR6s"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-10-25-79",
+          "artist": "Billy Strings",
+          "date": "2013-10-25",
+          "venue": "Sheraton Westport Plaza Hotel (Official Showcase)",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/3Lnd8M1gR6s",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-25"
+        }
+      ]
+    },
+    "2013-10-26-80": {
+      "id": "2013-10-26-80",
+      "artist": "Billy Strings",
+      "date": "2013-10-26",
+      "venue": "The Tea House",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-26",
+      "groupKey": "2013-10-26::the tea house",
+      "displayVenue": "The Tea House",
+      "parts": [
+        {
+          "id": "2013-10-26-80",
+          "artist": "Billy Strings",
+          "date": "2013-10-26",
+          "venue": "The Tea House",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-26"
+        }
+      ]
+    },
+    "2013-10-27-81": {
+      "id": "2013-10-27-81",
+      "artist": "Billy Strings",
+      "date": "2013-10-27",
+      "venue": "Sheraton Westport Plaza Hotel (Michigan Madness)",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-27",
+      "groupKey": "2013-10-27::sheraton westport plaza hotel (michigan madness)",
+      "displayVenue": "Sheraton Westport Plaza Hotel (Michigan Madness)",
+      "parts": [
+        {
+          "id": "2013-10-27-81",
+          "artist": "Billy Strings",
+          "date": "2013-10-27",
+          "venue": "Sheraton Westport Plaza Hotel (Michigan Madness)",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-27"
+        }
+      ]
+    },
+    "2013-10-27-82": {
+      "id": "2013-10-27-82",
+      "artist": "Billy Strings",
+      "date": "2013-10-27",
+      "venue": "Sheraton Westport Plaza Hotel (Michigan Madness - Late Night)",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-10-27",
+      "groupKey": "2013-10-27::sheraton westport plaza hotel (michigan madness - late night)",
+      "displayVenue": "Sheraton Westport Plaza Hotel (Michigan Madness - Late Night)",
+      "parts": [
+        {
+          "id": "2013-10-27-82",
+          "artist": "Billy Strings",
+          "date": "2013-10-27",
+          "venue": "Sheraton Westport Plaza Hotel (Michigan Madness - Late Night)",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-10-27"
+        }
+      ]
+    },
+    "2013-10-27-83": {
+      "id": "2013-10-27-83",
+      "artist": "Billy Strings",
+      "date": "2013-10-27",
+      "venue": "KC Cafe Radio",
+      "city": "St. Louis",
+      "state": "MO",
+      "year": 2013,
+      "eventType": "radio_session",
+      "relistenDateSlug": "2013-10-27",
+      "groupKey": "2013-10-27::kc cafe radio",
+      "displayVenue": "KC Cafe Radio",
+      "parts": [
+        {
+          "id": "2013-10-27-83",
+          "artist": "Billy Strings",
+          "date": "2013-10-27",
+          "venue": "KC Cafe Radio",
+          "city": "St. Louis",
+          "state": "MO",
+          "year": 2013,
+          "eventType": "radio_session",
+          "relistenDateSlug": "2013-10-27"
+        }
+      ]
+    },
+    "2013-11-07-84": {
+      "id": "2013-11-07-84",
+      "artist": "Billy Strings",
+      "date": "2013-11-07",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-11-07",
+      "groupKey": "2013-11-07::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-11-07-84",
+          "artist": "Billy Strings",
+          "date": "2013-11-07",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-11-07"
+        }
+      ]
+    },
+    "2013-11-14-85": {
+      "id": "2013-11-14-85",
+      "artist": "Billy Strings",
+      "date": "2013-11-14",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-11-14",
+      "groupKey": "2013-11-14::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-11-14-85",
+          "artist": "Billy Strings",
+          "date": "2013-11-14",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-11-14"
+        }
+      ]
+    },
+    "2013-11-27-86": {
+      "id": "2013-11-27-86",
+      "artist": "Billy Strings",
+      "date": "2013-11-27",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-11-27",
+      "groupKey": "2013-11-27::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-11-27-86",
+          "artist": "Billy Strings",
+          "date": "2013-11-27",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-11-27"
+        }
+      ]
+    },
+    "2013-11-29-extra": {
+      "id": "2013-11-29-extra",
+      "artist": "Billy Strings",
+      "date": "2013-11-29",
+      "venue": "Northport Live Recording",
+      "city": "Northport",
+      "state": "MI",
+      "year": 2013,
+      "videoUrl": "https://www.youtube.com/embed/ME6puPn_5yc",
+      "sourceType": "youtube",
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-11-29",
+      "groupKey": "2013-11-29::northport live recording",
+      "displayVenue": "Northport Live Recording",
+      "videoSources": [
+        {
+          "type": "youtube",
+          "label": "Full Show",
+          "url": "https://www.youtube.com/embed/ME6puPn_5yc"
+        }
+      ],
+      "parts": [
+        {
+          "id": "2013-11-29-extra",
+          "artist": "Billy Strings",
+          "date": "2013-11-29",
+          "venue": "Northport Live Recording",
+          "city": "Northport",
+          "state": "MI",
+          "year": 2013,
+          "videoUrl": "https://www.youtube.com/embed/ME6puPn_5yc",
+          "sourceType": "youtube",
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-11-29"
+        }
+      ]
+    },
+    "2013-11-30-87": {
+      "id": "2013-11-30-87",
+      "artist": "Billy Strings",
+      "date": "2013-11-30",
+      "venue": "City Park Grill",
+      "city": "Petosky",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-11-30",
+      "groupKey": "2013-11-30::city park grill",
+      "displayVenue": "City Park Grill",
+      "parts": [
+        {
+          "id": "2013-11-30-87",
+          "artist": "Billy Strings",
+          "date": "2013-11-30",
+          "venue": "City Park Grill",
+          "city": "Petosky",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-11-30"
+        }
+      ]
+    },
+    "2013-12-05-88": {
+      "id": "2013-12-05-88",
+      "artist": "Billy Strings",
+      "date": "2013-12-05",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-05",
+      "groupKey": "2013-12-05::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-12-05-88",
+          "artist": "Billy Strings",
+          "date": "2013-12-05",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-05"
+        }
+      ]
+    },
+    "2013-12-07-89": {
+      "id": "2013-12-07-89",
+      "artist": "Billy Strings",
+      "date": "2013-12-07",
+      "venue": "The Workshop Brewing Company",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-07",
+      "groupKey": "2013-12-07::the workshop brewing company",
+      "displayVenue": "The Workshop Brewing Company",
+      "parts": [
+        {
+          "id": "2013-12-07-89",
+          "artist": "Billy Strings",
+          "date": "2013-12-07",
+          "venue": "The Workshop Brewing Company",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-07"
+        }
+      ]
+    },
+    "2013-12-10-90": {
+      "id": "2013-12-10-90",
+      "artist": "Billy Strings",
+      "date": "2013-12-10",
+      "venue": "Red Mesa Grill",
+      "city": "Boyne",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-10",
+      "groupKey": "2013-12-10::red mesa grill",
+      "displayVenue": "Red Mesa Grill",
+      "parts": [
+        {
+          "id": "2013-12-10-90",
+          "artist": "Billy Strings",
+          "date": "2013-12-10",
+          "venue": "Red Mesa Grill",
+          "city": "Boyne",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-10"
+        }
+      ]
+    },
+    "2013-12-11-91": {
+      "id": "2013-12-11-91",
+      "artist": "Billy Strings",
+      "date": "2013-12-11",
+      "venue": "Pearl's New Orleans Kitchen",
+      "city": "Elk Rapids",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-11",
+      "groupKey": "2013-12-11::pearl's new orleans kitchen",
+      "displayVenue": "Pearl's New Orleans Kitchen",
+      "parts": [
+        {
+          "id": "2013-12-11-91",
+          "artist": "Billy Strings",
+          "date": "2013-12-11",
+          "venue": "Pearl's New Orleans Kitchen",
+          "city": "Elk Rapids",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-11"
+        }
+      ]
+    },
+    "2013-12-12-92": {
+      "id": "2013-12-12-92",
+      "artist": "Billy Strings",
+      "date": "2013-12-12",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-12",
+      "groupKey": "2013-12-12::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-12-12-92",
+          "artist": "Billy Strings",
+          "date": "2013-12-12",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-12"
+        }
+      ]
+    },
+    "2013-12-14-93": {
+      "id": "2013-12-14-93",
+      "artist": "Billy Strings",
+      "date": "2013-12-14",
+      "venue": "InsideOut Gallery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-14",
+      "groupKey": "2013-12-14::insideout gallery",
+      "displayVenue": "InsideOut Gallery",
+      "parts": [
+        {
+          "id": "2013-12-14-93",
+          "artist": "Billy Strings",
+          "date": "2013-12-14",
+          "venue": "InsideOut Gallery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-14"
+        }
+      ]
+    },
+    "2013-12-19-94": {
+      "id": "2013-12-19-94",
+      "artist": "Billy Strings",
+      "date": "2013-12-19",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-19",
+      "groupKey": "2013-12-19::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-12-19-94",
+          "artist": "Billy Strings",
+          "date": "2013-12-19",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-19"
+        }
+      ]
+    },
+    "2013-12-26-95": {
+      "id": "2013-12-26-95",
+      "artist": "Billy Strings",
+      "date": "2013-12-26",
+      "venue": "Little Bohemia - The West End Pub & Eatery",
+      "city": "Traverse City",
+      "state": "MI",
+      "year": 2013,
+      "eventType": "full_show",
+      "relistenDateSlug": "2013-12-26",
+      "groupKey": "2013-12-26::little bohemia - the west end pub & eatery",
+      "displayVenue": "Little Bohemia - The West End Pub & Eatery",
+      "parts": [
+        {
+          "id": "2013-12-26-95",
+          "artist": "Billy Strings",
+          "date": "2013-12-26",
+          "venue": "Little Bohemia - The West End Pub & Eatery",
+          "city": "Traverse City",
+          "state": "MI",
+          "year": 2013,
+          "eventType": "full_show",
+          "relistenDateSlug": "2013-12-26"
+        }
+      ]
+    }
+  }
+}

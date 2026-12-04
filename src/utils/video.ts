@@ -4,6 +4,8 @@ export interface VideoInfo {
   source: VideoSource;
   id: string;
   embedUrl: string;
+  /** Server-proxied HTML5 Range stream URL for Google Drive videos */
+  streamProxyUrl?: string;
   externalUrl: string;
   thumbnailUrl: string;
   compactThumbnailUrl: string;
@@ -35,11 +37,14 @@ export function getVideoInfo(videoUrl?: string, useNoCookie = false): VideoInfo 
         source: 'drive',
         id,
         embedUrl: `https://drive.google.com/file/d/${id}/preview`,
+        streamProxyUrl: `/api/stream?id=${encodeURIComponent(id)}`,
         externalUrl: `https://drive.google.com/file/d/${id}/view`,
         thumbnailUrl: `https://drive.google.com/thumbnail?id=${id}&sz=w1000`,
         compactThumbnailUrl: `https://drive.google.com/thumbnail?id=${id}&sz=w480`,
         fallbackThumbnailUrl: `https://drive.google.com/thumbnail?id=${id}&sz=w480`,
-        supportsSeek: false,
+        // Google Drive routes through /api/stream native HTML5 <video> first (full seeking),
+        // with automatic fallback to Drive /preview iframe if Drive quota-limits the stream.
+        supportsSeek: true,
       };
     }
   }
